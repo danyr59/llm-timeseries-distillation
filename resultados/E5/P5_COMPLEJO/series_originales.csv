@@ -1,0 +1,901 @@
+seed_index,seed_id,dominio,tipo_tarea,canal,split,paso,valor
+1,177121,Healthcare,summary_statistical_property,0,input,0,266.13
+1,177121,Healthcare,summary_statistical_property,0,input,1,274.22
+1,177121,Healthcare,summary_statistical_property,0,input,2,278.5
+1,177121,Healthcare,summary_statistical_property,0,input,3,276.73
+1,177121,Healthcare,summary_statistical_property,0,input,4,274.47
+1,177121,Healthcare,summary_statistical_property,0,input,5,276.33
+1,177121,Healthcare,summary_statistical_property,0,input,6,284.01
+1,177121,Healthcare,summary_statistical_property,0,input,7,283.1
+1,177121,Healthcare,summary_statistical_property,0,input,8,275.91
+1,177121,Healthcare,summary_statistical_property,0,input,9,276.43
+1,177121,Healthcare,summary_statistical_property,0,input,10,276.99
+1,177121,Healthcare,summary_statistical_property,0,input,11,278.36
+1,177121,Healthcare,summary_statistical_property,0,input,12,279.79
+1,177121,Healthcare,summary_statistical_property,0,input,13,283.11
+1,177121,Healthcare,summary_statistical_property,0,input,14,286.82
+1,177121,Healthcare,summary_statistical_property,0,input,15,291.7
+1,177121,Healthcare,summary_statistical_property,0,input,16,293.77
+1,177121,Healthcare,summary_statistical_property,0,input,17,290.42
+1,177121,Healthcare,summary_statistical_property,0,input,18,286.17
+1,177121,Healthcare,summary_statistical_property,0,input,19,281.7
+1,177121,Healthcare,summary_statistical_property,0,input,20,287.16
+1,177121,Healthcare,summary_statistical_property,0,input,21,282.47
+1,177121,Healthcare,summary_statistical_property,0,input,22,278.25
+1,177121,Healthcare,summary_statistical_property,0,input,23,284.96
+2,177223,Healthcare,summary statistics,0,input,0,292.0
+2,177223,Healthcare,summary statistics,0,input,1,324.5
+2,177223,Healthcare,summary statistics,0,input,2,353.5
+2,177223,Healthcare,summary statistics,0,input,3,376.5
+2,177223,Healthcare,summary statistics,0,input,4,393.0
+2,177223,Healthcare,summary statistics,0,input,5,404.0
+2,177223,Healthcare,summary statistics,0,input,6,410.5
+2,177223,Healthcare,summary statistics,0,input,7,411.0
+2,177223,Healthcare,summary statistics,0,input,8,408.5
+2,177223,Healthcare,summary statistics,0,input,9,401.0
+2,177223,Healthcare,summary statistics,0,input,10,389.0
+2,177223,Healthcare,summary statistics,0,input,11,376.5
+2,177223,Healthcare,summary statistics,0,input,12,362.5
+2,177223,Healthcare,summary statistics,0,input,13,345.5
+2,177223,Healthcare,summary statistics,0,input,14,329.5
+2,177223,Healthcare,summary statistics,0,input,15,313.0
+2,177223,Healthcare,summary statistics,0,input,16,297.5
+2,177223,Healthcare,summary statistics,0,input,17,282.0
+2,177223,Healthcare,summary statistics,0,input,18,266.5
+2,177223,Healthcare,summary statistics,0,input,19,251.5
+2,177223,Healthcare,summary statistics,0,input,20,236.5
+2,177223,Healthcare,summary statistics,0,input,21,222.5
+2,177223,Healthcare,summary statistics,0,input,22,210.0
+2,177223,Healthcare,summary statistics,0,input,23,193.5
+3,191237,Healthcare,statistical summary,0,input,0,31.62
+3,191237,Healthcare,statistical summary,0,input,1,30.25
+3,191237,Healthcare,statistical summary,0,input,2,32.5
+3,191237,Healthcare,statistical summary,0,input,3,33.53
+3,191237,Healthcare,statistical summary,0,input,4,32.62
+3,191237,Healthcare,statistical summary,0,input,5,33.53
+3,191237,Healthcare,statistical summary,0,input,6,33.09
+3,191237,Healthcare,statistical summary,0,input,7,31.91
+3,191237,Healthcare,statistical summary,0,input,8,31.0
+3,191237,Healthcare,statistical summary,0,input,9,31.25
+3,191237,Healthcare,statistical summary,0,input,10,30.44
+3,191237,Healthcare,statistical summary,0,input,11,30.62
+4,188456,Healthcare,statistical property analysis,0,input,0,86.5
+4,188456,Healthcare,statistical property analysis,0,input,1,81.0
+4,188456,Healthcare,statistical property analysis,0,input,2,76.0
+4,188456,Healthcare,statistical property analysis,0,input,3,69.0
+4,188456,Healthcare,statistical property analysis,0,input,4,59.5
+4,188456,Healthcare,statistical property analysis,0,input,5,47.5
+4,188456,Healthcare,statistical property analysis,0,input,6,33.0
+4,188456,Healthcare,statistical property analysis,0,input,7,19.5
+4,188456,Healthcare,statistical property analysis,0,input,8,3.5
+4,188456,Healthcare,statistical property analysis,0,input,9,-15.5
+4,188456,Healthcare,statistical property analysis,0,input,10,-35.0
+4,188456,Healthcare,statistical property analysis,0,input,11,-56.5
+4,188456,Healthcare,statistical property analysis,0,input,12,-74.0
+4,188456,Healthcare,statistical property analysis,0,input,13,-92.5
+4,188456,Healthcare,statistical property analysis,0,input,14,-108.5
+4,188456,Healthcare,statistical property analysis,0,input,15,-121.5
+4,188456,Healthcare,statistical property analysis,0,input,16,-131.0
+4,188456,Healthcare,statistical property analysis,0,input,17,-134.0
+4,188456,Healthcare,statistical property analysis,0,input,18,-131.5
+4,188456,Healthcare,statistical property analysis,0,input,19,-120.5
+4,188456,Healthcare,statistical property analysis,0,input,20,-104.0
+4,188456,Healthcare,statistical property analysis,0,input,21,-81.5
+4,188456,Healthcare,statistical property analysis,0,input,22,-54.5
+4,188456,Healthcare,statistical property analysis,0,input,23,-22.5
+5,172447,Healthcare,statistical_property_assessment,0,input,0,14.78
+5,172447,Healthcare,statistical_property_assessment,0,input,1,16.5
+5,172447,Healthcare,statistical_property_assessment,0,input,2,17.28
+5,172447,Healthcare,statistical_property_assessment,0,input,3,18.56
+5,172447,Healthcare,statistical_property_assessment,0,input,4,19.84
+5,172447,Healthcare,statistical_property_assessment,0,input,5,19.25
+5,172447,Healthcare,statistical_property_assessment,0,input,6,16.75
+5,172447,Healthcare,statistical_property_assessment,0,input,7,14.75
+6,170731,Healthcare,summary_statistics,0,input,0,5.31
+6,170731,Healthcare,summary_statistics,0,input,1,5.94
+6,170731,Healthcare,summary_statistics,0,input,2,5.5
+6,170731,Healthcare,summary_statistics,0,input,3,5.25
+6,170731,Healthcare,summary_statistics,0,input,4,5.69
+6,170731,Healthcare,summary_statistics,0,input,5,5.84
+6,170731,Healthcare,summary_statistics,0,input,6,4.91
+6,170731,Healthcare,summary_statistics,0,input,7,3.91
+6,170731,Healthcare,summary_statistics,0,input,8,3.91
+6,170731,Healthcare,summary_statistics,0,input,9,4.28
+6,170731,Healthcare,summary_statistics,0,input,10,4.16
+6,170731,Healthcare,summary_statistics,0,input,11,3.72
+6,170731,Healthcare,summary_statistics,0,input,12,4.31
+6,170731,Healthcare,summary_statistics,0,input,13,5.06
+6,170731,Healthcare,summary_statistics,0,input,14,5.84
+6,170731,Healthcare,summary_statistics,0,input,15,5.5
+6,170731,Healthcare,summary_statistics,0,input,16,5.12
+6,170731,Healthcare,summary_statistics,0,input,17,5.22
+6,170731,Healthcare,summary_statistics,0,input,18,4.88
+6,170731,Healthcare,summary_statistics,0,input,19,3.47
+6,170731,Healthcare,summary_statistics,0,input,20,2.88
+6,170731,Healthcare,summary_statistics,0,input,21,3.12
+6,170731,Healthcare,summary_statistics,0,input,22,4.06
+6,170731,Healthcare,summary_statistics,0,input,23,4.5
+7,176658,Healthcare,statistical property,0,input,0,12.59
+7,176658,Healthcare,statistical property,0,input,1,14.44
+7,176658,Healthcare,statistical property,0,input,2,13.56
+7,176658,Healthcare,statistical property,0,input,3,12.28
+7,176658,Healthcare,statistical property,0,input,4,12.94
+7,176658,Healthcare,statistical property,0,input,5,14.31
+7,176658,Healthcare,statistical property,0,input,6,14.53
+7,176658,Healthcare,statistical property,0,input,7,14.28
+7,176658,Healthcare,statistical property,0,input,8,16.53
+7,176658,Healthcare,statistical property,0,input,9,20.22
+7,176658,Healthcare,statistical property,0,input,10,21.97
+7,176658,Healthcare,statistical property,0,input,11,21.31
+7,176658,Healthcare,statistical property,0,input,12,21.03
+7,176658,Healthcare,statistical property,0,input,13,21.62
+7,176658,Healthcare,statistical property,0,input,14,21.28
+7,176658,Healthcare,statistical property,0,input,15,18.94
+7,176658,Healthcare,statistical property,0,input,16,17.38
+7,176658,Healthcare,statistical property,0,input,17,18.38
+7,176658,Healthcare,statistical property,0,input,18,19.88
+7,176658,Healthcare,statistical property,0,input,19,19.0
+7,176658,Healthcare,statistical property,0,input,20,17.59
+7,176658,Healthcare,statistical property,0,input,21,18.0
+7,176658,Healthcare,statistical property,0,input,22,19.78
+7,176658,Healthcare,statistical property,0,input,23,19.91
+8,184138,Healthcare,central_tendency,0,input,0,-2893.78
+8,184138,Healthcare,central_tendency,0,input,1,-2897.69
+8,184138,Healthcare,central_tendency,0,input,2,-2895.36
+8,184138,Healthcare,central_tendency,0,input,3,-2890.19
+8,184138,Healthcare,central_tendency,0,input,4,-2889.77
+8,184138,Healthcare,central_tendency,0,input,5,-2898.53
+8,184138,Healthcare,central_tendency,0,input,6,-2905.8
+8,184138,Healthcare,central_tendency,0,input,7,-2902.7
+8,184138,Healthcare,central_tendency,0,input,8,-2889.96
+8,184138,Healthcare,central_tendency,0,input,9,-2883.31
+8,184138,Healthcare,central_tendency,0,input,10,-2891.36
+8,184138,Healthcare,central_tendency,0,input,11,-2896.85
+8,184138,Healthcare,central_tendency,0,input,12,-2899.59
+8,184138,Healthcare,central_tendency,0,input,13,-2890.97
+8,184138,Healthcare,central_tendency,0,input,14,-2886.65
+8,184138,Healthcare,central_tendency,0,input,15,-2889.19
+8,184138,Healthcare,central_tendency,0,input,16,-2890.4
+8,184138,Healthcare,central_tendency,0,input,17,-2897.38
+8,184138,Healthcare,central_tendency,0,input,18,-2889.05
+8,184138,Healthcare,central_tendency,0,input,19,-2886.35
+8,184138,Healthcare,central_tendency,0,input,20,-2888.45
+8,184138,Healthcare,central_tendency,0,input,21,-2890.68
+8,184138,Healthcare,central_tendency,0,input,22,-2898.07
+8,184138,Healthcare,central_tendency,0,input,23,-2889.09
+9,165183,Healthcare,statistical_properties,0,input,0,666.06
+9,165183,Healthcare,statistical_properties,0,input,1,671.87
+9,165183,Healthcare,statistical_properties,0,input,2,669.87
+9,165183,Healthcare,statistical_properties,0,input,3,671.47
+9,165183,Healthcare,statistical_properties,0,input,4,666.55
+9,165183,Healthcare,statistical_properties,0,input,5,661.45
+9,165183,Healthcare,statistical_properties,0,input,6,662.67
+9,165183,Healthcare,statistical_properties,0,input,7,659.89
+9,165183,Healthcare,statistical_properties,0,input,8,659.24
+9,165183,Healthcare,statistical_properties,0,input,9,660.85
+9,165183,Healthcare,statistical_properties,0,input,10,658.75
+9,165183,Healthcare,statistical_properties,0,input,11,657.75
+9,165183,Healthcare,statistical_properties,0,input,12,657.34
+9,165183,Healthcare,statistical_properties,0,input,13,655.07
+9,165183,Healthcare,statistical_properties,0,input,14,656.93
+9,165183,Healthcare,statistical_properties,0,input,15,657.57
+9,165183,Healthcare,statistical_properties,0,input,16,655.38
+9,165183,Healthcare,statistical_properties,0,input,17,651.92
+9,165183,Healthcare,statistical_properties,0,input,18,645.92
+9,165183,Healthcare,statistical_properties,0,input,19,640.63
+9,165183,Healthcare,statistical_properties,0,input,20,639.42
+9,165183,Healthcare,statistical_properties,0,input,21,645.26
+9,165183,Healthcare,statistical_properties,0,input,22,652.24
+9,165183,Healthcare,statistical_properties,0,input,23,654.71
+10,165287,Healthcare,statistical property investigation,0,input,0,-20824.44
+10,165287,Healthcare,statistical property investigation,0,input,1,-20829.09
+10,165287,Healthcare,statistical property investigation,0,input,2,-20838.09
+10,165287,Healthcare,statistical property investigation,0,input,3,-20841.17
+10,165287,Healthcare,statistical property investigation,0,input,4,-20838.61
+10,165287,Healthcare,statistical property investigation,0,input,5,-20834.23
+10,165287,Healthcare,statistical property investigation,0,input,6,-20833.92
+10,165287,Healthcare,statistical property investigation,0,input,7,-20831.2
+10,165287,Healthcare,statistical property investigation,0,input,8,-20821.95
+10,165287,Healthcare,statistical property investigation,0,input,9,-20822.28
+10,165287,Healthcare,statistical property investigation,0,input,10,-20827.76
+10,165287,Healthcare,statistical property investigation,0,input,11,-20825.04
+11,168793,Healthcare,summary_statistic,0,input,0,0.46
+11,168793,Healthcare,summary_statistic,0,input,1,0.45
+11,168793,Healthcare,summary_statistic,0,input,2,0.49
+11,168793,Healthcare,summary_statistic,0,input,3,0.55
+11,168793,Healthcare,summary_statistic,0,input,4,0.62
+11,168793,Healthcare,summary_statistic,0,input,5,0.69
+11,168793,Healthcare,summary_statistic,0,input,6,0.76
+11,168793,Healthcare,summary_statistic,0,input,7,0.82
+11,168793,Healthcare,summary_statistic,0,input,8,0.85
+11,168793,Healthcare,summary_statistic,0,input,9,0.91
+11,168793,Healthcare,summary_statistic,0,input,10,1.04
+11,168793,Healthcare,summary_statistic,0,input,11,1.2
+11,168793,Healthcare,summary_statistic,0,input,12,1.35
+11,168793,Healthcare,summary_statistic,0,input,13,1.5
+11,168793,Healthcare,summary_statistic,0,input,14,1.57
+11,168793,Healthcare,summary_statistic,0,input,15,1.63
+11,168793,Healthcare,summary_statistic,0,input,16,1.72
+11,168793,Healthcare,summary_statistic,0,input,17,1.73
+11,168793,Healthcare,summary_statistic,0,input,18,1.65
+11,168793,Healthcare,summary_statistic,0,input,19,1.54
+11,168793,Healthcare,summary_statistic,0,input,20,1.42
+11,168793,Healthcare,summary_statistic,0,input,21,1.32
+11,168793,Healthcare,summary_statistic,0,input,22,1.2
+11,168793,Healthcare,summary_statistic,0,input,23,1.1
+12,183959,Healthcare,statistical_summary,0,input,0,2802.65
+12,183959,Healthcare,statistical_summary,0,input,1,2807.24
+12,183959,Healthcare,statistical_summary,0,input,2,2809.72
+12,183959,Healthcare,statistical_summary,0,input,3,2814.63
+12,183959,Healthcare,statistical_summary,0,input,4,2810.87
+12,183959,Healthcare,statistical_summary,0,input,5,2810.65
+12,183959,Healthcare,statistical_summary,0,input,6,2814.33
+12,183959,Healthcare,statistical_summary,0,input,7,2812.65
+12,183959,Healthcare,statistical_summary,0,input,8,2812.18
+12,183959,Healthcare,statistical_summary,0,input,9,2812.69
+12,183959,Healthcare,statistical_summary,0,input,10,2810.9
+12,183959,Healthcare,statistical_summary,0,input,11,2811.5
+12,183959,Healthcare,statistical_summary,0,input,12,2809.7
+12,183959,Healthcare,statistical_summary,0,input,13,2809.61
+12,183959,Healthcare,statistical_summary,0,input,14,2811.4
+12,183959,Healthcare,statistical_summary,0,input,15,2809.57
+12,183959,Healthcare,statistical_summary,0,input,16,2805.04
+12,183959,Healthcare,statistical_summary,0,input,17,2807.52
+12,183959,Healthcare,statistical_summary,0,input,18,2811.27
+12,183959,Healthcare,statistical_summary,0,input,19,2808.45
+12,183959,Healthcare,statistical_summary,0,input,20,2807.36
+12,183959,Healthcare,statistical_summary,0,input,21,2807.57
+12,183959,Healthcare,statistical_summary,0,input,22,2807.91
+12,183959,Healthcare,statistical_summary,0,input,23,2808.3
+13,185639,Healthcare,statistical summary,0,input,0,1640.8
+13,185639,Healthcare,statistical summary,0,input,1,1655.82
+13,185639,Healthcare,statistical summary,0,input,2,1658.99
+13,185639,Healthcare,statistical summary,0,input,3,1655.49
+13,185639,Healthcare,statistical summary,0,input,4,1663.44
+13,185639,Healthcare,statistical summary,0,input,5,1663.17
+13,185639,Healthcare,statistical summary,0,input,6,1651.77
+13,185639,Healthcare,statistical summary,0,input,7,1647.11
+13,185639,Healthcare,statistical summary,0,input,8,1651.89
+13,185639,Healthcare,statistical summary,0,input,9,1653.11
+13,185639,Healthcare,statistical summary,0,input,10,1652.92
+13,185639,Healthcare,statistical summary,0,input,11,1644.93
+13,185639,Healthcare,statistical summary,0,input,12,1638.56
+13,185639,Healthcare,statistical summary,0,input,13,1640.35
+13,185639,Healthcare,statistical summary,0,input,14,1642.6
+13,185639,Healthcare,statistical summary,0,input,15,1646.88
+13,185639,Healthcare,statistical summary,0,input,16,1655.25
+13,185639,Healthcare,statistical summary,0,input,17,1669.12
+13,185639,Healthcare,statistical summary,0,input,18,1681.82
+13,185639,Healthcare,statistical summary,0,input,19,1689.56
+13,185639,Healthcare,statistical summary,0,input,20,1692.08
+13,185639,Healthcare,statistical summary,0,input,21,1698.9
+13,185639,Healthcare,statistical summary,0,input,22,1696.73
+13,185639,Healthcare,statistical summary,0,input,23,1694.66
+14,172020,Healthcare,summary statistics,0,input,0,-2749.49
+14,172020,Healthcare,summary statistics,0,input,1,-2732.49
+14,172020,Healthcare,summary statistics,0,input,2,-2721.13
+14,172020,Healthcare,summary statistics,0,input,3,-2724.87
+14,172020,Healthcare,summary statistics,0,input,4,-2736.82
+14,172020,Healthcare,summary statistics,0,input,5,-2738.25
+14,172020,Healthcare,summary statistics,0,input,6,-2733.0
+14,172020,Healthcare,summary statistics,0,input,7,-2718.51
+14,172020,Healthcare,summary statistics,0,input,8,-2711.92
+14,172020,Healthcare,summary statistics,0,input,9,-2714.77
+14,172020,Healthcare,summary statistics,0,input,10,-2725.13
+14,172020,Healthcare,summary statistics,0,input,11,-2728.59
+14,172020,Healthcare,summary statistics,0,input,12,-2726.95
+14,172020,Healthcare,summary statistics,0,input,13,-2739.87
+14,172020,Healthcare,summary statistics,0,input,14,-2742.74
+14,172020,Healthcare,summary statistics,0,input,15,-2739.33
+14,172020,Healthcare,summary statistics,0,input,16,-2726.76
+14,172020,Healthcare,summary statistics,0,input,17,-2730.96
+14,172020,Healthcare,summary statistics,0,input,18,-2735.09
+14,172020,Healthcare,summary statistics,0,input,19,-2739.87
+14,172020,Healthcare,summary statistics,0,input,20,-2745.99
+14,172020,Healthcare,summary statistics,0,input,21,-2726.57
+14,172020,Healthcare,summary statistics,0,input,22,-2725.45
+14,172020,Healthcare,summary statistics,0,input,23,-2721.66
+15,162973,Healthcare,statistical_summary,0,input,0,-1959.81
+15,162973,Healthcare,statistical_summary,0,input,1,-1955.29
+15,162973,Healthcare,statistical_summary,0,input,2,-1955.04
+15,162973,Healthcare,statistical_summary,0,input,3,-1958.62
+15,162973,Healthcare,statistical_summary,0,input,4,-1956.43
+15,162973,Healthcare,statistical_summary,0,input,5,-1952.09
+15,162973,Healthcare,statistical_summary,0,input,6,-1950.05
+15,162973,Healthcare,statistical_summary,0,input,7,-1953.75
+15,162973,Healthcare,statistical_summary,0,input,8,-1961.49
+15,162973,Healthcare,statistical_summary,0,input,9,-1967.21
+15,162973,Healthcare,statistical_summary,0,input,10,-1967.44
+15,162973,Healthcare,statistical_summary,0,input,11,-1960.3
+15,162973,Healthcare,statistical_summary,0,input,12,-1962.87
+15,162973,Healthcare,statistical_summary,0,input,13,-1973.54
+15,162973,Healthcare,statistical_summary,0,input,14,-1976.83
+15,162973,Healthcare,statistical_summary,0,input,15,-1972.24
+15,162973,Healthcare,statistical_summary,0,input,16,-1970.52
+15,162973,Healthcare,statistical_summary,0,input,17,-1973.69
+15,162973,Healthcare,statistical_summary,0,input,18,-1974.87
+15,162973,Healthcare,statistical_summary,0,input,19,-1972.44
+15,162973,Healthcare,statistical_summary,0,input,20,-1965.45
+15,162973,Healthcare,statistical_summary,0,input,21,-1958.82
+15,162973,Healthcare,statistical_summary,0,input,22,-1955.09
+15,162973,Healthcare,statistical_summary,0,input,23,-1950.32
+16,183726,Healthcare,statistical_description,0,input,0,-2939.52
+16,183726,Healthcare,statistical_description,0,input,1,-2933.6
+16,183726,Healthcare,statistical_description,0,input,2,-2931.33
+16,183726,Healthcare,statistical_description,0,input,3,-2939.92
+16,183726,Healthcare,statistical_description,0,input,4,-2940.71
+16,183726,Healthcare,statistical_description,0,input,5,-2943.05
+16,183726,Healthcare,statistical_description,0,input,6,-2935.97
+16,183726,Healthcare,statistical_description,0,input,7,-2939.19
+16,183726,Healthcare,statistical_description,0,input,8,-2930.3
+16,183726,Healthcare,statistical_description,0,input,9,-2914.08
+16,183726,Healthcare,statistical_description,0,input,10,-2918.85
+16,183726,Healthcare,statistical_description,0,input,11,-2925.32
+16,183726,Healthcare,statistical_description,0,input,12,-2911.43
+16,183726,Healthcare,statistical_description,0,input,13,-2918.58
+16,183726,Healthcare,statistical_description,0,input,14,-2915.86
+16,183726,Healthcare,statistical_description,0,input,15,-2914.34
+16,183726,Healthcare,statistical_description,0,input,16,-2912.88
+16,183726,Healthcare,statistical_description,0,input,17,-2912.57
+16,183726,Healthcare,statistical_description,0,input,18,-2911.57
+16,183726,Healthcare,statistical_description,0,input,19,-2911.0
+16,183726,Healthcare,statistical_description,0,input,20,-2909.8
+16,183726,Healthcare,statistical_description,0,input,21,-2912.81
+16,183726,Healthcare,statistical_description,0,input,22,-2916.13
+16,183726,Healthcare,statistical_description,0,input,23,-2920.63
+17,182521,Healthcare,descriptive_statistics,0,input,0,9.5
+17,182521,Healthcare,descriptive_statistics,0,input,1,9.0
+17,182521,Healthcare,descriptive_statistics,0,input,2,8.5
+17,182521,Healthcare,descriptive_statistics,0,input,3,8.31
+17,182521,Healthcare,descriptive_statistics,0,input,4,9.69
+17,182521,Healthcare,descriptive_statistics,0,input,5,11.34
+17,182521,Healthcare,descriptive_statistics,0,input,6,12.84
+17,182521,Healthcare,descriptive_statistics,0,input,7,13.94
+17,182521,Healthcare,descriptive_statistics,0,input,8,13.44
+17,182521,Healthcare,descriptive_statistics,0,input,9,11.28
+17,182521,Healthcare,descriptive_statistics,0,input,10,8.97
+17,182521,Healthcare,descriptive_statistics,0,input,11,5.81
+18,192672,Healthcare,statistical property,0,input,0,-1.41
+18,192672,Healthcare,statistical property,0,input,1,-3.81
+18,192672,Healthcare,statistical property,0,input,2,-4.91
+18,192672,Healthcare,statistical property,0,input,3,-7.16
+18,192672,Healthcare,statistical property,0,input,4,-7.91
+18,192672,Healthcare,statistical property,0,input,5,-8.0
+18,192672,Healthcare,statistical property,0,input,6,-7.78
+18,192672,Healthcare,statistical property,0,input,7,-7.16
+18,192672,Healthcare,statistical property,0,input,8,-5.44
+18,192672,Healthcare,statistical property,0,input,9,-3.47
+18,192672,Healthcare,statistical property,0,input,10,-2.97
+18,192672,Healthcare,statistical property,0,input,11,-2.53
+18,192672,Healthcare,statistical property,0,input,12,-2.06
+18,192672,Healthcare,statistical property,0,input,13,-2.53
+18,192672,Healthcare,statistical property,0,input,14,-3.28
+18,192672,Healthcare,statistical property,0,input,15,-3.84
+18,192672,Healthcare,statistical property,0,input,16,-3.72
+18,192672,Healthcare,statistical property,0,input,17,-4.34
+18,192672,Healthcare,statistical property,0,input,18,-3.94
+18,192672,Healthcare,statistical property,0,input,19,-3.88
+18,192672,Healthcare,statistical property,0,input,20,-3.75
+18,192672,Healthcare,statistical property,0,input,21,-3.53
+18,192672,Healthcare,statistical property,0,input,22,-3.16
+18,192672,Healthcare,statistical property,0,input,23,-2.84
+19,192030,Healthcare,summary statistics,0,input,0,155.3
+19,192030,Healthcare,summary statistics,0,input,1,160.02
+19,192030,Healthcare,summary statistics,0,input,2,160.04
+19,192030,Healthcare,summary statistics,0,input,3,158.08
+19,192030,Healthcare,summary statistics,0,input,4,157.4
+19,192030,Healthcare,summary statistics,0,input,5,155.95
+19,192030,Healthcare,summary statistics,0,input,6,157.26
+19,192030,Healthcare,summary statistics,0,input,7,154.72
+19,192030,Healthcare,summary statistics,0,input,8,147.76
+19,192030,Healthcare,summary statistics,0,input,9,146.77
+19,192030,Healthcare,summary statistics,0,input,10,142.31
+19,192030,Healthcare,summary statistics,0,input,11,141.15
+19,192030,Healthcare,summary statistics,0,input,12,144.17
+19,192030,Healthcare,summary statistics,0,input,13,144.01
+19,192030,Healthcare,summary statistics,0,input,14,142.72
+19,192030,Healthcare,summary statistics,0,input,15,142.88
+19,192030,Healthcare,summary statistics,0,input,16,151.48
+19,192030,Healthcare,summary statistics,0,input,17,150.26
+19,192030,Healthcare,summary statistics,0,input,18,143.42
+19,192030,Healthcare,summary statistics,0,input,19,148.94
+19,192030,Healthcare,summary statistics,0,input,20,153.45
+19,192030,Healthcare,summary statistics,0,input,21,157.39
+19,192030,Healthcare,summary statistics,0,input,22,162.13
+19,192030,Healthcare,summary statistics,0,input,23,156.4
+20,181975,Healthcare,descriptive_statistics,0,input,0,-958.29
+20,181975,Healthcare,descriptive_statistics,0,input,1,-961.86
+20,181975,Healthcare,descriptive_statistics,0,input,2,-959.31
+20,181975,Healthcare,descriptive_statistics,0,input,3,-958.54
+20,181975,Healthcare,descriptive_statistics,0,input,4,-964.13
+20,181975,Healthcare,descriptive_statistics,0,input,5,-969.51
+20,181975,Healthcare,descriptive_statistics,0,input,6,-973.13
+20,181975,Healthcare,descriptive_statistics,0,input,7,-975.24
+20,181975,Healthcare,descriptive_statistics,0,input,8,-980.44
+20,181975,Healthcare,descriptive_statistics,0,input,9,-986.5
+20,181975,Healthcare,descriptive_statistics,0,input,10,-990.92
+20,181975,Healthcare,descriptive_statistics,0,input,11,-992.58
+20,181975,Healthcare,descriptive_statistics,0,input,12,-990.29
+20,181975,Healthcare,descriptive_statistics,0,input,13,-994.6
+20,181975,Healthcare,descriptive_statistics,0,input,14,-1000.02
+20,181975,Healthcare,descriptive_statistics,0,input,15,-1005.38
+20,181975,Healthcare,descriptive_statistics,0,input,16,-1012.76
+20,181975,Healthcare,descriptive_statistics,0,input,17,-1017.26
+20,181975,Healthcare,descriptive_statistics,0,input,18,-1019.84
+20,181975,Healthcare,descriptive_statistics,0,input,19,-1021.04
+20,181975,Healthcare,descriptive_statistics,0,input,20,-1018.5
+20,181975,Healthcare,descriptive_statistics,0,input,21,-1015.43
+20,181975,Healthcare,descriptive_statistics,0,input,22,-1008.16
+20,181975,Healthcare,descriptive_statistics,0,input,23,-1003.08
+21,170689,Healthcare,statistical property,0,input,0,0.29
+21,170689,Healthcare,statistical property,0,input,1,0.29
+21,170689,Healthcare,statistical property,0,input,2,0.29
+21,170689,Healthcare,statistical property,0,input,3,0.29
+21,170689,Healthcare,statistical property,0,input,4,0.28
+21,170689,Healthcare,statistical property,0,input,5,0.28
+21,170689,Healthcare,statistical property,0,input,6,0.28
+21,170689,Healthcare,statistical property,0,input,7,0.28
+21,170689,Healthcare,statistical property,0,input,8,0.27
+21,170689,Healthcare,statistical property,0,input,9,0.27
+21,170689,Healthcare,statistical property,0,input,10,0.27
+21,170689,Healthcare,statistical property,0,input,11,0.27
+21,170689,Healthcare,statistical property,0,input,12,0.26
+21,170689,Healthcare,statistical property,0,input,13,0.26
+21,170689,Healthcare,statistical property,0,input,14,0.26
+21,170689,Healthcare,statistical property,0,input,15,0.26
+21,170689,Healthcare,statistical property,0,input,16,0.26
+21,170689,Healthcare,statistical property,0,input,17,0.26
+21,170689,Healthcare,statistical property,0,input,18,0.26
+21,170689,Healthcare,statistical property,0,input,19,0.25
+21,170689,Healthcare,statistical property,0,input,20,0.25
+21,170689,Healthcare,statistical property,0,input,21,0.25
+21,170689,Healthcare,statistical property,0,input,22,0.25
+21,170689,Healthcare,statistical property,0,input,23,0.25
+22,179212,Healthcare,descriptive statistics,0,input,0,-37816.85
+22,179212,Healthcare,descriptive statistics,0,input,1,-37569.72
+22,179212,Healthcare,descriptive statistics,0,input,2,-37520.37
+22,179212,Healthcare,descriptive statistics,0,input,3,-37724.42
+22,179212,Healthcare,descriptive statistics,0,input,4,-37945.4
+22,179212,Healthcare,descriptive statistics,0,input,5,-37850.31
+22,179212,Healthcare,descriptive statistics,0,input,6,-37605.63
+22,179212,Healthcare,descriptive statistics,0,input,7,-37524.74
+22,179212,Healthcare,descriptive statistics,0,input,8,-37694.4
+22,179212,Healthcare,descriptive statistics,0,input,9,-37940.48
+22,179212,Healthcare,descriptive statistics,0,input,10,-37887.61
+22,179212,Healthcare,descriptive statistics,0,input,11,-37615.5
+22,179212,Healthcare,descriptive statistics,0,input,12,-37495.44
+22,179212,Healthcare,descriptive statistics,0,input,13,-37658.26
+22,179212,Healthcare,descriptive statistics,0,input,14,-37917.11
+22,179212,Healthcare,descriptive statistics,0,input,15,-37899.15
+22,179212,Healthcare,descriptive statistics,0,input,16,-37662.48
+22,179212,Healthcare,descriptive statistics,0,input,17,-37518.6
+22,179212,Healthcare,descriptive statistics,0,input,18,-37615.62
+22,179212,Healthcare,descriptive statistics,0,input,19,-37874.31
+22,179212,Healthcare,descriptive statistics,0,input,20,-37910.81
+22,179212,Healthcare,descriptive statistics,0,input,21,-37672.58
+22,179212,Healthcare,descriptive statistics,0,input,22,-37500.81
+22,179212,Healthcare,descriptive statistics,0,input,23,-37574.99
+23,191944,Traffic,mean calculation,0,input,0,393.0
+23,191944,Traffic,mean calculation,0,input,1,295.0
+23,191944,Traffic,mean calculation,0,input,2,173.0
+23,191944,Traffic,mean calculation,0,input,3,123.0
+23,191944,Traffic,mean calculation,0,input,4,73.0
+23,191944,Traffic,mean calculation,0,input,5,126.0
+23,191944,Traffic,mean calculation,0,input,6,50.0
+23,191944,Traffic,mean calculation,0,input,7,23.0
+23,191944,Traffic,mean calculation,0,input,8,9.0
+23,191944,Traffic,mean calculation,0,input,9,11.0
+23,191944,Traffic,mean calculation,0,input,10,7.0
+23,191944,Traffic,mean calculation,0,input,11,11.0
+23,191944,Traffic,mean calculation,0,input,12,43.0
+23,191944,Traffic,mean calculation,0,input,13,100.0
+23,191944,Traffic,mean calculation,0,input,14,241.0
+23,191944,Traffic,mean calculation,0,input,15,502.0
+23,191944,Traffic,mean calculation,0,input,16,540.0
+23,191944,Traffic,mean calculation,0,input,17,362.0
+23,191944,Traffic,mean calculation,0,input,18,246.0
+23,191944,Traffic,mean calculation,0,input,19,876.0
+23,191944,Traffic,mean calculation,0,input,20,766.0
+23,191944,Traffic,mean calculation,0,input,21,341.0
+23,191944,Traffic,mean calculation,0,input,22,253.0
+23,191944,Traffic,mean calculation,0,input,23,280.0
+24,181099,Healthcare,descriptive_statistics,0,input,0,-7143.95
+24,181099,Healthcare,descriptive_statistics,0,input,1,-7142.9
+24,181099,Healthcare,descriptive_statistics,0,input,2,-7141.44
+24,181099,Healthcare,descriptive_statistics,0,input,3,-7140.72
+24,181099,Healthcare,descriptive_statistics,0,input,4,-7139.82
+24,181099,Healthcare,descriptive_statistics,0,input,5,-7139.1
+24,181099,Healthcare,descriptive_statistics,0,input,6,-7138.88
+24,181099,Healthcare,descriptive_statistics,0,input,7,-7139.34
+24,181099,Healthcare,descriptive_statistics,0,input,8,-7135.76
+24,181099,Healthcare,descriptive_statistics,0,input,9,-7130.12
+24,181099,Healthcare,descriptive_statistics,0,input,10,-7129.16
+24,181099,Healthcare,descriptive_statistics,0,input,11,-7129.15
+24,181099,Healthcare,descriptive_statistics,0,input,12,-7129.58
+24,181099,Healthcare,descriptive_statistics,0,input,13,-7123.7
+24,181099,Healthcare,descriptive_statistics,0,input,14,-7111.57
+24,181099,Healthcare,descriptive_statistics,0,input,15,-7112.02
+24,181099,Healthcare,descriptive_statistics,0,input,16,-7121.54
+24,181099,Healthcare,descriptive_statistics,0,input,17,-7132.7
+24,181099,Healthcare,descriptive_statistics,0,input,18,-7143.04
+24,181099,Healthcare,descriptive_statistics,0,input,19,-7148.88
+24,181099,Healthcare,descriptive_statistics,0,input,20,-7150.74
+24,181099,Healthcare,descriptive_statistics,0,input,21,-7154.8
+24,181099,Healthcare,descriptive_statistics,0,input,22,-7160.56
+24,181099,Healthcare,descriptive_statistics,0,input,23,-7164.4
+25,185425,Healthcare,statistical_summary,0,input,0,0.26
+25,185425,Healthcare,statistical_summary,0,input,1,0.26
+25,185425,Healthcare,statistical_summary,0,input,2,0.25
+25,185425,Healthcare,statistical_summary,0,input,3,0.24
+25,185425,Healthcare,statistical_summary,0,input,4,0.24
+25,185425,Healthcare,statistical_summary,0,input,5,0.23
+25,185425,Healthcare,statistical_summary,0,input,6,0.23
+25,185425,Healthcare,statistical_summary,0,input,7,0.22
+25,185425,Healthcare,statistical_summary,0,input,8,0.22
+25,185425,Healthcare,statistical_summary,0,input,9,0.22
+25,185425,Healthcare,statistical_summary,0,input,10,0.22
+25,185425,Healthcare,statistical_summary,0,input,11,0.23
+25,185425,Healthcare,statistical_summary,0,input,12,0.23
+25,185425,Healthcare,statistical_summary,0,input,13,0.25
+25,185425,Healthcare,statistical_summary,0,input,14,0.26
+25,185425,Healthcare,statistical_summary,0,input,15,0.29
+25,185425,Healthcare,statistical_summary,0,input,16,0.31
+25,185425,Healthcare,statistical_summary,0,input,17,0.34
+25,185425,Healthcare,statistical_summary,0,input,18,0.37
+25,185425,Healthcare,statistical_summary,0,input,19,0.41
+25,185425,Healthcare,statistical_summary,0,input,20,0.44
+25,185425,Healthcare,statistical_summary,0,input,21,0.47
+25,185425,Healthcare,statistical_summary,0,input,22,0.5
+25,185425,Healthcare,statistical_summary,0,input,23,0.52
+26,186997,Healthcare,summary statistics,0,input,0,-0.64
+26,186997,Healthcare,summary statistics,0,input,1,-0.48
+26,186997,Healthcare,summary statistics,0,input,2,-0.4
+26,186997,Healthcare,summary statistics,0,input,3,-0.38
+26,186997,Healthcare,summary statistics,0,input,4,-0.37
+26,186997,Healthcare,summary statistics,0,input,5,-0.34
+26,186997,Healthcare,summary statistics,0,input,6,-0.31
+26,186997,Healthcare,summary statistics,0,input,7,-0.27
+26,186997,Healthcare,summary statistics,0,input,8,-0.24
+26,186997,Healthcare,summary statistics,0,input,9,-0.22
+26,186997,Healthcare,summary statistics,0,input,10,-0.18
+26,186997,Healthcare,summary statistics,0,input,11,-0.14
+27,175944,Healthcare,statistical_property_analysis,0,input,0,0.37
+27,175944,Healthcare,statistical_property_analysis,0,input,1,0.37
+27,175944,Healthcare,statistical_property_analysis,0,input,2,0.36
+27,175944,Healthcare,statistical_property_analysis,0,input,3,0.36
+27,175944,Healthcare,statistical_property_analysis,0,input,4,0.35
+27,175944,Healthcare,statistical_property_analysis,0,input,5,0.35
+27,175944,Healthcare,statistical_property_analysis,0,input,6,0.34
+27,175944,Healthcare,statistical_property_analysis,0,input,7,0.34
+27,175944,Healthcare,statistical_property_analysis,0,input,8,0.33
+27,175944,Healthcare,statistical_property_analysis,0,input,9,0.33
+27,175944,Healthcare,statistical_property_analysis,0,input,10,0.32
+27,175944,Healthcare,statistical_property_analysis,0,input,11,0.32
+27,175944,Healthcare,statistical_property_analysis,0,input,12,0.32
+27,175944,Healthcare,statistical_property_analysis,0,input,13,0.32
+27,175944,Healthcare,statistical_property_analysis,0,input,14,0.32
+27,175944,Healthcare,statistical_property_analysis,0,input,15,0.31
+27,175944,Healthcare,statistical_property_analysis,0,input,16,0.31
+27,175944,Healthcare,statistical_property_analysis,0,input,17,0.31
+27,175944,Healthcare,statistical_property_analysis,0,input,18,0.3
+27,175944,Healthcare,statistical_property_analysis,0,input,19,0.3
+27,175944,Healthcare,statistical_property_analysis,0,input,20,0.3
+27,175944,Healthcare,statistical_property_analysis,0,input,21,0.3
+27,175944,Healthcare,statistical_property_analysis,0,input,22,0.3
+27,175944,Healthcare,statistical_property_analysis,0,input,23,0.29
+28,187841,Healthcare,statistical_summary,0,input,0,35.44
+28,187841,Healthcare,statistical_summary,0,input,1,34.97
+28,187841,Healthcare,statistical_summary,0,input,2,34.72
+28,187841,Healthcare,statistical_summary,0,input,3,33.88
+28,187841,Healthcare,statistical_summary,0,input,4,33.06
+28,187841,Healthcare,statistical_summary,0,input,5,34.06
+28,187841,Healthcare,statistical_summary,0,input,6,35.12
+28,187841,Healthcare,statistical_summary,0,input,7,34.59
+28,187841,Healthcare,statistical_summary,0,input,8,32.75
+28,187841,Healthcare,statistical_summary,0,input,9,36.94
+28,187841,Healthcare,statistical_summary,0,input,10,39.78
+28,187841,Healthcare,statistical_summary,0,input,11,40.91
+28,187841,Healthcare,statistical_summary,0,input,12,41.31
+28,187841,Healthcare,statistical_summary,0,input,13,42.16
+28,187841,Healthcare,statistical_summary,0,input,14,42.75
+28,187841,Healthcare,statistical_summary,0,input,15,42.03
+28,187841,Healthcare,statistical_summary,0,input,16,40.75
+28,187841,Healthcare,statistical_summary,0,input,17,40.16
+28,187841,Healthcare,statistical_summary,0,input,18,40.31
+28,187841,Healthcare,statistical_summary,0,input,19,39.22
+28,187841,Healthcare,statistical_summary,0,input,20,36.94
+28,187841,Healthcare,statistical_summary,0,input,21,35.44
+28,187841,Healthcare,statistical_summary,0,input,22,34.97
+28,187841,Healthcare,statistical_summary,0,input,23,34.72
+29,174228,Healthcare,statistical_summary,0,input,0,6035.33
+29,174228,Healthcare,statistical_summary,0,input,1,6021.69
+29,174228,Healthcare,statistical_summary,0,input,2,6016.33
+29,174228,Healthcare,statistical_summary,0,input,3,6023.24
+29,174228,Healthcare,statistical_summary,0,input,4,6023.42
+29,174228,Healthcare,statistical_summary,0,input,5,6023.37
+29,174228,Healthcare,statistical_summary,0,input,6,5998.84
+29,174228,Healthcare,statistical_summary,0,input,7,6005.1
+29,174228,Healthcare,statistical_summary,0,input,8,6011.05
+29,174228,Healthcare,statistical_summary,0,input,9,6009.5
+29,174228,Healthcare,statistical_summary,0,input,10,6010.46
+29,174228,Healthcare,statistical_summary,0,input,11,6012.04
+29,174228,Healthcare,statistical_summary,0,input,12,6018.12
+29,174228,Healthcare,statistical_summary,0,input,13,6022.86
+29,174228,Healthcare,statistical_summary,0,input,14,6028.2
+29,174228,Healthcare,statistical_summary,0,input,15,6026.43
+29,174228,Healthcare,statistical_summary,0,input,16,6035.26
+29,174228,Healthcare,statistical_summary,0,input,17,6048.3
+29,174228,Healthcare,statistical_summary,0,input,18,6054.88
+29,174228,Healthcare,statistical_summary,0,input,19,6056.59
+29,174228,Healthcare,statistical_summary,0,input,20,6047.63
+29,174228,Healthcare,statistical_summary,0,input,21,6043.37
+29,174228,Healthcare,statistical_summary,0,input,22,6048.06
+29,174228,Healthcare,statistical_summary,0,input,23,6049.99
+30,176013,Healthcare,summary statistics,0,input,0,0.4
+30,176013,Healthcare,summary statistics,0,input,1,0.44
+30,176013,Healthcare,summary statistics,0,input,2,0.48
+30,176013,Healthcare,summary statistics,0,input,3,0.53
+30,176013,Healthcare,summary statistics,0,input,4,0.57
+30,176013,Healthcare,summary statistics,0,input,5,0.61
+30,176013,Healthcare,summary statistics,0,input,6,0.65
+30,176013,Healthcare,summary statistics,0,input,7,0.68
+30,176013,Healthcare,summary statistics,0,input,8,0.7
+30,176013,Healthcare,summary statistics,0,input,9,0.72
+30,176013,Healthcare,summary statistics,0,input,10,0.73
+30,176013,Healthcare,summary statistics,0,input,11,0.73
+30,176013,Healthcare,summary statistics,0,input,12,0.73
+30,176013,Healthcare,summary statistics,0,input,13,0.73
+30,176013,Healthcare,summary statistics,0,input,14,0.72
+30,176013,Healthcare,summary statistics,0,input,15,0.71
+30,176013,Healthcare,summary statistics,0,input,16,0.7
+30,176013,Healthcare,summary statistics,0,input,17,0.69
+30,176013,Healthcare,summary statistics,0,input,18,0.68
+30,176013,Healthcare,summary statistics,0,input,19,0.66
+30,176013,Healthcare,summary statistics,0,input,20,0.65
+30,176013,Healthcare,summary statistics,0,input,21,0.63
+30,176013,Healthcare,summary statistics,0,input,22,0.62
+30,176013,Healthcare,summary statistics,0,input,23,0.6
+31,176106,Healthcare,statistical properties,0,input,0,10.0
+31,176106,Healthcare,statistical properties,0,input,1,60.0
+31,176106,Healthcare,statistical properties,0,input,2,107.0
+31,176106,Healthcare,statistical properties,0,input,3,148.0
+31,176106,Healthcare,statistical properties,0,input,4,190.0
+31,176106,Healthcare,statistical properties,0,input,5,223.0
+31,176106,Healthcare,statistical properties,0,input,6,250.5
+31,176106,Healthcare,statistical properties,0,input,7,272.5
+31,176106,Healthcare,statistical properties,0,input,8,286.0
+31,176106,Healthcare,statistical properties,0,input,9,298.0
+31,176106,Healthcare,statistical properties,0,input,10,299.5
+32,169068,Web,statistical summary,0,input,0,24.0
+32,169068,Web,statistical summary,0,input,1,14.0
+32,169068,Web,statistical summary,0,input,2,17.0
+32,169068,Web,statistical summary,0,input,3,11.0
+32,169068,Web,statistical summary,0,input,4,17.0
+32,169068,Web,statistical summary,0,input,5,7.0
+32,169068,Web,statistical summary,0,input,6,8.0
+32,169068,Web,statistical summary,0,input,7,17.0
+32,169068,Web,statistical summary,0,input,8,10.0
+32,169068,Web,statistical summary,0,input,9,13.0
+32,169068,Web,statistical summary,0,input,10,9.0
+32,169068,Web,statistical summary,0,input,11,9.0
+32,169068,Web,statistical summary,0,input,12,12.0
+32,169068,Web,statistical summary,0,input,13,7.0
+32,169068,Web,statistical summary,0,input,14,20.0
+32,169068,Web,statistical summary,0,input,15,12.0
+32,169068,Web,statistical summary,0,input,16,10.0
+32,169068,Web,statistical summary,0,input,17,6.0
+32,169068,Web,statistical summary,0,input,18,24.0
+32,169068,Web,statistical summary,0,input,19,8.0
+32,169068,Web,statistical summary,0,input,20,11.0
+32,169068,Web,statistical summary,0,input,21,13.0
+32,169068,Web,statistical summary,0,input,22,16.0
+32,169068,Web,statistical summary,0,input,23,11.0
+33,167931,Healthcare,statistical property analysis,0,input,0,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,1,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,2,-0.17
+33,167931,Healthcare,statistical property analysis,0,input,3,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,4,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,5,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,6,-0.15
+33,167931,Healthcare,statistical property analysis,0,input,7,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,8,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,9,-0.17
+33,167931,Healthcare,statistical property analysis,0,input,10,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,11,-0.18
+33,167931,Healthcare,statistical property analysis,0,input,12,-0.17
+33,167931,Healthcare,statistical property analysis,0,input,13,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,14,-0.19
+33,167931,Healthcare,statistical property analysis,0,input,15,-0.18
+33,167931,Healthcare,statistical property analysis,0,input,16,-0.17
+33,167931,Healthcare,statistical property analysis,0,input,17,-0.18
+33,167931,Healthcare,statistical property analysis,0,input,18,-0.18
+33,167931,Healthcare,statistical property analysis,0,input,19,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,20,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,21,-0.17
+33,167931,Healthcare,statistical property analysis,0,input,22,-0.16
+33,167931,Healthcare,statistical property analysis,0,input,23,-0.16
+34,192171,Healthcare,statistics,0,input,0,-4191.83
+34,192171,Healthcare,statistics,0,input,1,-4193.95
+34,192171,Healthcare,statistics,0,input,2,-4197.52
+34,192171,Healthcare,statistics,0,input,3,-4191.97
+34,192171,Healthcare,statistics,0,input,4,-4194.47
+34,192171,Healthcare,statistics,0,input,5,-4196.05
+34,192171,Healthcare,statistics,0,input,6,-4191.59
+34,192171,Healthcare,statistics,0,input,7,-4188.59
+34,192171,Healthcare,statistics,0,input,8,-4185.21
+34,192171,Healthcare,statistics,0,input,9,-4183.28
+34,192171,Healthcare,statistics,0,input,10,-4179.07
+34,192171,Healthcare,statistics,0,input,11,-4185.32
+34,192171,Healthcare,statistics,0,input,12,-4184.66
+34,192171,Healthcare,statistics,0,input,13,-4181.28
+34,192171,Healthcare,statistics,0,input,14,-4181.89
+34,192171,Healthcare,statistics,0,input,15,-4184.42
+34,192171,Healthcare,statistics,0,input,16,-4189.11
+35,178538,Healthcare,statistical properties,0,input,0,700.98
+35,178538,Healthcare,statistical properties,0,input,1,704.13
+35,178538,Healthcare,statistical properties,0,input,2,703.61
+35,178538,Healthcare,statistical properties,0,input,3,703.03
+35,178538,Healthcare,statistical properties,0,input,4,707.11
+35,178538,Healthcare,statistical properties,0,input,5,707.41
+35,178538,Healthcare,statistical properties,0,input,6,704.87
+35,178538,Healthcare,statistical properties,0,input,7,703.36
+35,178538,Healthcare,statistical properties,0,input,8,699.09
+35,178538,Healthcare,statistical properties,0,input,9,694.19
+35,178538,Healthcare,statistical properties,0,input,10,689.55
+35,178538,Healthcare,statistical properties,0,input,11,685.41
+35,178538,Healthcare,statistical properties,0,input,12,681.92
+35,178538,Healthcare,statistical properties,0,input,13,675.59
+35,178538,Healthcare,statistical properties,0,input,14,670.37
+35,178538,Healthcare,statistical properties,0,input,15,668.03
+35,178538,Healthcare,statistical properties,0,input,16,669.07
+35,178538,Healthcare,statistical properties,0,input,17,667.71
+35,178538,Healthcare,statistical properties,0,input,18,665.06
+35,178538,Healthcare,statistical properties,0,input,19,661.15
+35,178538,Healthcare,statistical properties,0,input,20,654.72
+35,178538,Healthcare,statistical properties,0,input,21,655.06
+35,178538,Healthcare,statistical properties,0,input,22,656.12
+35,178538,Healthcare,statistical properties,0,input,23,651.2
+36,186214,Healthcare,statistical property,0,input,0,3.5
+36,186214,Healthcare,statistical property,0,input,1,3.31
+36,186214,Healthcare,statistical property,0,input,2,3.34
+36,186214,Healthcare,statistical property,0,input,3,2.0
+36,186214,Healthcare,statistical property,0,input,4,3.84
+36,186214,Healthcare,statistical property,0,input,5,4.62
+36,186214,Healthcare,statistical property,0,input,6,5.03
+36,186214,Healthcare,statistical property,0,input,7,6.81
+36,186214,Healthcare,statistical property,0,input,8,7.34
+36,186214,Healthcare,statistical property,0,input,9,6.66
+36,186214,Healthcare,statistical property,0,input,10,7.16
+36,186214,Healthcare,statistical property,0,input,11,6.44
+36,186214,Healthcare,statistical property,0,input,12,6.06
+36,186214,Healthcare,statistical property,0,input,13,5.31
+36,186214,Healthcare,statistical property,0,input,14,5.12
+36,186214,Healthcare,statistical property,0,input,15,3.34
+36,186214,Healthcare,statistical property,0,input,16,3.0
+36,186214,Healthcare,statistical property,0,input,17,2.59
+36,186214,Healthcare,statistical property,0,input,18,3.19
+36,186214,Healthcare,statistical property,0,input,19,4.16
+36,186214,Healthcare,statistical property,0,input,20,5.38
+36,186214,Healthcare,statistical property,0,input,21,6.53
+36,186214,Healthcare,statistical property,0,input,22,6.88
+36,186214,Healthcare,statistical property,0,input,23,5.78
+37,163872,Healthcare,statistical_property_analysis,0,input,0,6.22
+37,163872,Healthcare,statistical_property_analysis,0,input,1,7.38
+37,163872,Healthcare,statistical_property_analysis,0,input,2,9.75
+37,163872,Healthcare,statistical_property_analysis,0,input,3,11.16
+37,163872,Healthcare,statistical_property_analysis,0,input,4,10.09
+37,163872,Healthcare,statistical_property_analysis,0,input,5,9.59
+37,163872,Healthcare,statistical_property_analysis,0,input,6,11.03
+37,163872,Healthcare,statistical_property_analysis,0,input,7,11.94
+37,163872,Healthcare,statistical_property_analysis,0,input,8,10.5
+37,163872,Healthcare,statistical_property_analysis,0,input,9,9.38
+37,163872,Healthcare,statistical_property_analysis,0,input,10,10.78
+37,163872,Healthcare,statistical_property_analysis,0,input,11,13.03
+37,163872,Healthcare,statistical_property_analysis,0,input,12,12.94
+37,163872,Healthcare,statistical_property_analysis,0,input,13,12.06
+37,163872,Healthcare,statistical_property_analysis,0,input,14,13.06
+37,163872,Healthcare,statistical_property_analysis,0,input,15,14.91
+37,163872,Healthcare,statistical_property_analysis,0,input,16,14.94
+37,163872,Healthcare,statistical_property_analysis,0,input,17,13.41
+37,163872,Healthcare,statistical_property_analysis,0,input,18,12.69
+37,163872,Healthcare,statistical_property_analysis,0,input,19,12.81
+37,163872,Healthcare,statistical_property_analysis,0,input,20,11.59
+37,163872,Healthcare,statistical_property_analysis,0,input,21,7.19
+37,163872,Healthcare,statistical_property_analysis,0,input,22,3.41
+37,163872,Healthcare,statistical_property_analysis,0,input,23,1.88
+38,164851,Healthcare,statistical_properties,0,input,0,0.34
+38,164851,Healthcare,statistical_properties,0,input,1,0.34
+38,164851,Healthcare,statistical_properties,0,input,2,0.33
+38,164851,Healthcare,statistical_properties,0,input,3,0.33
+38,164851,Healthcare,statistical_properties,0,input,4,0.32
+38,164851,Healthcare,statistical_properties,0,input,5,0.32
+38,164851,Healthcare,statistical_properties,0,input,6,0.31
+38,164851,Healthcare,statistical_properties,0,input,7,0.31
+38,164851,Healthcare,statistical_properties,0,input,8,0.3
+38,164851,Healthcare,statistical_properties,0,input,9,0.3
+38,164851,Healthcare,statistical_properties,0,input,10,0.29
+38,164851,Healthcare,statistical_properties,0,input,11,0.29
+38,164851,Healthcare,statistical_properties,0,input,12,0.28
+38,164851,Healthcare,statistical_properties,0,input,13,0.28
+38,164851,Healthcare,statistical_properties,0,input,14,0.27
+38,164851,Healthcare,statistical_properties,0,input,15,0.27
+38,164851,Healthcare,statistical_properties,0,input,16,0.26
+38,164851,Healthcare,statistical_properties,0,input,17,0.26
+38,164851,Healthcare,statistical_properties,0,input,18,0.26
+38,164851,Healthcare,statistical_properties,0,input,19,0.26
+38,164851,Healthcare,statistical_properties,0,input,20,0.26
+38,164851,Healthcare,statistical_properties,0,input,21,0.27
+38,164851,Healthcare,statistical_properties,0,input,22,0.29
+38,164851,Healthcare,statistical_properties,0,input,23,0.33
+39,184824,Healthcare,data distribution,0,input,0,-5.97
+39,184824,Healthcare,data distribution,0,input,1,-3.84
+39,184824,Healthcare,data distribution,0,input,2,-1.72
+39,184824,Healthcare,data distribution,0,input,3,1.12
+39,184824,Healthcare,data distribution,0,input,4,2.25
+39,184824,Healthcare,data distribution,0,input,5,5.66
+39,184824,Healthcare,data distribution,0,input,6,7.53
+39,184824,Healthcare,data distribution,0,input,7,7.78
+39,184824,Healthcare,data distribution,0,input,8,6.31
+39,184824,Healthcare,data distribution,0,input,9,5.41
+39,184824,Healthcare,data distribution,0,input,10,3.88
+39,184824,Healthcare,data distribution,0,input,11,1.97
+39,184824,Healthcare,data distribution,0,input,12,30.69
+39,184824,Healthcare,data distribution,0,input,13,30.25
+39,184824,Healthcare,data distribution,0,input,14,26.34
+39,184824,Healthcare,data distribution,0,input,15,28.56
+39,184824,Healthcare,data distribution,0,input,16,26.53
+39,184824,Healthcare,data distribution,0,input,17,28.44
+39,184824,Healthcare,data distribution,0,input,18,31.44
+39,184824,Healthcare,data distribution,0,input,19,33.34
+39,184824,Healthcare,data distribution,0,input,20,35.91
+39,184824,Healthcare,data distribution,0,input,21,37.78
+39,184824,Healthcare,data distribution,0,input,22,39.56
+39,184824,Healthcare,data distribution,0,input,23,39.69
+40,189259,Healthcare,statistical analysis,0,input,0,21.16
+40,189259,Healthcare,statistical analysis,0,input,1,20.66
+40,189259,Healthcare,statistical analysis,0,input,2,21.47
+40,189259,Healthcare,statistical analysis,0,input,3,23.53
+40,189259,Healthcare,statistical analysis,0,input,4,23.59
+40,189259,Healthcare,statistical analysis,0,input,5,21.84
+40,189259,Healthcare,statistical analysis,0,input,6,21.0
+40,189259,Healthcare,statistical analysis,0,input,7,22.22
+40,189259,Healthcare,statistical analysis,0,input,8,22.84
+40,189259,Healthcare,statistical analysis,0,input,9,21.56
+40,189259,Healthcare,statistical analysis,0,input,10,20.38
+40,189259,Healthcare,statistical analysis,0,input,11,21.69
+40,189259,Healthcare,statistical analysis,0,input,12,23.12
+40,189259,Healthcare,statistical analysis,0,input,13,21.72
+40,189259,Healthcare,statistical analysis,0,input,14,18.97
+40,189259,Healthcare,statistical analysis,0,input,15,18.41
+40,189259,Healthcare,statistical analysis,0,input,16,18.69
+40,189259,Healthcare,statistical analysis,0,input,17,17.81
+40,189259,Healthcare,statistical analysis,0,input,18,16.38
+40,189259,Healthcare,statistical analysis,0,input,19,17.81
+40,189259,Healthcare,statistical analysis,0,input,20,21.66
+40,189259,Healthcare,statistical analysis,0,input,21,24.91
+40,189259,Healthcare,statistical analysis,0,input,22,25.81
+40,189259,Healthcare,statistical analysis,0,input,23,27.25
+41,172738,Healthcare,statistical properties,0,input,0,-2395.82
+41,172738,Healthcare,statistical properties,0,input,1,-2390.87
+41,172738,Healthcare,statistical properties,0,input,2,-2389.37
+41,172738,Healthcare,statistical properties,0,input,3,-2389.97
+41,172738,Healthcare,statistical properties,0,input,4,-2390.24
+41,172738,Healthcare,statistical properties,0,input,5,-2390.49
+41,172738,Healthcare,statistical properties,0,input,6,-2387.44
+41,172738,Healthcare,statistical properties,0,input,7,-2388.1
+41,172738,Healthcare,statistical properties,0,input,8,-2389.74
+41,172738,Healthcare,statistical properties,0,input,9,-2389.83
+41,172738,Healthcare,statistical properties,0,input,10,-2391.25
+41,172738,Healthcare,statistical properties,0,input,11,-2393.44
+41,172738,Healthcare,statistical properties,0,input,12,-2392.24
+41,172738,Healthcare,statistical properties,0,input,13,-2390.62
+41,172738,Healthcare,statistical properties,0,input,14,-2390.83
+41,172738,Healthcare,statistical properties,0,input,15,-2392.52
+41,172738,Healthcare,statistical properties,0,input,16,-2392.8
+41,172738,Healthcare,statistical properties,0,input,17,-2394.46
+41,172738,Healthcare,statistical properties,0,input,18,-2397.3
+41,172738,Healthcare,statistical properties,0,input,19,-2394.54
+41,172738,Healthcare,statistical properties,0,input,20,-2388.88
+41,172738,Healthcare,statistical properties,0,input,21,-2388.16
+41,172738,Healthcare,statistical properties,0,input,22,-2392.69
+41,172738,Healthcare,statistical properties,0,input,23,-2392.44

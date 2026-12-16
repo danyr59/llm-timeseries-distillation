@@ -1,0 +1,967 @@
+seed_index,seed_id,dominio,tipo_tarea,canal,split,paso,valor
+1,160423,Traffic,trend_analysis,0,input,0,305.0
+1,160423,Traffic,trend_analysis,0,input,1,653.0
+1,160423,Traffic,trend_analysis,0,input,2,1511.0
+1,160423,Traffic,trend_analysis,0,input,3,750.0
+1,160423,Traffic,trend_analysis,0,input,4,331.0
+1,160423,Traffic,trend_analysis,0,input,5,265.0
+1,160423,Traffic,trend_analysis,0,input,6,800.0
+1,160423,Traffic,trend_analysis,0,input,7,829.0
+1,160423,Traffic,trend_analysis,0,input,8,384.0
+1,160423,Traffic,trend_analysis,0,input,9,404.0
+1,160423,Traffic,trend_analysis,0,input,10,799.0
+1,160423,Traffic,trend_analysis,0,input,11,1511.0
+1,160423,Traffic,trend_analysis,0,input,12,590.0
+1,160423,Traffic,trend_analysis,0,input,13,224.0
+1,160423,Traffic,trend_analysis,0,input,14,93.0
+1,160423,Traffic,trend_analysis,0,input,15,45.0
+1,160423,Traffic,trend_analysis,0,input,16,16.0
+1,160423,Traffic,trend_analysis,0,input,17,13.0
+1,160423,Traffic,trend_analysis,0,input,18,5.0
+1,160423,Traffic,trend_analysis,0,input,19,2.0
+1,160423,Traffic,trend_analysis,0,input,20,1.0
+1,160423,Traffic,trend_analysis,0,input,21,1.0
+1,160423,Traffic,trend_analysis,0,input,22,1.0
+1,160423,Traffic,trend_analysis,0,input,23,29.0
+2,158851,Traffic,cyclical_patterns,0,input,0,270.5
+2,158851,Traffic,cyclical_patterns,0,input,1,298.0
+2,158851,Traffic,cyclical_patterns,0,input,2,470.0
+2,158851,Traffic,cyclical_patterns,0,input,3,660.0
+2,158851,Traffic,cyclical_patterns,0,input,4,684.0
+2,158851,Traffic,cyclical_patterns,0,input,5,716.0
+2,158851,Traffic,cyclical_patterns,0,input,6,588.0
+2,158851,Traffic,cyclical_patterns,0,input,7,598.0
+2,158851,Traffic,cyclical_patterns,0,input,8,556.0
+2,158851,Traffic,cyclical_patterns,0,input,9,494.0
+2,158851,Traffic,cyclical_patterns,0,input,10,435.0
+2,158851,Traffic,cyclical_patterns,0,input,11,442.0
+2,158851,Traffic,cyclical_patterns,0,input,12,287.0
+2,158851,Traffic,cyclical_patterns,0,input,13,157.0
+2,158851,Traffic,cyclical_patterns,0,input,14,121.0
+2,158851,Traffic,cyclical_patterns,0,input,15,70.0
+2,158851,Traffic,cyclical_patterns,0,input,16,51.0
+2,158851,Traffic,cyclical_patterns,0,input,17,16.0
+2,158851,Traffic,cyclical_patterns,0,input,18,19.0
+2,158851,Traffic,cyclical_patterns,0,input,19,11.0
+2,158851,Traffic,cyclical_patterns,0,input,20,19.0
+2,158851,Traffic,cyclical_patterns,0,input,21,44.0
+2,158851,Traffic,cyclical_patterns,0,input,22,217.0
+2,158851,Traffic,cyclical_patterns,0,input,23,726.0
+3,161817,Traffic,pattern_recognition,0,input,0,640.0
+3,161817,Traffic,pattern_recognition,0,input,1,523.0
+3,161817,Traffic,pattern_recognition,0,input,2,404.0
+3,161817,Traffic,pattern_recognition,0,input,3,370.0
+3,161817,Traffic,pattern_recognition,0,input,4,245.0
+3,161817,Traffic,pattern_recognition,0,input,5,168.0
+3,161817,Traffic,pattern_recognition,0,input,6,58.0
+3,161817,Traffic,pattern_recognition,0,input,7,63.0
+3,161817,Traffic,pattern_recognition,0,input,8,42.0
+3,161817,Traffic,pattern_recognition,0,input,9,31.0
+3,161817,Traffic,pattern_recognition,0,input,10,38.0
+3,161817,Traffic,pattern_recognition,0,input,11,43.0
+3,161817,Traffic,pattern_recognition,0,input,12,72.0
+3,161817,Traffic,pattern_recognition,0,input,13,231.0
+3,161817,Traffic,pattern_recognition,0,input,14,357.0
+3,161817,Traffic,pattern_recognition,0,input,15,347.0
+3,161817,Traffic,pattern_recognition,0,input,16,374.0
+3,161817,Traffic,pattern_recognition,0,input,17,587.0
+3,161817,Traffic,pattern_recognition,0,input,18,910.0
+3,161817,Traffic,pattern_recognition,0,input,19,814.0
+3,161817,Traffic,pattern_recognition,0,input,20,616.0
+3,161817,Traffic,pattern_recognition,0,input,21,617.0
+3,161817,Traffic,pattern_recognition,0,input,22,640.0
+3,161817,Traffic,pattern_recognition,0,input,23,853.0
+4,160878,Traffic,trend_analysis,0,input,0,17.0
+4,160878,Traffic,trend_analysis,0,input,1,43.0
+4,160878,Traffic,trend_analysis,0,input,2,37.0
+4,160878,Traffic,trend_analysis,0,input,3,52.0
+4,160878,Traffic,trend_analysis,0,input,4,91.0
+4,160878,Traffic,trend_analysis,0,input,5,152.0
+4,160878,Traffic,trend_analysis,0,input,6,229.0
+4,160878,Traffic,trend_analysis,0,input,7,211.0
+4,160878,Traffic,trend_analysis,0,input,8,165.0
+4,160878,Traffic,trend_analysis,0,input,9,202.0
+4,160878,Traffic,trend_analysis,0,input,10,118.0
+4,160878,Traffic,trend_analysis,0,input,11,107.0
+4,160878,Traffic,trend_analysis,0,input,12,157.0
+4,160878,Traffic,trend_analysis,0,input,13,166.0
+4,160878,Traffic,trend_analysis,0,input,14,196.0
+4,160878,Traffic,trend_analysis,0,input,15,171.0
+4,160878,Traffic,trend_analysis,0,input,16,128.0
+4,160878,Traffic,trend_analysis,0,input,17,47.0
+4,160878,Traffic,trend_analysis,0,input,18,8.0
+4,160878,Traffic,trend_analysis,0,input,19,11.0
+4,160878,Traffic,trend_analysis,0,input,20,2.0
+4,160878,Traffic,trend_analysis,0,input,21,2.0
+4,160878,Traffic,trend_analysis,0,input,22,1.0
+4,160878,Traffic,trend_analysis,0,input,23,9.0
+5,155546,Traffic,data_simplification,0,input,0,273.0
+5,155546,Traffic,data_simplification,0,input,1,262.0
+5,155546,Traffic,data_simplification,0,input,2,407.0
+5,155546,Traffic,data_simplification,0,input,3,404.0
+5,155546,Traffic,data_simplification,0,input,4,343.0
+5,155546,Traffic,data_simplification,0,input,5,320.0
+5,155546,Traffic,data_simplification,0,input,6,289.0
+5,155546,Traffic,data_simplification,0,input,7,248.0
+5,155546,Traffic,data_simplification,0,input,8,215.0
+5,155546,Traffic,data_simplification,0,input,9,181.0
+5,155546,Traffic,data_simplification,0,input,10,146.0
+5,155546,Traffic,data_simplification,0,input,11,112.0
+5,155546,Traffic,data_simplification,0,input,12,82.0
+5,155546,Traffic,data_simplification,0,input,13,59.0
+5,155546,Traffic,data_simplification,0,input,14,42.0
+5,155546,Traffic,data_simplification,0,input,15,28.0
+5,155546,Traffic,data_simplification,0,input,16,17.0
+5,155546,Traffic,data_simplification,0,input,17,10.0
+6,157023,Traffic,trend analysis,0,input,0,31.0
+6,157023,Traffic,trend analysis,0,input,1,12.0
+6,157023,Traffic,trend analysis,0,input,2,9.0
+6,157023,Traffic,trend analysis,0,input,3,4.0
+6,157023,Traffic,trend analysis,0,input,4,11.0
+6,157023,Traffic,trend analysis,0,input,5,96.0
+6,157023,Traffic,trend analysis,0,input,6,624.0
+6,157023,Traffic,trend analysis,0,input,7,1897.0
+6,157023,Traffic,trend analysis,0,input,8,4953.0
+6,157023,Traffic,trend analysis,0,input,9,2349.0
+6,157023,Traffic,trend analysis,0,input,10,973.0
+6,157023,Traffic,trend analysis,0,input,11,809.0
+6,157023,Traffic,trend analysis,0,input,12,1075.0
+6,157023,Traffic,trend analysis,0,input,13,1181.0
+6,157023,Traffic,trend analysis,0,input,14,971.0
+6,157023,Traffic,trend analysis,0,input,15,1050.0
+6,157023,Traffic,trend analysis,0,input,16,2045.0
+6,157023,Traffic,trend analysis,0,input,17,2991.0
+6,157023,Traffic,trend analysis,0,input,18,1344.0
+6,157023,Traffic,trend analysis,0,input,19,445.0
+6,157023,Traffic,trend analysis,0,input,20,222.0
+6,157023,Traffic,trend analysis,0,input,21,144.0
+6,157023,Traffic,trend analysis,0,input,22,137.0
+6,157023,Traffic,trend analysis,0,input,23,172.0
+7,156238,Traffic,trend_analysis,0,input,0,0.0
+7,156238,Traffic,trend_analysis,0,input,1,22.0
+7,156238,Traffic,trend_analysis,0,input,2,106.0
+7,156238,Traffic,trend_analysis,0,input,3,468.0
+7,156238,Traffic,trend_analysis,0,input,4,399.0
+7,156238,Traffic,trend_analysis,0,input,5,498.0
+7,156238,Traffic,trend_analysis,0,input,6,589.0
+7,156238,Traffic,trend_analysis,0,input,7,509.0
+7,156238,Traffic,trend_analysis,0,input,8,447.0
+7,156238,Traffic,trend_analysis,0,input,9,588.0
+7,156238,Traffic,trend_analysis,0,input,10,364.0
+7,156238,Traffic,trend_analysis,0,input,11,425.0
+7,156238,Traffic,trend_analysis,0,input,12,509.0
+7,156238,Traffic,trend_analysis,0,input,13,77.0
+7,156238,Traffic,trend_analysis,0,input,14,56.0
+7,156238,Traffic,trend_analysis,0,input,15,26.0
+7,156238,Traffic,trend_analysis,0,input,16,23.0
+7,156238,Traffic,trend_analysis,0,input,17,18.0
+7,156238,Traffic,trend_analysis,0,input,18,13.0
+7,156238,Traffic,trend_analysis,0,input,19,7.0
+7,156238,Traffic,trend_analysis,0,input,20,2.0
+7,156238,Traffic,trend_analysis,0,input,21,3.0
+7,156238,Traffic,trend_analysis,0,input,22,1.0
+7,156238,Traffic,trend_analysis,0,input,23,1.0
+8,158760,Traffic,seasonality detection,0,input,0,317.0
+8,158760,Traffic,seasonality detection,0,input,1,376.0
+8,158760,Traffic,seasonality detection,0,input,2,448.0
+8,158760,Traffic,seasonality detection,0,input,3,328.0
+8,158760,Traffic,seasonality detection,0,input,4,185.0
+8,158760,Traffic,seasonality detection,0,input,5,265.0
+8,158760,Traffic,seasonality detection,0,input,6,274.0
+8,158760,Traffic,seasonality detection,0,input,7,190.0
+8,158760,Traffic,seasonality detection,0,input,8,93.0
+8,158760,Traffic,seasonality detection,0,input,9,62.0
+8,158760,Traffic,seasonality detection,0,input,10,51.0
+8,158760,Traffic,seasonality detection,0,input,11,46.0
+8,158760,Traffic,seasonality detection,0,input,12,31.0
+8,158760,Traffic,seasonality detection,0,input,13,8.0
+8,158760,Traffic,seasonality detection,0,input,14,7.0
+8,158760,Traffic,seasonality detection,0,input,15,4.0
+8,158760,Traffic,seasonality detection,0,input,16,2.0
+8,158760,Traffic,seasonality detection,0,input,17,1.0
+8,158760,Traffic,seasonality detection,0,input,18,3.0
+8,158760,Traffic,seasonality detection,0,input,19,3.0
+8,158760,Traffic,seasonality detection,0,input,20,14.0
+8,158760,Traffic,seasonality detection,0,input,21,35.0
+8,158760,Traffic,seasonality detection,0,input,22,102.0
+8,158760,Traffic,seasonality detection,0,input,23,113.0
+9,162152,Traffic,trend analysis,0,input,0,173.0
+9,162152,Traffic,trend analysis,0,input,1,123.0
+9,162152,Traffic,trend analysis,0,input,2,73.0
+9,162152,Traffic,trend analysis,0,input,3,126.0
+9,162152,Traffic,trend analysis,0,input,4,50.0
+9,162152,Traffic,trend analysis,0,input,5,23.0
+9,162152,Traffic,trend analysis,0,input,6,9.0
+9,162152,Traffic,trend analysis,0,input,7,11.0
+9,162152,Traffic,trend analysis,0,input,8,7.0
+9,162152,Traffic,trend analysis,0,input,9,11.0
+9,162152,Traffic,trend analysis,0,input,10,43.0
+9,162152,Traffic,trend analysis,0,input,11,100.0
+9,162152,Traffic,trend analysis,0,input,12,241.0
+9,162152,Traffic,trend analysis,0,input,13,502.0
+9,162152,Traffic,trend analysis,0,input,14,540.0
+9,162152,Traffic,trend analysis,0,input,15,362.0
+9,162152,Traffic,trend analysis,0,input,16,246.0
+9,162152,Traffic,trend analysis,0,input,17,876.0
+9,162152,Traffic,trend analysis,0,input,18,766.0
+9,162152,Traffic,trend analysis,0,input,19,341.0
+9,162152,Traffic,trend analysis,0,input,20,253.0
+9,162152,Traffic,trend analysis,0,input,21,280.0
+9,162152,Traffic,trend analysis,0,input,22,391.0
+9,162152,Traffic,trend analysis,0,input,23,270.0
+10,159583,Traffic,summarization,0,input,0,47.0
+10,159583,Traffic,summarization,0,input,1,26.0
+10,159583,Traffic,summarization,0,input,2,30.0
+10,159583,Traffic,summarization,0,input,3,52.0
+10,159583,Traffic,summarization,0,input,4,162.0
+10,159583,Traffic,summarization,0,input,5,278.0
+10,159583,Traffic,summarization,0,input,6,410.0
+10,159583,Traffic,summarization,0,input,7,519.0
+10,159583,Traffic,summarization,0,input,8,590.0
+10,159583,Traffic,summarization,0,input,9,604.0
+10,159583,Traffic,summarization,0,input,10,700.0
+10,159583,Traffic,summarization,0,input,11,617.0
+10,159583,Traffic,summarization,0,input,12,612.0
+10,159583,Traffic,summarization,0,input,13,733.0
+10,159583,Traffic,summarization,0,input,14,708.0
+10,159583,Traffic,summarization,0,input,15,774.0
+10,159583,Traffic,summarization,0,input,16,808.0
+10,159583,Traffic,summarization,0,input,17,893.0
+10,159583,Traffic,summarization,0,input,18,915.0
+10,159583,Traffic,summarization,0,input,19,907.0
+10,159583,Traffic,summarization,0,input,20,856.0
+10,159583,Traffic,summarization,0,input,21,639.0
+10,159583,Traffic,summarization,0,input,22,461.0
+10,159583,Traffic,summarization,0,input,23,375.0
+11,162093,Traffic,directional_trend_assessment,0,input,0,3707.0
+11,162093,Traffic,directional_trend_assessment,0,input,1,3984.0
+11,162093,Traffic,directional_trend_assessment,0,input,2,3982.0
+11,162093,Traffic,directional_trend_assessment,0,input,3,4028.0
+11,162093,Traffic,directional_trend_assessment,0,input,4,3788.0
+11,162093,Traffic,directional_trend_assessment,0,input,5,3630.0
+11,162093,Traffic,directional_trend_assessment,0,input,6,3640.0
+12,156751,Traffic,cyclical patterns,0,input,0,1064.0
+12,156751,Traffic,cyclical patterns,0,input,1,1102.0
+12,156751,Traffic,cyclical patterns,0,input,2,1098.0
+12,156751,Traffic,cyclical patterns,0,input,3,1058.0
+12,156751,Traffic,cyclical patterns,0,input,4,796.0
+12,156751,Traffic,cyclical patterns,0,input,5,404.0
+12,156751,Traffic,cyclical patterns,0,input,6,421.0
+12,156751,Traffic,cyclical patterns,0,input,7,175.0
+12,156751,Traffic,cyclical patterns,0,input,8,187.0
+12,156751,Traffic,cyclical patterns,0,input,9,74.0
+12,156751,Traffic,cyclical patterns,0,input,10,64.0
+12,156751,Traffic,cyclical patterns,0,input,11,96.0
+12,156751,Traffic,cyclical patterns,0,input,12,109.0
+12,156751,Traffic,cyclical patterns,0,input,13,223.0
+12,156751,Traffic,cyclical patterns,0,input,14,346.0
+12,156751,Traffic,cyclical patterns,0,input,15,566.0
+12,156751,Traffic,cyclical patterns,0,input,16,1050.0
+12,156751,Traffic,cyclical patterns,0,input,17,1240.0
+12,156751,Traffic,cyclical patterns,0,input,18,1625.0
+12,156751,Traffic,cyclical patterns,0,input,19,1542.0
+12,156751,Traffic,cyclical patterns,0,input,20,1537.0
+12,156751,Traffic,cyclical patterns,0,input,21,1675.0
+12,156751,Traffic,cyclical patterns,0,input,22,1441.0
+12,156751,Traffic,cyclical patterns,0,input,23,1377.0
+13,157091,Traffic,trend_analysis,0,input,0,320.0
+13,157091,Traffic,trend_analysis,0,input,1,186.0
+13,157091,Traffic,trend_analysis,0,input,2,422.0
+13,157091,Traffic,trend_analysis,0,input,3,520.0
+13,157091,Traffic,trend_analysis,0,input,4,609.0
+13,157091,Traffic,trend_analysis,0,input,5,656.0
+13,157091,Traffic,trend_analysis,0,input,6,643.0
+13,157091,Traffic,trend_analysis,0,input,7,666.0
+13,157091,Traffic,trend_analysis,0,input,8,367.0
+13,157091,Traffic,trend_analysis,0,input,9,61.0
+13,157091,Traffic,trend_analysis,0,input,10,72.0
+13,157091,Traffic,trend_analysis,0,input,11,77.0
+13,157091,Traffic,trend_analysis,0,input,12,7.0
+13,157091,Traffic,trend_analysis,0,input,13,12.0
+13,157091,Traffic,trend_analysis,0,input,14,4.0
+13,157091,Traffic,trend_analysis,0,input,15,10.0
+13,157091,Traffic,trend_analysis,0,input,16,55.0
+13,157091,Traffic,trend_analysis,0,input,17,91.0
+13,157091,Traffic,trend_analysis,0,input,18,158.0
+13,157091,Traffic,trend_analysis,0,input,19,201.0
+13,157091,Traffic,trend_analysis,0,input,20,273.0
+13,157091,Traffic,trend_analysis,0,input,21,453.0
+13,157091,Traffic,trend_analysis,0,input,22,478.0
+13,157091,Traffic,trend_analysis,0,input,23,542.0
+14,155496,Traffic,identifying_trends,0,input,0,517.0
+14,155496,Traffic,identifying_trends,0,input,1,300.0
+14,155496,Traffic,identifying_trends,0,input,2,400.0
+14,155496,Traffic,identifying_trends,0,input,3,415.0
+14,155496,Traffic,identifying_trends,0,input,4,537.0
+14,155496,Traffic,identifying_trends,0,input,5,961.0
+14,155496,Traffic,identifying_trends,0,input,6,1605.0
+14,155496,Traffic,identifying_trends,0,input,7,2276.0
+14,155496,Traffic,identifying_trends,0,input,8,2860.0
+14,155496,Traffic,identifying_trends,0,input,9,3066.0
+14,155496,Traffic,identifying_trends,0,input,10,3180.0
+14,155496,Traffic,identifying_trends,0,input,11,3160.0
+14,155496,Traffic,identifying_trends,0,input,12,3376.0
+14,155496,Traffic,identifying_trends,0,input,13,3003.0
+14,155496,Traffic,identifying_trends,0,input,14,2898.0
+14,155496,Traffic,identifying_trends,0,input,15,3380.0
+14,155496,Traffic,identifying_trends,0,input,16,3100.0
+14,155496,Traffic,identifying_trends,0,input,17,2070.0
+14,155496,Traffic,identifying_trends,0,input,18,1035.0
+14,155496,Traffic,identifying_trends,0,input,19,597.0
+15,156274,Traffic,mean_calculation,0,input,0,80.0
+15,156274,Traffic,mean_calculation,0,input,1,171.0
+15,156274,Traffic,mean_calculation,0,input,2,328.0
+15,156274,Traffic,mean_calculation,0,input,3,710.0
+15,156274,Traffic,mean_calculation,0,input,4,1262.0
+15,156274,Traffic,mean_calculation,0,input,5,2288.0
+15,156274,Traffic,mean_calculation,0,input,6,2659.0
+15,156274,Traffic,mean_calculation,0,input,7,3232.0
+16,155307,Traffic,statistical property,0,input,0,0.0
+16,155307,Traffic,statistical property,0,input,1,8.0
+16,155307,Traffic,statistical property,0,input,2,43.0
+16,155307,Traffic,statistical property,0,input,3,103.0
+16,155307,Traffic,statistical property,0,input,4,88.0
+16,155307,Traffic,statistical property,0,input,5,51.0
+16,155307,Traffic,statistical property,0,input,6,35.0
+16,155307,Traffic,statistical property,0,input,7,36.0
+16,155307,Traffic,statistical property,0,input,8,62.0
+16,155307,Traffic,statistical property,0,input,9,58.0
+16,155307,Traffic,statistical property,0,input,10,36.0
+16,155307,Traffic,statistical property,0,input,11,60.0
+16,155307,Traffic,statistical property,0,input,12,47.0
+16,155307,Traffic,statistical property,0,input,13,66.0
+16,155307,Traffic,statistical property,0,input,14,29.0
+16,155307,Traffic,statistical property,0,input,15,12.0
+16,155307,Traffic,statistical property,0,input,16,9.0
+16,155307,Traffic,statistical property,0,input,17,14.0
+16,155307,Traffic,statistical property,0,input,18,3.0
+16,155307,Traffic,statistical property,0,input,19,6.0
+16,155307,Traffic,statistical property,0,input,20,0.0
+16,155307,Traffic,statistical property,0,input,21,0.0
+16,155307,Traffic,statistical property,0,input,22,2.0
+16,155307,Traffic,statistical property,0,input,23,1.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,0,285.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,1,297.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,2,241.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,3,225.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,4,249.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,5,301.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,6,245.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,7,175.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,8,188.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,9,123.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,10,65.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,11,46.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,12,17.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,13,15.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,14,6.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,15,7.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,16,2.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,17,19.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,18,43.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,19,121.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,20,373.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,21,319.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,22,376.0
+17,161754,Traffic,cyclic_pattern_recognition,0,input,23,442.0
+18,170451,Traffic,forecasting,0,input,0,931.0
+18,170451,Traffic,forecasting,0,input,1,2106.0
+18,170451,Traffic,forecasting,0,input,2,1232.0
+18,170451,Traffic,forecasting,0,input,3,932.0
+18,170451,Traffic,forecasting,0,input,4,694.0
+18,170451,Traffic,forecasting,0,input,5,1488.0
+18,170451,Traffic,forecasting,0,input,6,1855.0
+18,170451,Traffic,forecasting,0,input,7,974.0
+18,170451,Traffic,forecasting,0,input,8,777.0
+18,170451,Traffic,forecasting,0,input,9,887.0
+18,170451,Traffic,forecasting,0,input,10,1541.0
+18,170451,Traffic,forecasting,0,input,11,799.0
+18,170451,Traffic,forecasting,0,input,12,377.0
+18,170451,Traffic,forecasting,0,input,13,178.0
+18,170451,Traffic,forecasting,0,input,14,110.0
+18,170451,Traffic,forecasting,0,input,15,72.0
+18,170451,Traffic,forecasting,0,input,16,74.0
+18,170451,Traffic,forecasting,0,input,17,21.0
+18,170451,Traffic,forecasting,0,input,18,7.0
+18,170451,Traffic,forecasting,0,input,19,6.0
+18,170451,Traffic,forecasting,0,input,20,11.0
+18,170451,Traffic,forecasting,0,input,21,24.0
+18,170451,Traffic,forecasting,0,input,22,47.0
+18,170451,Traffic,forecasting,0,input,23,234.0
+19,160700,Traffic,trend analysis,0,input,0,4.0
+19,160700,Traffic,trend analysis,0,input,1,2.0
+19,160700,Traffic,trend analysis,0,input,2,0.0
+19,160700,Traffic,trend analysis,0,input,3,4.0
+19,160700,Traffic,trend analysis,0,input,4,22.0
+19,160700,Traffic,trend analysis,0,input,5,59.0
+19,160700,Traffic,trend analysis,0,input,6,229.0
+19,160700,Traffic,trend analysis,0,input,7,707.0
+19,160700,Traffic,trend analysis,0,input,8,670.0
+19,160700,Traffic,trend analysis,0,input,9,621.0
+19,160700,Traffic,trend analysis,0,input,10,558.0
+19,160700,Traffic,trend analysis,0,input,11,1105.0
+19,160700,Traffic,trend analysis,0,input,12,899.0
+19,160700,Traffic,trend analysis,0,input,13,581.0
+19,160700,Traffic,trend analysis,0,input,14,578.0
+19,160700,Traffic,trend analysis,0,input,15,455.0
+19,160700,Traffic,trend analysis,0,input,16,522.0
+19,160700,Traffic,trend analysis,0,input,17,354.0
+19,160700,Traffic,trend analysis,0,input,18,205.0
+19,160700,Traffic,trend analysis,0,input,19,208.0
+19,160700,Traffic,trend analysis,0,input,20,107.0
+19,160700,Traffic,trend analysis,0,input,21,89.0
+19,160700,Traffic,trend analysis,0,input,22,41.0
+19,160700,Traffic,trend analysis,0,input,23,21.0
+20,158826,Traffic,volatility_analysis,0,input,0,5.0
+20,158826,Traffic,volatility_analysis,0,input,1,1.0
+20,158826,Traffic,volatility_analysis,0,input,2,1.0
+20,158826,Traffic,volatility_analysis,0,input,3,29.0
+20,158826,Traffic,volatility_analysis,0,input,4,308.0
+20,158826,Traffic,volatility_analysis,0,input,5,641.0
+20,158826,Traffic,volatility_analysis,0,input,6,1443.0
+20,158826,Traffic,volatility_analysis,0,input,7,755.0
+20,158826,Traffic,volatility_analysis,0,input,8,332.0
+20,158826,Traffic,volatility_analysis,0,input,9,297.0
+20,158826,Traffic,volatility_analysis,0,input,10,901.0
+20,158826,Traffic,volatility_analysis,0,input,11,906.0
+20,158826,Traffic,volatility_analysis,0,input,12,442.0
+20,158826,Traffic,volatility_analysis,0,input,13,445.0
+20,158826,Traffic,volatility_analysis,0,input,14,907.0
+20,158826,Traffic,volatility_analysis,0,input,15,1511.0
+20,158826,Traffic,volatility_analysis,0,input,16,683.0
+20,158826,Traffic,volatility_analysis,0,input,17,250.0
+20,158826,Traffic,volatility_analysis,0,input,18,100.0
+20,158826,Traffic,volatility_analysis,0,input,19,75.0
+20,158826,Traffic,volatility_analysis,0,input,20,41.0
+20,158826,Traffic,volatility_analysis,0,input,21,25.0
+20,158826,Traffic,volatility_analysis,0,input,22,7.0
+20,158826,Traffic,volatility_analysis,0,input,23,0.0
+21,159857,Traffic,statistical analysis,0,input,0,4.0
+21,159857,Traffic,statistical analysis,0,input,1,7.0
+21,159857,Traffic,statistical analysis,0,input,2,8.0
+21,159857,Traffic,statistical analysis,0,input,3,21.0
+21,159857,Traffic,statistical analysis,0,input,4,41.0
+21,159857,Traffic,statistical analysis,0,input,5,92.0
+21,159857,Traffic,statistical analysis,0,input,6,110.0
+21,159857,Traffic,statistical analysis,0,input,7,157.0
+21,159857,Traffic,statistical analysis,0,input,8,122.0
+21,159857,Traffic,statistical analysis,0,input,9,100.0
+21,159857,Traffic,statistical analysis,0,input,10,131.0
+21,159857,Traffic,statistical analysis,0,input,11,140.0
+21,159857,Traffic,statistical analysis,0,input,12,134.0
+21,159857,Traffic,statistical analysis,0,input,13,123.0
+21,159857,Traffic,statistical analysis,0,input,14,156.0
+21,159857,Traffic,statistical analysis,0,input,15,135.0
+21,159857,Traffic,statistical analysis,0,input,16,79.0
+21,159857,Traffic,statistical analysis,0,input,17,103.0
+21,159857,Traffic,statistical analysis,0,input,18,108.0
+21,159857,Traffic,statistical analysis,0,input,19,102.0
+21,159857,Traffic,statistical analysis,0,input,20,47.0
+21,159857,Traffic,statistical analysis,0,input,21,26.0
+21,159857,Traffic,statistical analysis,0,input,22,17.0
+21,159857,Traffic,statistical analysis,0,input,23,11.0
+22,156812,Traffic,statistical property,0,input,0,77.0
+22,156812,Traffic,statistical property,0,input,1,887.0
+22,156812,Traffic,statistical property,0,input,2,1541.0
+22,156812,Traffic,statistical property,0,input,3,799.0
+22,156812,Traffic,statistical property,0,input,4,377.0
+22,156812,Traffic,statistical property,0,input,5,164.0
+22,156812,Traffic,statistical property,0,input,6,146.0
+22,156812,Traffic,statistical property,0,input,7,106.0
+22,156812,Traffic,statistical property,0,input,8,79.0
+22,156812,Traffic,statistical property,0,input,9,39.0
+22,156812,Traffic,statistical property,0,input,10,10.0
+22,156812,Traffic,statistical property,0,input,11,13.0
+22,156812,Traffic,statistical property,0,input,12,7.0
+22,156812,Traffic,statistical property,0,input,13,17.0
+22,156812,Traffic,statistical property,0,input,14,72.0
+22,156812,Traffic,statistical property,0,input,15,244.0
+22,156812,Traffic,statistical property,0,input,16,853.0
+22,156812,Traffic,statistical property,0,input,17,2049.0
+22,156812,Traffic,statistical property,0,input,18,1268.0
+22,156812,Traffic,statistical property,0,input,19,704.0
+22,156812,Traffic,statistical property,0,input,20,762.0
+22,156812,Traffic,statistical property,0,input,21,1720.0
+22,156812,Traffic,statistical property,0,input,22,1668.0
+22,156812,Traffic,statistical property,0,input,23,989.0
+23,155215,Traffic,peak_identification,0,input,0,244.0
+23,155215,Traffic,peak_identification,0,input,1,675.0
+23,155215,Traffic,peak_identification,0,input,2,473.0
+23,155215,Traffic,peak_identification,0,input,3,359.0
+23,155215,Traffic,peak_identification,0,input,4,320.0
+23,155215,Traffic,peak_identification,0,input,5,186.0
+23,155215,Traffic,peak_identification,0,input,6,422.0
+23,155215,Traffic,peak_identification,0,input,7,520.0
+23,155215,Traffic,peak_identification,0,input,8,609.0
+23,155215,Traffic,peak_identification,0,input,9,656.0
+23,155215,Traffic,peak_identification,0,input,10,643.0
+23,155215,Traffic,peak_identification,0,input,11,666.0
+23,155215,Traffic,peak_identification,0,input,12,367.0
+23,155215,Traffic,peak_identification,0,input,13,61.0
+23,155215,Traffic,peak_identification,0,input,14,72.0
+23,155215,Traffic,peak_identification,0,input,15,77.0
+23,155215,Traffic,peak_identification,0,input,16,7.0
+23,155215,Traffic,peak_identification,0,input,17,12.0
+23,155215,Traffic,peak_identification,0,input,18,4.0
+23,155215,Traffic,peak_identification,0,input,19,10.0
+23,155215,Traffic,peak_identification,0,input,20,55.0
+23,155215,Traffic,peak_identification,0,input,21,91.0
+23,155215,Traffic,peak_identification,0,input,22,158.0
+23,155215,Traffic,peak_identification,0,input,23,201.0
+24,157105,Traffic,summarization,0,input,0,80.0
+24,157105,Traffic,summarization,0,input,1,63.0
+24,157105,Traffic,summarization,0,input,2,59.0
+24,157105,Traffic,summarization,0,input,3,39.0
+24,157105,Traffic,summarization,0,input,4,38.0
+24,157105,Traffic,summarization,0,input,5,18.0
+24,157105,Traffic,summarization,0,input,6,21.0
+24,157105,Traffic,summarization,0,input,7,10.0
+24,157105,Traffic,summarization,0,input,8,6.0
+24,157105,Traffic,summarization,0,input,9,4.0
+24,157105,Traffic,summarization,0,input,10,10.0
+24,157105,Traffic,summarization,0,input,11,21.0
+25,161569,Traffic,cyclical pattern recognition,0,input,0,128.0
+25,161569,Traffic,cyclical pattern recognition,0,input,1,130.0
+25,161569,Traffic,cyclical pattern recognition,0,input,2,98.0
+25,161569,Traffic,cyclical pattern recognition,0,input,3,114.0
+25,161569,Traffic,cyclical pattern recognition,0,input,4,337.0
+25,161569,Traffic,cyclical pattern recognition,0,input,5,694.0
+25,161569,Traffic,cyclical pattern recognition,0,input,6,1617.0
+25,161569,Traffic,cyclical pattern recognition,0,input,7,3480.0
+25,161569,Traffic,cyclical pattern recognition,0,input,8,3142.0
+25,161569,Traffic,cyclical pattern recognition,0,input,9,2980.0
+25,161569,Traffic,cyclical pattern recognition,0,input,10,3521.0
+25,161569,Traffic,cyclical pattern recognition,0,input,11,4364.0
+25,161569,Traffic,cyclical pattern recognition,0,input,12,4916.0
+25,161569,Traffic,cyclical pattern recognition,0,input,13,4440.0
+25,161569,Traffic,cyclical pattern recognition,0,input,14,4344.0
+25,161569,Traffic,cyclical pattern recognition,0,input,15,4621.0
+25,161569,Traffic,cyclical pattern recognition,0,input,16,5482.0
+25,161569,Traffic,cyclical pattern recognition,0,input,17,4790.0
+25,161569,Traffic,cyclical pattern recognition,0,input,18,3192.0
+25,161569,Traffic,cyclical pattern recognition,0,input,19,2330.0
+25,161569,Traffic,cyclical pattern recognition,0,input,20,2085.0
+25,161569,Traffic,cyclical pattern recognition,0,input,21,2308.0
+25,161569,Traffic,cyclical pattern recognition,0,input,22,1430.0
+25,161569,Traffic,cyclical pattern recognition,0,input,23,612.0
+26,158281,Traffic,data summarization,0,input,0,75.0
+26,158281,Traffic,data summarization,0,input,1,14.0
+26,158281,Traffic,data summarization,0,input,2,23.0
+26,158281,Traffic,data summarization,0,input,3,21.0
+26,158281,Traffic,data summarization,0,input,4,40.0
+26,158281,Traffic,data summarization,0,input,5,115.0
+26,158281,Traffic,data summarization,0,input,6,402.0
+26,158281,Traffic,data summarization,0,input,7,1033.0
+26,158281,Traffic,data summarization,0,input,8,1768.0
+26,158281,Traffic,data summarization,0,input,9,1030.0
+26,158281,Traffic,data summarization,0,input,10,722.0
+26,158281,Traffic,data summarization,0,input,11,1096.0
+26,158281,Traffic,data summarization,0,input,12,1476.0
+26,158281,Traffic,data summarization,0,input,13,1298.0
+26,158281,Traffic,data summarization,0,input,14,1129.0
+26,158281,Traffic,data summarization,0,input,15,1407.0
+26,158281,Traffic,data summarization,0,input,16,1612.0
+26,158281,Traffic,data summarization,0,input,17,2386.0
+26,158281,Traffic,data summarization,0,input,18,1420.0
+26,158281,Traffic,data summarization,0,input,19,1460.0
+26,158281,Traffic,data summarization,0,input,20,502.0
+26,158281,Traffic,data summarization,0,input,21,803.0
+26,158281,Traffic,data summarization,0,input,22,375.0
+26,158281,Traffic,data summarization,0,input,23,187.0
+27,155415,Traffic,volatility_analysis,0,input,0,1799.0
+27,155415,Traffic,volatility_analysis,0,input,1,2216.0
+27,155415,Traffic,volatility_analysis,0,input,2,1958.0
+27,155415,Traffic,volatility_analysis,0,input,3,1743.0
+27,155415,Traffic,volatility_analysis,0,input,4,1210.0
+27,155415,Traffic,volatility_analysis,0,input,5,852.0
+27,155415,Traffic,volatility_analysis,0,input,6,362.0
+27,155415,Traffic,volatility_analysis,0,input,7,187.0
+27,155415,Traffic,volatility_analysis,0,input,8,85.0
+27,155415,Traffic,volatility_analysis,0,input,9,58.0
+27,155415,Traffic,volatility_analysis,0,input,10,32.0
+27,155415,Traffic,volatility_analysis,0,input,11,63.0
+27,155415,Traffic,volatility_analysis,0,input,12,210.0
+27,155415,Traffic,volatility_analysis,0,input,13,300.0
+27,155415,Traffic,volatility_analysis,0,input,14,593.0
+27,155415,Traffic,volatility_analysis,0,input,15,772.0
+27,155415,Traffic,volatility_analysis,0,input,16,994.0
+27,155415,Traffic,volatility_analysis,0,input,17,1342.0
+27,155415,Traffic,volatility_analysis,0,input,18,1948.0
+27,155415,Traffic,volatility_analysis,0,input,19,2624.0
+27,155415,Traffic,volatility_analysis,0,input,20,1899.0
+27,155415,Traffic,volatility_analysis,0,input,21,2234.0
+27,155415,Traffic,volatility_analysis,0,input,22,2330.0
+27,155415,Traffic,volatility_analysis,0,input,23,2494.0
+28,161385,Traffic,summarization,0,input,0,1.0
+28,161385,Traffic,summarization,0,input,1,0.0
+28,161385,Traffic,summarization,0,input,2,8.0
+28,161385,Traffic,summarization,0,input,3,26.0
+28,161385,Traffic,summarization,0,input,4,91.0
+28,161385,Traffic,summarization,0,input,5,82.0
+28,161385,Traffic,summarization,0,input,6,72.0
+28,161385,Traffic,summarization,0,input,7,61.0
+28,161385,Traffic,summarization,0,input,8,61.0
+28,161385,Traffic,summarization,0,input,9,102.0
+28,161385,Traffic,summarization,0,input,10,91.0
+28,161385,Traffic,summarization,0,input,11,75.0
+28,161385,Traffic,summarization,0,input,12,88.0
+28,161385,Traffic,summarization,0,input,13,123.0
+28,161385,Traffic,summarization,0,input,14,137.0
+28,161385,Traffic,summarization,0,input,15,67.0
+28,161385,Traffic,summarization,0,input,16,60.0
+28,161385,Traffic,summarization,0,input,17,32.0
+28,161385,Traffic,summarization,0,input,18,13.0
+28,161385,Traffic,summarization,0,input,19,11.0
+28,161385,Traffic,summarization,0,input,20,2.0
+28,161385,Traffic,summarization,0,input,21,2.0
+28,161385,Traffic,summarization,0,input,22,3.0
+28,161385,Traffic,summarization,0,input,23,1.0
+29,162766,Healthcare,cyclical pattern,0,input,0,-5.94
+29,162766,Healthcare,cyclical pattern,0,input,1,-5.38
+29,162766,Healthcare,cyclical pattern,0,input,2,-3.66
+29,162766,Healthcare,cyclical pattern,0,input,3,-3.16
+29,162766,Healthcare,cyclical pattern,0,input,4,-3.38
+29,162766,Healthcare,cyclical pattern,0,input,5,-2.44
+29,162766,Healthcare,cyclical pattern,0,input,6,-0.47
+29,162766,Healthcare,cyclical pattern,0,input,7,1.16
+29,162766,Healthcare,cyclical pattern,0,input,8,1.06
+29,162766,Healthcare,cyclical pattern,0,input,9,3.47
+29,162766,Healthcare,cyclical pattern,0,input,10,2.84
+29,162766,Healthcare,cyclical pattern,0,input,11,1.31
+29,162766,Healthcare,cyclical pattern,0,input,12,0.47
+29,162766,Healthcare,cyclical pattern,0,input,13,1.88
+29,162766,Healthcare,cyclical pattern,0,input,14,3.5
+29,162766,Healthcare,cyclical pattern,0,input,15,2.91
+29,162766,Healthcare,cyclical pattern,0,input,16,3.62
+29,162766,Healthcare,cyclical pattern,0,input,17,5.41
+29,162766,Healthcare,cyclical pattern,0,input,18,-5.16
+29,162766,Healthcare,cyclical pattern,0,input,19,-6.16
+29,162766,Healthcare,cyclical pattern,0,input,20,-6.5
+29,162766,Healthcare,cyclical pattern,0,input,21,-5.12
+29,162766,Healthcare,cyclical pattern,0,input,22,-4.5
+29,162766,Healthcare,cyclical pattern,0,input,23,-5.94
+30,161389,Healthcare,pattern_recognition,0,input,0,619.04
+30,161389,Healthcare,pattern_recognition,0,input,1,614.83
+30,161389,Healthcare,pattern_recognition,0,input,2,608.21
+30,161389,Healthcare,pattern_recognition,0,input,3,606.48
+30,161389,Healthcare,pattern_recognition,0,input,4,612.27
+30,161389,Healthcare,pattern_recognition,0,input,5,616.29
+30,161389,Healthcare,pattern_recognition,0,input,6,622.32
+30,161389,Healthcare,pattern_recognition,0,input,7,633.96
+30,161389,Healthcare,pattern_recognition,0,input,8,648.48
+30,161389,Healthcare,pattern_recognition,0,input,9,658.78
+30,161389,Healthcare,pattern_recognition,0,input,10,663.38
+30,161389,Healthcare,pattern_recognition,0,input,11,667.19
+30,161389,Healthcare,pattern_recognition,0,input,12,673.12
+30,161389,Healthcare,pattern_recognition,0,input,13,673.54
+30,161389,Healthcare,pattern_recognition,0,input,14,674.06
+30,161389,Healthcare,pattern_recognition,0,input,15,677.02
+30,161389,Healthcare,pattern_recognition,0,input,16,680.9
+30,161389,Healthcare,pattern_recognition,0,input,17,686.25
+30,161389,Healthcare,pattern_recognition,0,input,18,688.58
+30,161389,Healthcare,pattern_recognition,0,input,19,688.9
+30,161389,Healthcare,pattern_recognition,0,input,20,685.12
+30,161389,Healthcare,pattern_recognition,0,input,21,681.4
+30,161389,Healthcare,pattern_recognition,0,input,22,680.48
+30,161389,Healthcare,pattern_recognition,0,input,23,684.88
+31,162082,Healthcare,pattern recognition,0,input,0,-18.09
+31,162082,Healthcare,pattern recognition,0,input,1,-17.34
+31,162082,Healthcare,pattern recognition,0,input,2,-17.19
+31,162082,Healthcare,pattern recognition,0,input,3,-16.31
+31,162082,Healthcare,pattern recognition,0,input,4,-16.38
+31,162082,Healthcare,pattern recognition,0,input,5,-15.91
+31,162082,Healthcare,pattern recognition,0,input,6,-15.41
+31,162082,Healthcare,pattern recognition,0,input,7,-14.81
+31,162082,Healthcare,pattern recognition,0,input,8,-13.03
+31,162082,Healthcare,pattern recognition,0,input,9,-10.75
+31,162082,Healthcare,pattern recognition,0,input,10,-8.31
+31,162082,Healthcare,pattern recognition,0,input,11,-6.47
+31,162082,Healthcare,pattern recognition,0,input,12,-5.34
+31,162082,Healthcare,pattern recognition,0,input,13,-4.97
+31,162082,Healthcare,pattern recognition,0,input,14,-5.59
+31,162082,Healthcare,pattern recognition,0,input,15,-4.91
+31,162082,Healthcare,pattern recognition,0,input,16,-5.41
+31,162082,Healthcare,pattern recognition,0,input,17,-5.81
+31,162082,Healthcare,pattern recognition,0,input,18,-5.28
+31,162082,Healthcare,pattern recognition,0,input,19,-4.78
+31,162082,Healthcare,pattern recognition,0,input,20,-5.28
+31,162082,Healthcare,pattern recognition,0,input,21,-5.22
+31,162082,Healthcare,pattern recognition,0,input,22,-6.5
+31,162082,Healthcare,pattern recognition,0,input,23,-6.34
+32,161688,Healthcare,patterns,0,input,0,244.0
+32,161688,Healthcare,patterns,0,input,1,163.0
+32,161688,Healthcare,patterns,0,input,2,81.0
+32,161688,Healthcare,patterns,0,input,3,0.0
+32,161688,Healthcare,patterns,0,input,4,-83.0
+32,161688,Healthcare,patterns,0,input,5,-159.0
+32,161688,Healthcare,patterns,0,input,6,-235.5
+32,161688,Healthcare,patterns,0,input,7,-311.0
+32,161688,Healthcare,patterns,0,input,8,-381.0
+32,161688,Healthcare,patterns,0,input,9,-445.0
+32,161688,Healthcare,patterns,0,input,10,-501.0
+32,161688,Healthcare,patterns,0,input,11,-549.5
+32,161688,Healthcare,patterns,0,input,12,-592.5
+32,161688,Healthcare,patterns,0,input,13,-628.5
+32,161688,Healthcare,patterns,0,input,14,-659.0
+32,161688,Healthcare,patterns,0,input,15,-685.5
+32,161688,Healthcare,patterns,0,input,16,-708.5
+32,161688,Healthcare,patterns,0,input,17,-726.0
+32,161688,Healthcare,patterns,0,input,18,-741.0
+32,161688,Healthcare,patterns,0,input,19,-750.0
+32,161688,Healthcare,patterns,0,input,20,-754.0
+32,161688,Healthcare,patterns,0,input,21,-752.0
+32,161688,Healthcare,patterns,0,input,22,-742.0
+32,161688,Healthcare,patterns,0,input,23,-723.5
+33,161814,Healthcare,pattern detection,0,input,0,-26.41
+33,161814,Healthcare,pattern detection,0,input,1,-28.09
+33,161814,Healthcare,pattern detection,0,input,2,-29.84
+33,161814,Healthcare,pattern detection,0,input,3,-30.84
+33,161814,Healthcare,pattern detection,0,input,4,-29.78
+33,161814,Healthcare,pattern detection,0,input,5,-28.59
+33,161814,Healthcare,pattern detection,0,input,6,-26.94
+33,161814,Healthcare,pattern detection,0,input,7,-23.78
+33,161814,Healthcare,pattern detection,0,input,8,-21.47
+33,161814,Healthcare,pattern detection,0,input,9,-19.28
+33,161814,Healthcare,pattern detection,0,input,10,-17.91
+33,161814,Healthcare,pattern detection,0,input,11,-17.53
+33,161814,Healthcare,pattern detection,0,input,12,-15.84
+33,161814,Healthcare,pattern detection,0,input,13,-16.59
+33,161814,Healthcare,pattern detection,0,input,14,-17.56
+33,161814,Healthcare,pattern detection,0,input,15,-17.94
+33,161814,Healthcare,pattern detection,0,input,16,-19.09
+33,161814,Healthcare,pattern detection,0,input,17,-20.22
+33,161814,Healthcare,pattern detection,0,input,18,5.28
+33,161814,Healthcare,pattern detection,0,input,19,6.44
+33,161814,Healthcare,pattern detection,0,input,20,6.69
+33,161814,Healthcare,pattern detection,0,input,21,8.16
+33,161814,Healthcare,pattern detection,0,input,22,8.81
+33,161814,Healthcare,pattern detection,0,input,23,10.84
+34,162244,Healthcare,trend_analysis,0,input,0,-50.0
+34,162244,Healthcare,trend_analysis,0,input,1,-60.0
+34,162244,Healthcare,trend_analysis,0,input,2,-70.0
+34,162244,Healthcare,trend_analysis,0,input,3,-80.0
+34,162244,Healthcare,trend_analysis,0,input,4,-90.0
+34,162244,Healthcare,trend_analysis,0,input,5,-100.0
+34,162244,Healthcare,trend_analysis,0,input,6,-110.0
+34,162244,Healthcare,trend_analysis,0,input,7,-115.0
+34,162244,Healthcare,trend_analysis,0,input,8,-120.0
+34,162244,Healthcare,trend_analysis,0,input,9,-115.0
+34,162244,Healthcare,trend_analysis,0,input,10,-110.0
+34,162244,Healthcare,trend_analysis,0,input,11,-105.0
+34,162244,Healthcare,trend_analysis,0,input,12,-95.0
+34,162244,Healthcare,trend_analysis,0,input,13,-85.0
+34,162244,Healthcare,trend_analysis,0,input,14,-75.0
+34,162244,Healthcare,trend_analysis,0,input,15,-70.0
+34,162244,Healthcare,trend_analysis,0,input,16,-60.0
+34,162244,Healthcare,trend_analysis,0,input,17,-50.0
+34,162244,Healthcare,trend_analysis,0,input,18,-40.0
+34,162244,Healthcare,trend_analysis,0,input,19,-30.0
+34,162244,Healthcare,trend_analysis,0,input,20,-20.0
+34,162244,Healthcare,trend_analysis,0,input,21,-10.0
+34,162244,Healthcare,trend_analysis,0,input,22,0.0
+34,162244,Healthcare,trend_analysis,0,input,23,10.0
+35,161542,Healthcare,cycles,0,input,0,-0.35
+35,161542,Healthcare,cycles,0,input,1,-0.62
+35,161542,Healthcare,cycles,0,input,2,-0.9
+35,161542,Healthcare,cycles,0,input,3,-1.18
+35,161542,Healthcare,cycles,0,input,4,-1.35
+35,161542,Healthcare,cycles,0,input,5,-1.4
+35,161542,Healthcare,cycles,0,input,6,-1.44
+35,161542,Healthcare,cycles,0,input,7,-1.59
+35,161542,Healthcare,cycles,0,input,8,-1.72
+35,161542,Healthcare,cycles,0,input,9,-1.73
+35,161542,Healthcare,cycles,0,input,10,-1.68
+35,161542,Healthcare,cycles,0,input,11,-1.61
+35,161542,Healthcare,cycles,0,input,12,-1.54
+35,161542,Healthcare,cycles,0,input,13,-1.43
+35,161542,Healthcare,cycles,0,input,14,-1.28
+35,161542,Healthcare,cycles,0,input,15,-1.12
+35,161542,Healthcare,cycles,0,input,16,-0.92
+35,161542,Healthcare,cycles,0,input,17,-0.73
+35,161542,Healthcare,cycles,0,input,18,-0.58
+35,161542,Healthcare,cycles,0,input,19,-0.46
+35,161542,Healthcare,cycles,0,input,20,-0.34
+35,161542,Healthcare,cycles,0,input,21,-0.26
+35,161542,Healthcare,cycles,0,input,22,-0.19
+35,161542,Healthcare,cycles,0,input,23,-0.14
+36,162418,Healthcare,pattern_recognition,0,input,0,-997.52
+36,162418,Healthcare,pattern_recognition,0,input,1,-995.41
+36,162418,Healthcare,pattern_recognition,0,input,2,-997.92
+36,162418,Healthcare,pattern_recognition,0,input,3,-989.64
+36,162418,Healthcare,pattern_recognition,0,input,4,-988.38
+36,162418,Healthcare,pattern_recognition,0,input,5,-995.46
+36,162418,Healthcare,pattern_recognition,0,input,6,-987.79
+36,162418,Healthcare,pattern_recognition,0,input,7,-984.55
+36,162418,Healthcare,pattern_recognition,0,input,8,-987.63
+36,162418,Healthcare,pattern_recognition,0,input,9,-993.32
+36,162418,Healthcare,pattern_recognition,0,input,10,-997.83
+36,162418,Healthcare,pattern_recognition,0,input,11,-994.82
+36,162418,Healthcare,pattern_recognition,0,input,12,-991.87
+36,162418,Healthcare,pattern_recognition,0,input,13,-992.96
+36,162418,Healthcare,pattern_recognition,0,input,14,-990.88
+36,162418,Healthcare,pattern_recognition,0,input,15,-990.27
+36,162418,Healthcare,pattern_recognition,0,input,16,-989.66
+36,162418,Healthcare,pattern_recognition,0,input,17,-984.37
+36,162418,Healthcare,pattern_recognition,0,input,18,-985.25
+36,162418,Healthcare,pattern_recognition,0,input,19,-983.98
+36,162418,Healthcare,pattern_recognition,0,input,20,-981.29
+36,162418,Healthcare,pattern_recognition,0,input,21,-982.7
+36,162418,Healthcare,pattern_recognition,0,input,22,-987.15
+36,162418,Healthcare,pattern_recognition,0,input,23,-992.53
+37,155474,Healthcare,seasonality_analysis,0,input,0,16.88
+37,155474,Healthcare,seasonality_analysis,0,input,1,19.06
+37,155474,Healthcare,seasonality_analysis,0,input,2,24.03
+37,155474,Healthcare,seasonality_analysis,0,input,3,22.78
+37,155474,Healthcare,seasonality_analysis,0,input,4,21.31
+37,155474,Healthcare,seasonality_analysis,0,input,5,20.34
+37,155474,Healthcare,seasonality_analysis,0,input,6,20.12
+37,155474,Healthcare,seasonality_analysis,0,input,7,20.41
+37,155474,Healthcare,seasonality_analysis,0,input,8,21.22
+37,155474,Healthcare,seasonality_analysis,0,input,9,22.69
+37,155474,Healthcare,seasonality_analysis,0,input,10,24.19
+37,155474,Healthcare,seasonality_analysis,0,input,11,25.84
+37,155474,Healthcare,seasonality_analysis,0,input,12,26.56
+37,155474,Healthcare,seasonality_analysis,0,input,13,26.88
+37,155474,Healthcare,seasonality_analysis,0,input,14,26.75
+37,155474,Healthcare,seasonality_analysis,0,input,15,26.41
+37,155474,Healthcare,seasonality_analysis,0,input,16,25.16
+37,155474,Healthcare,seasonality_analysis,0,input,17,23.78
+37,155474,Healthcare,seasonality_analysis,0,input,18,22.69
+37,155474,Healthcare,seasonality_analysis,0,input,19,21.91
+37,155474,Healthcare,seasonality_analysis,0,input,20,21.06
+37,155474,Healthcare,seasonality_analysis,0,input,21,20.0
+37,155474,Healthcare,seasonality_analysis,0,input,22,19.44
+37,155474,Healthcare,seasonality_analysis,0,input,23,18.91
+38,156298,Web,seasonality analysis,0,input,0,57.0
+38,156298,Web,seasonality analysis,0,input,1,51.0
+38,156298,Web,seasonality analysis,0,input,2,34.0
+38,156298,Web,seasonality analysis,0,input,3,66.0
+38,156298,Web,seasonality analysis,0,input,4,56.0
+38,156298,Web,seasonality analysis,0,input,5,57.0
+38,156298,Web,seasonality analysis,0,input,6,66.0
+38,156298,Web,seasonality analysis,0,input,7,59.0
+38,156298,Web,seasonality analysis,0,input,8,48.0
+38,156298,Web,seasonality analysis,0,input,9,49.0
+38,156298,Web,seasonality analysis,0,input,10,42.0
+38,156298,Web,seasonality analysis,0,input,11,74.0
+38,156298,Web,seasonality analysis,0,input,12,78.0
+38,156298,Web,seasonality analysis,0,input,13,52.0
+38,156298,Web,seasonality analysis,0,input,14,47.0
+38,156298,Web,seasonality analysis,0,input,15,88.0
+38,156298,Web,seasonality analysis,0,input,16,60.0
+38,156298,Web,seasonality analysis,0,input,17,47.0
+38,156298,Web,seasonality analysis,0,input,18,56.0
+38,156298,Web,seasonality analysis,0,input,19,64.0
+38,156298,Web,seasonality analysis,0,input,20,47.0
+38,156298,Web,seasonality analysis,0,input,21,204.0
+38,156298,Web,seasonality analysis,0,input,22,43.0
+38,156298,Web,seasonality analysis,0,input,23,52.0
+39,157414,Healthcare,pattern_recognition,0,input,0,-7303.89
+39,157414,Healthcare,pattern_recognition,0,input,1,-7303.13
+39,157414,Healthcare,pattern_recognition,0,input,2,-7297.87
+39,157414,Healthcare,pattern_recognition,0,input,3,-7298.26
+39,157414,Healthcare,pattern_recognition,0,input,4,-7298.56
+39,157414,Healthcare,pattern_recognition,0,input,5,-7303.51
+39,157414,Healthcare,pattern_recognition,0,input,6,-7309.59
+39,157414,Healthcare,pattern_recognition,0,input,7,-7313.11
+39,157414,Healthcare,pattern_recognition,0,input,8,-7324.87
+39,157414,Healthcare,pattern_recognition,0,input,9,-7323.83
+39,157414,Healthcare,pattern_recognition,0,input,10,-7318.39
+39,157414,Healthcare,pattern_recognition,0,input,11,-7319.07
+39,157414,Healthcare,pattern_recognition,0,input,12,-7318.72
+39,157414,Healthcare,pattern_recognition,0,input,13,-7316.22
+39,157414,Healthcare,pattern_recognition,0,input,14,-7308.77
+39,157414,Healthcare,pattern_recognition,0,input,15,-7307.93
+39,157414,Healthcare,pattern_recognition,0,input,16,-7317.83
+39,157414,Healthcare,pattern_recognition,0,input,17,-7309.79
+39,157414,Healthcare,pattern_recognition,0,input,18,-7301.41
+39,157414,Healthcare,pattern_recognition,0,input,19,-7308.74
+39,157414,Healthcare,pattern_recognition,0,input,20,-7306.18
+39,157414,Healthcare,pattern_recognition,0,input,21,-7296.47
+39,157414,Healthcare,pattern_recognition,0,input,22,-7294.12
+39,157414,Healthcare,pattern_recognition,0,input,23,-7299.91
+40,162058,Healthcare,cyclical_pattern_identification,0,input,0,-471.96
+40,162058,Healthcare,cyclical_pattern_identification,0,input,1,-481.96
+40,162058,Healthcare,cyclical_pattern_identification,0,input,2,-475.62
+40,162058,Healthcare,cyclical_pattern_identification,0,input,3,-465.2
+40,162058,Healthcare,cyclical_pattern_identification,0,input,4,-454.35
+40,162058,Healthcare,cyclical_pattern_identification,0,input,5,-447.78
+40,162058,Healthcare,cyclical_pattern_identification,0,input,6,-447.56
+40,162058,Healthcare,cyclical_pattern_identification,0,input,7,-452.42
+40,162058,Healthcare,cyclical_pattern_identification,0,input,8,-458.91
+40,162058,Healthcare,cyclical_pattern_identification,0,input,9,-460.76
+40,162058,Healthcare,cyclical_pattern_identification,0,input,10,-464.07
+40,162058,Healthcare,cyclical_pattern_identification,0,input,11,-471.79
+40,162058,Healthcare,cyclical_pattern_identification,0,input,12,-482.7
+40,162058,Healthcare,cyclical_pattern_identification,0,input,13,-494.73
+40,162058,Healthcare,cyclical_pattern_identification,0,input,14,-500.0
+40,162058,Healthcare,cyclical_pattern_identification,0,input,15,-503.78
+40,162058,Healthcare,cyclical_pattern_identification,0,input,16,-507.29
+40,162058,Healthcare,cyclical_pattern_identification,0,input,17,-506.63
+40,162058,Healthcare,cyclical_pattern_identification,0,input,18,-506.42
+40,162058,Healthcare,cyclical_pattern_identification,0,input,19,-504.35
+40,162058,Healthcare,cyclical_pattern_identification,0,input,20,-501.1
+40,162058,Healthcare,cyclical_pattern_identification,0,input,21,-499.67
+40,162058,Healthcare,cyclical_pattern_identification,0,input,22,-499.28
+40,162058,Healthcare,cyclical_pattern_identification,0,input,23,-500.05
+40,162058,Healthcare,cyclical_pattern_identification,0,input,24,-496.97
+41,161519,Healthcare,cyclical_pattern,0,input,0,29.09
+41,161519,Healthcare,cyclical_pattern,0,input,1,27.88
+41,161519,Healthcare,cyclical_pattern,0,input,2,26.38
+41,161519,Healthcare,cyclical_pattern,0,input,3,27.28
+41,161519,Healthcare,cyclical_pattern,0,input,4,26.44
+41,161519,Healthcare,cyclical_pattern,0,input,5,26.97
+41,161519,Healthcare,cyclical_pattern,0,input,6,27.72
+41,161519,Healthcare,cyclical_pattern,0,input,7,27.72
+41,161519,Healthcare,cyclical_pattern,0,input,8,24.69
+41,161519,Healthcare,cyclical_pattern,0,input,9,27.03
+41,161519,Healthcare,cyclical_pattern,0,input,10,26.81
+41,161519,Healthcare,cyclical_pattern,0,input,11,27.84
+41,161519,Healthcare,cyclical_pattern,0,input,12,28.78
+41,161519,Healthcare,cyclical_pattern,0,input,13,31.25
+41,161519,Healthcare,cyclical_pattern,0,input,14,32.12
+41,161519,Healthcare,cyclical_pattern,0,input,15,32.53
+41,161519,Healthcare,cyclical_pattern,0,input,16,32.5
+41,161519,Healthcare,cyclical_pattern,0,input,17,31.16
+41,161519,Healthcare,cyclical_pattern,0,input,18,29.09
+41,161519,Healthcare,cyclical_pattern,0,input,19,27.88
+41,161519,Healthcare,cyclical_pattern,0,input,20,26.38
+41,161519,Healthcare,cyclical_pattern,0,input,21,27.28
+41,161519,Healthcare,cyclical_pattern,0,input,22,26.44
+41,161519,Healthcare,cyclical_pattern,0,input,23,26.97
+42,161637,Web,cyclical_pattern,0,input,0,13.0
+42,161637,Web,cyclical_pattern,0,input,1,10.0
+42,161637,Web,cyclical_pattern,0,input,2,15.0
+42,161637,Web,cyclical_pattern,0,input,3,19.0
+42,161637,Web,cyclical_pattern,0,input,4,6.0
+42,161637,Web,cyclical_pattern,0,input,5,20.0
+42,161637,Web,cyclical_pattern,0,input,6,18.0
+42,161637,Web,cyclical_pattern,0,input,7,19.0
+42,161637,Web,cyclical_pattern,0,input,8,11.0
+42,161637,Web,cyclical_pattern,0,input,9,16.0
+42,161637,Web,cyclical_pattern,0,input,10,13.0
+42,161637,Web,cyclical_pattern,0,input,11,11.0
+42,161637,Web,cyclical_pattern,0,input,12,14.0
+42,161637,Web,cyclical_pattern,0,input,13,10.0
+42,161637,Web,cyclical_pattern,0,input,14,11.0
+42,161637,Web,cyclical_pattern,0,input,15,9.0
+42,161637,Web,cyclical_pattern,0,input,16,13.0
+42,161637,Web,cyclical_pattern,0,input,17,8.0
+42,161637,Web,cyclical_pattern,0,input,18,11.0
+42,161637,Web,cyclical_pattern,0,input,19,11.0
+42,161637,Web,cyclical_pattern,0,input,20,18.0
+42,161637,Web,cyclical_pattern,0,input,21,11.0
+42,161637,Web,cyclical_pattern,0,input,22,26.0
+42,161637,Web,cyclical_pattern,0,input,23,26.0
+43,160013,Healthcare,pattern recognition,0,input,0,18.12
+43,160013,Healthcare,pattern recognition,0,input,1,16.56
+43,160013,Healthcare,pattern recognition,0,input,2,15.81
+43,160013,Healthcare,pattern recognition,0,input,3,15.97
+43,160013,Healthcare,pattern recognition,0,input,4,16.44
+43,160013,Healthcare,pattern recognition,0,input,5,16.06
+43,160013,Healthcare,pattern recognition,0,input,6,16.69
+43,160013,Healthcare,pattern recognition,0,input,7,18.62
+43,160013,Healthcare,pattern recognition,0,input,8,20.88
+43,160013,Healthcare,pattern recognition,0,input,9,22.38
+43,160013,Healthcare,pattern recognition,0,input,10,23.09
+43,160013,Healthcare,pattern recognition,0,input,11,25.03

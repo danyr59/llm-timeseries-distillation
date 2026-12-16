@@ -1,0 +1,904 @@
+seed_index,seed_id,dominio,tipo_tarea,canal,split,paso,valor
+1,188919,Traffic,statistical property,0,input,0,731.0
+1,188919,Traffic,statistical property,0,input,1,632.0
+1,188919,Traffic,statistical property,0,input,2,670.0
+1,188919,Traffic,statistical property,0,input,3,537.0
+1,188919,Traffic,statistical property,0,input,4,1008.0
+1,188919,Traffic,statistical property,0,input,5,992.0
+1,188919,Traffic,statistical property,0,input,6,581.0
+1,188919,Traffic,statistical property,0,input,7,583.0
+1,188919,Traffic,statistical property,0,input,8,465.0
+1,188919,Traffic,statistical property,0,input,9,591.0
+1,188919,Traffic,statistical property,0,input,10,379.0
+1,188919,Traffic,statistical property,0,input,11,294.0
+1,188919,Traffic,statistical property,0,input,12,243.0
+1,188919,Traffic,statistical property,0,input,13,144.0
+1,188919,Traffic,statistical property,0,input,14,146.0
+1,188919,Traffic,statistical property,0,input,15,64.0
+1,188919,Traffic,statistical property,0,input,16,62.0
+1,188919,Traffic,statistical property,0,input,17,15.0
+1,188919,Traffic,statistical property,0,input,18,7.0
+1,188919,Traffic,statistical property,0,input,19,7.0
+1,188919,Traffic,statistical property,0,input,20,4.0
+1,188919,Traffic,statistical property,0,input,21,18.0
+1,188919,Traffic,statistical property,0,input,22,61.0
+1,188919,Traffic,statistical property,0,input,23,214.0
+2,172092,Traffic,summary_statistic,0,input,0,57.0
+2,172092,Traffic,summary_statistic,0,input,1,4.0
+2,172092,Traffic,summary_statistic,0,input,2,4.0
+2,172092,Traffic,summary_statistic,0,input,3,0.0
+2,172092,Traffic,summary_statistic,0,input,4,6.0
+2,172092,Traffic,summary_statistic,0,input,5,3.0
+2,172092,Traffic,summary_statistic,0,input,6,8.0
+2,172092,Traffic,summary_statistic,0,input,7,28.0
+2,172092,Traffic,summary_statistic,0,input,8,58.0
+2,172092,Traffic,summary_statistic,0,input,9,95.0
+3,189397,Traffic,central_tendency,0,input,0,422.0
+3,189397,Traffic,central_tendency,0,input,1,520.0
+3,189397,Traffic,central_tendency,0,input,2,609.0
+3,189397,Traffic,central_tendency,0,input,3,656.0
+3,189397,Traffic,central_tendency,0,input,4,643.0
+3,189397,Traffic,central_tendency,0,input,5,666.0
+3,189397,Traffic,central_tendency,0,input,6,367.0
+3,189397,Traffic,central_tendency,0,input,7,61.0
+3,189397,Traffic,central_tendency,0,input,8,72.0
+3,189397,Traffic,central_tendency,0,input,9,77.0
+3,189397,Traffic,central_tendency,0,input,10,7.0
+3,189397,Traffic,central_tendency,0,input,11,12.0
+3,189397,Traffic,central_tendency,0,input,12,4.0
+3,189397,Traffic,central_tendency,0,input,13,10.0
+3,189397,Traffic,central_tendency,0,input,14,55.0
+3,189397,Traffic,central_tendency,0,input,15,91.0
+3,189397,Traffic,central_tendency,0,input,16,158.0
+3,189397,Traffic,central_tendency,0,input,17,201.0
+3,189397,Traffic,central_tendency,0,input,18,273.0
+3,189397,Traffic,central_tendency,0,input,19,453.0
+3,189397,Traffic,central_tendency,0,input,20,478.0
+3,189397,Traffic,central_tendency,0,input,21,542.0
+3,189397,Traffic,central_tendency,0,input,22,578.0
+3,189397,Traffic,central_tendency,0,input,23,285.0
+4,174843,Traffic,seasonality,0,input,0,0.0
+4,174843,Traffic,seasonality,0,input,1,8.0
+4,174843,Traffic,seasonality,0,input,2,26.0
+4,174843,Traffic,seasonality,0,input,3,91.0
+4,174843,Traffic,seasonality,0,input,4,82.0
+4,174843,Traffic,seasonality,0,input,5,72.0
+4,174843,Traffic,seasonality,0,input,6,61.0
+4,174843,Traffic,seasonality,0,input,7,61.0
+4,174843,Traffic,seasonality,0,input,8,102.0
+4,174843,Traffic,seasonality,0,input,9,91.0
+4,174843,Traffic,seasonality,0,input,10,75.0
+4,174843,Traffic,seasonality,0,input,11,88.0
+4,174843,Traffic,seasonality,0,input,12,123.0
+4,174843,Traffic,seasonality,0,input,13,137.0
+4,174843,Traffic,seasonality,0,input,14,67.0
+4,174843,Traffic,seasonality,0,input,15,60.0
+4,174843,Traffic,seasonality,0,input,16,32.0
+4,174843,Traffic,seasonality,0,input,17,13.0
+4,174843,Traffic,seasonality,0,input,18,11.0
+4,174843,Traffic,seasonality,0,input,19,2.0
+4,174843,Traffic,seasonality,0,input,20,2.0
+4,174843,Traffic,seasonality,0,input,21,3.0
+4,174843,Traffic,seasonality,0,input,22,1.0
+4,174843,Traffic,seasonality,0,input,23,1.0
+5,167151,Traffic,trend_analysis,0,input,0,2424.0
+5,167151,Traffic,trend_analysis,0,input,1,2406.0
+5,167151,Traffic,trend_analysis,0,input,2,1949.0
+5,167151,Traffic,trend_analysis,0,input,3,1767.0
+5,167151,Traffic,trend_analysis,0,input,4,1700.0
+5,167151,Traffic,trend_analysis,0,input,5,1203.0
+5,167151,Traffic,trend_analysis,0,input,6,785.0
+5,167151,Traffic,trend_analysis,0,input,7,293.0
+5,167151,Traffic,trend_analysis,0,input,8,76.0
+5,167151,Traffic,trend_analysis,0,input,9,101.0
+5,167151,Traffic,trend_analysis,0,input,10,118.0
+5,167151,Traffic,trend_analysis,0,input,11,28.0
+5,167151,Traffic,trend_analysis,0,input,12,68.0
+5,167151,Traffic,trend_analysis,0,input,13,187.0
+5,167151,Traffic,trend_analysis,0,input,14,328.0
+5,167151,Traffic,trend_analysis,0,input,15,634.0
+5,167151,Traffic,trend_analysis,0,input,16,679.0
+5,167151,Traffic,trend_analysis,0,input,17,818.0
+5,167151,Traffic,trend_analysis,0,input,18,780.0
+5,167151,Traffic,trend_analysis,0,input,19,1854.0
+5,167151,Traffic,trend_analysis,0,input,20,2323.0
+5,167151,Traffic,trend_analysis,0,input,21,1972.0
+5,167151,Traffic,trend_analysis,0,input,22,2046.0
+5,167151,Traffic,trend_analysis,0,input,23,2090.0
+6,187022,Traffic,seasonality identification,0,input,0,3.0
+6,187022,Traffic,seasonality identification,0,input,1,11.0
+6,187022,Traffic,seasonality identification,0,input,2,104.0
+6,187022,Traffic,seasonality identification,0,input,3,613.0
+6,187022,Traffic,seasonality identification,0,input,4,148.0
+6,187022,Traffic,seasonality identification,0,input,5,545.0
+6,187022,Traffic,seasonality identification,0,input,6,315.0
+6,187022,Traffic,seasonality identification,0,input,7,977.0
+6,187022,Traffic,seasonality identification,0,input,8,780.0
+6,187022,Traffic,seasonality identification,0,input,9,1127.0
+6,187022,Traffic,seasonality identification,0,input,10,1383.0
+6,187022,Traffic,seasonality identification,0,input,11,901.0
+6,187022,Traffic,seasonality identification,0,input,12,1150.0
+6,187022,Traffic,seasonality identification,0,input,13,2134.0
+6,187022,Traffic,seasonality identification,0,input,14,1786.0
+6,187022,Traffic,seasonality identification,0,input,15,531.0
+6,187022,Traffic,seasonality identification,0,input,16,263.0
+6,187022,Traffic,seasonality identification,0,input,17,148.0
+6,187022,Traffic,seasonality identification,0,input,18,141.0
+6,187022,Traffic,seasonality identification,0,input,19,179.0
+6,187022,Traffic,seasonality identification,0,input,20,112.0
+6,187022,Traffic,seasonality identification,0,input,21,41.0
+6,187022,Traffic,seasonality identification,0,input,22,17.0
+6,187022,Traffic,seasonality identification,0,input,23,27.0
+7,174578,Traffic,statistical_property,0,input,0,2234.0
+7,174578,Traffic,statistical_property,0,input,1,3339.0
+7,174578,Traffic,statistical_property,0,input,2,3882.0
+7,174578,Traffic,statistical_property,0,input,3,3308.0
+7,174578,Traffic,statistical_property,0,input,4,3263.0
+7,174578,Traffic,statistical_property,0,input,5,3669.0
+7,174578,Traffic,statistical_property,0,input,6,3591.0
+7,174578,Traffic,statistical_property,0,input,7,3060.0
+7,174578,Traffic,statistical_property,0,input,8,2500.0
+7,174578,Traffic,statistical_property,0,input,9,2243.0
+7,174578,Traffic,statistical_property,0,input,10,2001.0
+7,174578,Traffic,statistical_property,0,input,11,1524.0
+7,174578,Traffic,statistical_property,0,input,12,1427.0
+7,174578,Traffic,statistical_property,0,input,13,1260.0
+7,174578,Traffic,statistical_property,0,input,14,625.0
+7,174578,Traffic,statistical_property,0,input,15,345.0
+7,174578,Traffic,statistical_property,0,input,16,235.0
+7,174578,Traffic,statistical_property,0,input,17,119.0
+7,174578,Traffic,statistical_property,0,input,18,93.0
+7,174578,Traffic,statistical_property,0,input,19,107.0
+7,174578,Traffic,statistical_property,0,input,20,274.0
+7,174578,Traffic,statistical_property,0,input,21,630.0
+7,174578,Traffic,statistical_property,0,input,22,1055.0
+7,174578,Traffic,statistical_property,0,input,23,1512.0
+8,165668,Traffic,trend_analysis,0,input,0,124.0
+8,165668,Traffic,trend_analysis,0,input,1,139.0
+8,165668,Traffic,trend_analysis,0,input,2,202.0
+8,165668,Traffic,trend_analysis,0,input,3,476.0
+8,165668,Traffic,trend_analysis,0,input,4,474.0
+8,165668,Traffic,trend_analysis,0,input,5,375.0
+8,165668,Traffic,trend_analysis,0,input,6,168.0
+8,165668,Traffic,trend_analysis,0,input,7,118.0
+8,165668,Traffic,trend_analysis,0,input,8,45.0
+8,165668,Traffic,trend_analysis,0,input,9,295.0
+8,165668,Traffic,trend_analysis,0,input,10,1.0
+8,165668,Traffic,trend_analysis,0,input,11,4.0
+8,165668,Traffic,trend_analysis,0,input,12,0.0
+8,165668,Traffic,trend_analysis,0,input,13,1.0
+8,165668,Traffic,trend_analysis,0,input,14,8.0
+8,165668,Traffic,trend_analysis,0,input,15,18.0
+8,165668,Traffic,trend_analysis,0,input,16,144.0
+8,165668,Traffic,trend_analysis,0,input,17,267.0
+8,165668,Traffic,trend_analysis,0,input,18,680.0
+8,165668,Traffic,trend_analysis,0,input,19,331.0
+8,165668,Traffic,trend_analysis,0,input,20,132.0
+8,165668,Traffic,trend_analysis,0,input,21,164.0
+8,165668,Traffic,trend_analysis,0,input,22,323.0
+8,165668,Traffic,trend_analysis,0,input,23,328.0
+9,185122,Traffic,statistical_property_calculation,0,input,0,186.0
+9,185122,Traffic,statistical_property_calculation,0,input,1,322.0
+9,185122,Traffic,statistical_property_calculation,0,input,2,347.0
+9,185122,Traffic,statistical_property_calculation,0,input,3,442.0
+9,185122,Traffic,statistical_property_calculation,0,input,4,643.0
+9,185122,Traffic,statistical_property_calculation,0,input,5,1375.0
+9,185122,Traffic,statistical_property_calculation,0,input,6,1336.0
+9,185122,Traffic,statistical_property_calculation,0,input,7,791.0
+9,185122,Traffic,statistical_property_calculation,0,input,8,754.0
+9,185122,Traffic,statistical_property_calculation,0,input,9,965.0
+9,185122,Traffic,statistical_property_calculation,0,input,10,1370.0
+9,185122,Traffic,statistical_property_calculation,0,input,11,1379.0
+9,185122,Traffic,statistical_property_calculation,0,input,12,1255.0
+9,185122,Traffic,statistical_property_calculation,0,input,13,1214.0
+9,185122,Traffic,statistical_property_calculation,0,input,14,1147.0
+9,185122,Traffic,statistical_property_calculation,0,input,15,1311.0
+9,185122,Traffic,statistical_property_calculation,0,input,16,1294.0
+9,185122,Traffic,statistical_property_calculation,0,input,17,1035.0
+9,185122,Traffic,statistical_property_calculation,0,input,18,744.0
+9,185122,Traffic,statistical_property_calculation,0,input,19,700.0
+9,185122,Traffic,statistical_property_calculation,0,input,20,420.0
+9,185122,Traffic,statistical_property_calculation,0,input,21,330.0
+9,185122,Traffic,statistical_property_calculation,0,input,22,128.0
+9,185122,Traffic,statistical_property_calculation,0,input,23,90.0
+10,179862,Traffic,pattern_recognition,0,input,0,268.0
+10,179862,Traffic,pattern_recognition,0,input,1,101.0
+10,179862,Traffic,pattern_recognition,0,input,2,65.0
+10,179862,Traffic,pattern_recognition,0,input,3,49.0
+10,179862,Traffic,pattern_recognition,0,input,4,22.0
+10,179862,Traffic,pattern_recognition,0,input,5,14.0
+10,179862,Traffic,pattern_recognition,0,input,6,6.0
+10,179862,Traffic,pattern_recognition,0,input,7,4.0
+10,179862,Traffic,pattern_recognition,0,input,8,0.0
+10,179862,Traffic,pattern_recognition,0,input,9,0.0
+10,179862,Traffic,pattern_recognition,0,input,10,7.0
+10,179862,Traffic,pattern_recognition,0,input,11,19.0
+10,179862,Traffic,pattern_recognition,0,input,12,91.0
+10,179862,Traffic,pattern_recognition,0,input,13,247.0
+10,179862,Traffic,pattern_recognition,0,input,14,327.0
+10,179862,Traffic,pattern_recognition,0,input,15,153.0
+10,179862,Traffic,pattern_recognition,0,input,16,163.0
+10,179862,Traffic,pattern_recognition,0,input,17,131.0
+10,179862,Traffic,pattern_recognition,0,input,18,210.0
+10,179862,Traffic,pattern_recognition,0,input,19,294.0
+10,179862,Traffic,pattern_recognition,0,input,20,308.0
+10,179862,Traffic,pattern_recognition,0,input,21,175.0
+10,179862,Traffic,pattern_recognition,0,input,22,197.0
+10,179862,Traffic,pattern_recognition,0,input,23,382.0
+11,187349,Traffic,seasonal pattern,0,input,0,4.0
+11,187349,Traffic,seasonal pattern,0,input,1,2.0
+11,187349,Traffic,seasonal pattern,0,input,2,59.0
+11,187349,Traffic,seasonal pattern,0,input,3,229.0
+11,187349,Traffic,seasonal pattern,0,input,4,707.0
+11,187349,Traffic,seasonal pattern,0,input,5,670.0
+11,187349,Traffic,seasonal pattern,0,input,6,621.0
+11,187349,Traffic,seasonal pattern,0,input,7,558.0
+11,187349,Traffic,seasonal pattern,0,input,8,1105.0
+11,187349,Traffic,seasonal pattern,0,input,9,899.0
+11,187349,Traffic,seasonal pattern,0,input,10,581.0
+11,187349,Traffic,seasonal pattern,0,input,11,578.0
+11,187349,Traffic,seasonal pattern,0,input,12,455.0
+11,187349,Traffic,seasonal pattern,0,input,13,522.0
+11,187349,Traffic,seasonal pattern,0,input,14,354.0
+11,187349,Traffic,seasonal pattern,0,input,15,205.0
+11,187349,Traffic,seasonal pattern,0,input,16,208.0
+11,187349,Traffic,seasonal pattern,0,input,17,460.0
+11,187349,Traffic,seasonal pattern,0,input,18,540.0
+12,178856,Traffic,mean_calculation,0,input,0,400.0
+12,178856,Traffic,mean_calculation,0,input,1,374.0
+12,178856,Traffic,mean_calculation,0,input,2,380.0
+12,178856,Traffic,mean_calculation,0,input,3,476.0
+12,178856,Traffic,mean_calculation,0,input,4,339.0
+12,178856,Traffic,mean_calculation,0,input,5,392.0
+12,178856,Traffic,mean_calculation,0,input,6,410.0
+12,178856,Traffic,mean_calculation,0,input,7,97.0
+12,178856,Traffic,mean_calculation,0,input,8,26.0
+12,178856,Traffic,mean_calculation,0,input,9,31.0
+12,178856,Traffic,mean_calculation,0,input,10,34.0
+12,178856,Traffic,mean_calculation,0,input,11,21.0
+12,178856,Traffic,mean_calculation,0,input,12,20.0
+12,178856,Traffic,mean_calculation,0,input,13,4.0
+12,178856,Traffic,mean_calculation,0,input,14,0.0
+12,178856,Traffic,mean_calculation,0,input,15,0.0
+12,178856,Traffic,mean_calculation,0,input,16,3.0
+12,178856,Traffic,mean_calculation,0,input,17,0.0
+12,178856,Traffic,mean_calculation,0,input,18,1.0
+12,178856,Traffic,mean_calculation,0,input,19,26.0
+12,178856,Traffic,mean_calculation,0,input,20,81.0
+12,178856,Traffic,mean_calculation,0,input,21,501.0
+12,178856,Traffic,mean_calculation,0,input,22,374.0
+12,178856,Traffic,mean_calculation,0,input,23,467.0
+13,183818,Traffic,statistical_analysis,0,input,0,35.0
+13,183818,Traffic,statistical_analysis,0,input,1,13.0
+13,183818,Traffic,statistical_analysis,0,input,2,11.0
+13,183818,Traffic,statistical_analysis,0,input,3,9.0
+13,183818,Traffic,statistical_analysis,0,input,4,6.0
+13,183818,Traffic,statistical_analysis,0,input,5,3.0
+13,183818,Traffic,statistical_analysis,0,input,6,6.0
+13,183818,Traffic,statistical_analysis,0,input,7,1.0
+13,183818,Traffic,statistical_analysis,0,input,8,3.0
+13,183818,Traffic,statistical_analysis,0,input,9,21.0
+13,183818,Traffic,statistical_analysis,0,input,10,305.0
+13,183818,Traffic,statistical_analysis,0,input,11,653.0
+13,183818,Traffic,statistical_analysis,0,input,12,1511.0
+13,183818,Traffic,statistical_analysis,0,input,13,750.0
+13,183818,Traffic,statistical_analysis,0,input,14,331.0
+13,183818,Traffic,statistical_analysis,0,input,15,265.0
+13,183818,Traffic,statistical_analysis,0,input,16,800.0
+13,183818,Traffic,statistical_analysis,0,input,17,829.0
+13,183818,Traffic,statistical_analysis,0,input,18,384.0
+13,183818,Traffic,statistical_analysis,0,input,19,404.0
+13,183818,Traffic,statistical_analysis,0,input,20,799.0
+13,183818,Traffic,statistical_analysis,0,input,21,1511.0
+13,183818,Traffic,statistical_analysis,0,input,22,590.0
+13,183818,Traffic,statistical_analysis,0,input,23,224.0
+14,167901,Traffic,summary statistics,0,input,0,98.0
+14,167901,Traffic,summary statistics,0,input,1,74.0
+14,167901,Traffic,summary statistics,0,input,2,114.0
+14,167901,Traffic,summary statistics,0,input,3,48.0
+14,167901,Traffic,summary statistics,0,input,4,14.0
+14,167901,Traffic,summary statistics,0,input,5,30.0
+14,167901,Traffic,summary statistics,0,input,6,59.0
+14,167901,Traffic,summary statistics,0,input,7,155.0
+14,167901,Traffic,summary statistics,0,input,8,236.0
+14,167901,Traffic,summary statistics,0,input,9,288.0
+14,167901,Traffic,summary statistics,0,input,10,521.0
+14,167901,Traffic,summary statistics,0,input,11,911.0
+14,167901,Traffic,summary statistics,0,input,12,825.0
+14,167901,Traffic,summary statistics,0,input,13,583.0
+14,167901,Traffic,summary statistics,0,input,14,484.0
+14,167901,Traffic,summary statistics,0,input,15,582.0
+14,167901,Traffic,summary statistics,0,input,16,778.0
+14,167901,Traffic,summary statistics,0,input,17,1090.0
+14,167901,Traffic,summary statistics,0,input,18,1293.0
+14,167901,Traffic,summary statistics,0,input,19,1227.0
+14,167901,Traffic,summary statistics,0,input,20,996.0
+14,167901,Traffic,summary statistics,0,input,21,959.0
+14,167901,Traffic,summary statistics,0,input,22,737.0
+14,167901,Traffic,summary statistics,0,input,23,490.0
+15,171585,Traffic,trend analysis,0,input,0,410.0
+15,171585,Traffic,trend analysis,0,input,1,97.0
+15,171585,Traffic,trend analysis,0,input,2,39.0
+15,171585,Traffic,trend analysis,0,input,3,25.0
+15,171585,Traffic,trend analysis,0,input,4,10.0
+15,171585,Traffic,trend analysis,0,input,5,22.0
+15,171585,Traffic,trend analysis,0,input,6,42.0
+15,171585,Traffic,trend analysis,0,input,7,133.0
+15,171585,Traffic,trend analysis,0,input,8,385.0
+15,171585,Traffic,trend analysis,0,input,9,939.0
+15,171585,Traffic,trend analysis,0,input,10,1522.0
+15,171585,Traffic,trend analysis,0,input,11,841.0
+15,171585,Traffic,trend analysis,0,input,12,838.0
+15,171585,Traffic,trend analysis,0,input,13,946.0
+15,171585,Traffic,trend analysis,0,input,14,1087.0
+15,171585,Traffic,trend analysis,0,input,15,1059.0
+15,171585,Traffic,trend analysis,0,input,16,1047.0
+15,171585,Traffic,trend analysis,0,input,17,1206.0
+15,171585,Traffic,trend analysis,0,input,18,1640.0
+15,171585,Traffic,trend analysis,0,input,19,2180.0
+15,171585,Traffic,trend analysis,0,input,20,1341.0
+15,171585,Traffic,trend analysis,0,input,21,1041.0
+15,171585,Traffic,trend analysis,0,input,22,618.0
+15,171585,Traffic,trend analysis,0,input,23,442.0
+16,169566,Traffic,statistical_properties,0,input,0,782.0
+16,169566,Traffic,statistical_properties,0,input,1,853.0
+16,169566,Traffic,statistical_properties,0,input,2,493.0
+16,169566,Traffic,statistical_properties,0,input,3,423.0
+16,169566,Traffic,statistical_properties,0,input,4,243.0
+16,169566,Traffic,statistical_properties,0,input,5,353.0
+16,169566,Traffic,statistical_properties,0,input,6,538.0
+16,169566,Traffic,statistical_properties,0,input,7,294.0
+16,169566,Traffic,statistical_properties,0,input,8,114.0
+16,169566,Traffic,statistical_properties,0,input,9,273.0
+16,169566,Traffic,statistical_properties,0,input,10,493.0
+16,169566,Traffic,statistical_properties,0,input,11,92.0
+16,169566,Traffic,statistical_properties,0,input,12,213.0
+16,169566,Traffic,statistical_properties,0,input,13,311.0
+16,169566,Traffic,statistical_properties,0,input,14,458.0
+16,169566,Traffic,statistical_properties,0,input,15,874.0
+16,169566,Traffic,statistical_properties,0,input,16,574.0
+16,169566,Traffic,statistical_properties,0,input,17,323.0
+16,169566,Traffic,statistical_properties,0,input,18,214.0
+16,169566,Traffic,statistical_properties,0,input,19,112.0
+16,169566,Traffic,statistical_properties,0,input,20,381.0
+16,169566,Traffic,statistical_properties,0,input,21,582.0
+16,169566,Traffic,statistical_properties,0,input,22,843.0
+16,169566,Traffic,statistical_properties,0,input,23,123.0
+17,180759,Traffic,statistical_property,0,input,0,1083.0
+17,180759,Traffic,statistical_property,0,input,1,965.0
+17,180759,Traffic,statistical_property,0,input,2,1116.0
+17,180759,Traffic,statistical_property,0,input,3,1661.0
+17,180759,Traffic,statistical_property,0,input,4,1718.0
+17,180759,Traffic,statistical_property,0,input,5,1447.0
+17,180759,Traffic,statistical_property,0,input,6,1473.0
+17,180759,Traffic,statistical_property,0,input,7,1887.0
+17,180759,Traffic,statistical_property,0,input,8,2397.0
+17,180759,Traffic,statistical_property,0,input,9,1838.0
+17,180759,Traffic,statistical_property,0,input,10,1520.0
+17,180759,Traffic,statistical_property,0,input,11,1304.0
+17,180759,Traffic,statistical_property,0,input,12,1055.0
+17,180759,Traffic,statistical_property,0,input,13,735.0
+17,180759,Traffic,statistical_property,0,input,14,428.0
+17,180759,Traffic,statistical_property,0,input,15,196.0
+17,180759,Traffic,statistical_property,0,input,16,122.0
+17,180759,Traffic,statistical_property,0,input,17,112.0
+17,180759,Traffic,statistical_property,0,input,18,62.0
+17,180759,Traffic,statistical_property,0,input,19,31.0
+17,180759,Traffic,statistical_property,0,input,20,120.0
+17,180759,Traffic,statistical_property,0,input,21,389.0
+17,180759,Traffic,statistical_property,0,input,22,632.0
+17,180759,Traffic,statistical_property,0,input,23,1253.0
+18,178780,Traffic,seasonality_detection,0,input,0,212.0
+18,178780,Traffic,seasonality_detection,0,input,1,210.0
+18,178780,Traffic,seasonality_detection,0,input,2,300.0
+18,178780,Traffic,seasonality_detection,0,input,3,593.0
+18,178780,Traffic,seasonality_detection,0,input,4,772.0
+18,178780,Traffic,seasonality_detection,0,input,5,994.0
+18,178780,Traffic,seasonality_detection,0,input,6,1342.0
+18,178780,Traffic,seasonality_detection,0,input,7,1948.0
+18,178780,Traffic,seasonality_detection,0,input,8,2624.0
+18,178780,Traffic,seasonality_detection,0,input,9,1899.0
+18,178780,Traffic,seasonality_detection,0,input,10,2234.0
+18,178780,Traffic,seasonality_detection,0,input,11,2330.0
+19,181819,Traffic,seasonality identification,0,input,0,1012.0
+19,181819,Traffic,seasonality identification,0,input,1,1978.0
+19,181819,Traffic,seasonality identification,0,input,2,2389.0
+19,181819,Traffic,seasonality identification,0,input,3,1777.0
+19,181819,Traffic,seasonality identification,0,input,4,2162.0
+19,181819,Traffic,seasonality identification,0,input,5,1826.0
+19,181819,Traffic,seasonality identification,0,input,6,2081.0
+19,181819,Traffic,seasonality identification,0,input,7,1434.0
+19,181819,Traffic,seasonality identification,0,input,8,1244.0
+19,181819,Traffic,seasonality identification,0,input,9,1059.0
+19,181819,Traffic,seasonality identification,0,input,10,755.0
+19,181819,Traffic,seasonality identification,0,input,11,504.0
+19,181819,Traffic,seasonality identification,0,input,12,182.0
+19,181819,Traffic,seasonality identification,0,input,13,107.0
+19,181819,Traffic,seasonality identification,0,input,14,70.0
+19,181819,Traffic,seasonality identification,0,input,15,37.0
+19,181819,Traffic,seasonality identification,0,input,16,21.0
+19,181819,Traffic,seasonality identification,0,input,17,19.0
+19,181819,Traffic,seasonality identification,0,input,18,40.0
+19,181819,Traffic,seasonality identification,0,input,19,131.0
+19,181819,Traffic,seasonality identification,0,input,20,493.0
+19,181819,Traffic,seasonality identification,0,input,21,958.0
+19,181819,Traffic,seasonality identification,0,input,22,753.0
+19,181819,Traffic,seasonality identification,0,input,23,953.0
+20,170915,Traffic,data_summarization,0,input,0,2877.0
+20,170915,Traffic,data_summarization,0,input,1,3496.0
+20,170915,Traffic,data_summarization,0,input,2,2581.0
+20,170915,Traffic,data_summarization,0,input,3,1274.0
+20,170915,Traffic,data_summarization,0,input,4,520.0
+20,170915,Traffic,data_summarization,0,input,5,201.0
+20,170915,Traffic,data_summarization,0,input,6,123.0
+20,170915,Traffic,data_summarization,0,input,7,114.0
+20,170915,Traffic,data_summarization,0,input,8,106.0
+20,170915,Traffic,data_summarization,0,input,9,182.0
+21,188228,Traffic,trend_analysis,0,input,0,126.0
+21,188228,Traffic,trend_analysis,0,input,1,91.0
+21,188228,Traffic,trend_analysis,0,input,2,39.0
+21,188228,Traffic,trend_analysis,0,input,3,52.0
+21,188228,Traffic,trend_analysis,0,input,4,29.0
+21,188228,Traffic,trend_analysis,0,input,5,27.0
+21,188228,Traffic,trend_analysis,0,input,6,18.0
+21,188228,Traffic,trend_analysis,0,input,7,26.0
+21,188228,Traffic,trend_analysis,0,input,8,23.0
+21,188228,Traffic,trend_analysis,0,input,9,42.0
+21,188228,Traffic,trend_analysis,0,input,10,84.0
+21,188228,Traffic,trend_analysis,0,input,11,232.0
+21,188228,Traffic,trend_analysis,0,input,12,407.0
+21,188228,Traffic,trend_analysis,0,input,13,612.0
+21,188228,Traffic,trend_analysis,0,input,14,855.0
+21,188228,Traffic,trend_analysis,0,input,15,845.0
+21,188228,Traffic,trend_analysis,0,input,16,863.0
+21,188228,Traffic,trend_analysis,0,input,17,699.0
+21,188228,Traffic,trend_analysis,0,input,18,489.0
+21,188228,Traffic,trend_analysis,0,input,19,237.0
+21,188228,Traffic,trend_analysis,0,input,20,183.0
+21,188228,Traffic,trend_analysis,0,input,21,168.0
+21,188228,Traffic,trend_analysis,0,input,22,155.0
+21,188228,Traffic,trend_analysis,0,input,23,90.0
+22,183501,Traffic,structural_change,0,input,0,675.0
+22,183501,Traffic,structural_change,0,input,1,473.0
+22,183501,Traffic,structural_change,0,input,2,359.0
+22,183501,Traffic,structural_change,0,input,3,320.0
+22,183501,Traffic,structural_change,0,input,4,186.0
+22,183501,Traffic,structural_change,0,input,5,422.0
+22,183501,Traffic,structural_change,0,input,6,520.0
+22,183501,Traffic,structural_change,0,input,7,609.0
+22,183501,Traffic,structural_change,0,input,8,656.0
+22,183501,Traffic,structural_change,0,input,9,643.0
+22,183501,Traffic,structural_change,0,input,10,666.0
+22,183501,Traffic,structural_change,0,input,11,367.0
+22,183501,Traffic,structural_change,0,input,12,61.0
+22,183501,Traffic,structural_change,0,input,13,72.0
+22,183501,Traffic,structural_change,0,input,14,77.0
+22,183501,Traffic,structural_change,0,input,15,7.0
+22,183501,Traffic,structural_change,0,input,16,12.0
+22,183501,Traffic,structural_change,0,input,17,4.0
+22,183501,Traffic,structural_change,0,input,18,10.0
+22,183501,Traffic,structural_change,0,input,19,55.0
+22,183501,Traffic,structural_change,0,input,20,91.0
+22,183501,Traffic,structural_change,0,input,21,158.0
+22,183501,Traffic,structural_change,0,input,22,201.0
+22,183501,Traffic,structural_change,0,input,23,273.0
+23,183971,Traffic,seasonality identification,0,input,0,25.0
+23,183971,Traffic,seasonality identification,0,input,1,17.0
+23,183971,Traffic,seasonality identification,0,input,2,14.0
+23,183971,Traffic,seasonality identification,0,input,3,8.0
+23,183971,Traffic,seasonality identification,0,input,4,12.0
+23,183971,Traffic,seasonality identification,0,input,5,8.0
+23,183971,Traffic,seasonality identification,0,input,6,15.0
+23,183971,Traffic,seasonality identification,0,input,7,66.0
+23,183971,Traffic,seasonality identification,0,input,8,152.0
+23,183971,Traffic,seasonality identification,0,input,9,125.0
+23,183971,Traffic,seasonality identification,0,input,10,209.0
+23,183971,Traffic,seasonality identification,0,input,11,353.0
+23,183971,Traffic,seasonality identification,0,input,12,732.0
+23,183971,Traffic,seasonality identification,0,input,13,633.0
+23,183971,Traffic,seasonality identification,0,input,14,498.0
+23,183971,Traffic,seasonality identification,0,input,15,377.0
+23,183971,Traffic,seasonality identification,0,input,16,505.0
+23,183971,Traffic,seasonality identification,0,input,17,682.0
+23,183971,Traffic,seasonality identification,0,input,18,814.0
+23,183971,Traffic,seasonality identification,0,input,19,880.0
+23,183971,Traffic,seasonality identification,0,input,20,669.0
+23,183971,Traffic,seasonality identification,0,input,21,577.0
+23,183971,Traffic,seasonality identification,0,input,22,493.0
+23,183971,Traffic,seasonality identification,0,input,23,377.0
+24,180937,Traffic,pattern identification,0,input,0,376.0
+24,180937,Traffic,pattern identification,0,input,1,448.0
+24,180937,Traffic,pattern identification,0,input,2,328.0
+24,180937,Traffic,pattern identification,0,input,3,185.0
+24,180937,Traffic,pattern identification,0,input,4,265.0
+24,180937,Traffic,pattern identification,0,input,5,274.0
+24,180937,Traffic,pattern identification,0,input,6,190.0
+24,180937,Traffic,pattern identification,0,input,7,93.0
+24,180937,Traffic,pattern identification,0,input,8,62.0
+24,180937,Traffic,pattern identification,0,input,9,51.0
+24,180937,Traffic,pattern identification,0,input,10,46.0
+24,180937,Traffic,pattern identification,0,input,11,31.0
+24,180937,Traffic,pattern identification,0,input,12,8.0
+24,180937,Traffic,pattern identification,0,input,13,7.0
+24,180937,Traffic,pattern identification,0,input,14,4.0
+24,180937,Traffic,pattern identification,0,input,15,2.0
+24,180937,Traffic,pattern identification,0,input,16,1.0
+24,180937,Traffic,pattern identification,0,input,17,3.0
+24,180937,Traffic,pattern identification,0,input,18,3.0
+24,180937,Traffic,pattern identification,0,input,19,14.0
+24,180937,Traffic,pattern identification,0,input,20,35.0
+24,180937,Traffic,pattern identification,0,input,21,102.0
+24,180937,Traffic,pattern identification,0,input,22,113.0
+24,180937,Traffic,pattern identification,0,input,23,101.0
+25,182384,Traffic,cyclical patterns,0,input,0,114.0
+25,182384,Traffic,cyclical patterns,0,input,1,145.0
+25,182384,Traffic,cyclical patterns,0,input,2,154.0
+25,182384,Traffic,cyclical patterns,0,input,3,125.0
+25,182384,Traffic,cyclical patterns,0,input,4,71.0
+25,182384,Traffic,cyclical patterns,0,input,5,39.0
+25,182384,Traffic,cyclical patterns,0,input,6,36.0
+25,182384,Traffic,cyclical patterns,0,input,7,28.0
+25,182384,Traffic,cyclical patterns,0,input,8,15.0
+25,182384,Traffic,cyclical patterns,0,input,9,11.0
+25,182384,Traffic,cyclical patterns,0,input,10,8.0
+25,182384,Traffic,cyclical patterns,0,input,11,0.0
+25,182384,Traffic,cyclical patterns,0,input,12,1.0
+25,182384,Traffic,cyclical patterns,0,input,13,3.0
+25,182384,Traffic,cyclical patterns,0,input,14,21.0
+25,182384,Traffic,cyclical patterns,0,input,15,35.0
+25,182384,Traffic,cyclical patterns,0,input,16,60.0
+25,182384,Traffic,cyclical patterns,0,input,17,85.0
+25,182384,Traffic,cyclical patterns,0,input,18,127.0
+26,191093,Traffic,change_point_detection,0,input,0,100.0
+26,191093,Traffic,change_point_detection,0,input,1,22.0
+26,191093,Traffic,change_point_detection,0,input,2,7.0
+26,191093,Traffic,change_point_detection,0,input,3,17.0
+26,191093,Traffic,change_point_detection,0,input,4,43.0
+26,191093,Traffic,change_point_detection,0,input,5,37.0
+26,191093,Traffic,change_point_detection,0,input,6,52.0
+26,191093,Traffic,change_point_detection,0,input,7,91.0
+27,192637,Traffic,pattern summarization,0,input,0,1494.0
+27,192637,Traffic,pattern summarization,0,input,1,3317.0
+27,192637,Traffic,pattern summarization,0,input,2,3075.0
+27,192637,Traffic,pattern summarization,0,input,3,3008.0
+27,192637,Traffic,pattern summarization,0,input,4,3527.0
+27,192637,Traffic,pattern summarization,0,input,5,4366.0
+27,192637,Traffic,pattern summarization,0,input,6,4807.0
+27,192637,Traffic,pattern summarization,0,input,7,4460.0
+27,192637,Traffic,pattern summarization,0,input,8,4756.0
+27,192637,Traffic,pattern summarization,0,input,9,5487.0
+27,192637,Traffic,pattern summarization,0,input,10,4792.0
+27,192637,Traffic,pattern summarization,0,input,11,3198.0
+27,192637,Traffic,pattern summarization,0,input,12,2338.0
+27,192637,Traffic,pattern summarization,0,input,13,2089.0
+27,192637,Traffic,pattern summarization,0,input,14,2297.0
+27,192637,Traffic,pattern summarization,0,input,15,1437.0
+27,192637,Traffic,pattern summarization,0,input,16,624.0
+27,192637,Traffic,pattern summarization,0,input,17,278.0
+27,192637,Traffic,pattern summarization,0,input,18,339.0
+27,192637,Traffic,pattern summarization,0,input,19,347.0
+27,192637,Traffic,pattern summarization,0,input,20,402.0
+27,192637,Traffic,pattern summarization,0,input,21,329.0
+27,192637,Traffic,pattern summarization,0,input,22,668.0
+27,192637,Traffic,pattern summarization,0,input,23,1537.0
+28,172670,Traffic,statistical property,0,input,0,184.0
+28,172670,Traffic,statistical property,0,input,1,173.0
+28,172670,Traffic,statistical property,0,input,2,154.0
+28,172670,Traffic,statistical property,0,input,3,193.0
+28,172670,Traffic,statistical property,0,input,4,174.0
+28,172670,Traffic,statistical property,0,input,5,265.0
+28,172670,Traffic,statistical property,0,input,6,229.0
+28,172670,Traffic,statistical property,0,input,7,143.0
+28,172670,Traffic,statistical property,0,input,8,108.0
+28,172670,Traffic,statistical property,0,input,9,123.0
+28,172670,Traffic,statistical property,0,input,10,84.0
+28,172670,Traffic,statistical property,0,input,11,45.0
+28,172670,Traffic,statistical property,0,input,12,23.0
+28,172670,Traffic,statistical property,0,input,13,22.0
+28,172670,Traffic,statistical property,0,input,14,3.0
+28,172670,Traffic,statistical property,0,input,15,5.0
+28,172670,Traffic,statistical property,0,input,16,15.0
+28,172670,Traffic,statistical property,0,input,17,5.0
+28,172670,Traffic,statistical property,0,input,18,23.0
+28,172670,Traffic,statistical property,0,input,19,57.0
+28,172670,Traffic,statistical property,0,input,20,138.0
+28,172670,Traffic,statistical property,0,input,21,142.0
+28,172670,Traffic,statistical property,0,input,22,136.0
+28,172670,Traffic,statistical property,0,input,23,146.0
+29,169412,Traffic,volatility_measurement,0,input,0,589.0
+29,169412,Traffic,volatility_measurement,0,input,1,509.0
+29,169412,Traffic,volatility_measurement,0,input,2,447.0
+29,169412,Traffic,volatility_measurement,0,input,3,588.0
+29,169412,Traffic,volatility_measurement,0,input,4,364.0
+29,169412,Traffic,volatility_measurement,0,input,5,425.0
+29,169412,Traffic,volatility_measurement,0,input,6,509.0
+29,169412,Traffic,volatility_measurement,0,input,7,77.0
+29,169412,Traffic,volatility_measurement,0,input,8,56.0
+29,169412,Traffic,volatility_measurement,0,input,9,26.0
+29,169412,Traffic,volatility_measurement,0,input,10,23.0
+29,169412,Traffic,volatility_measurement,0,input,11,18.0
+29,169412,Traffic,volatility_measurement,0,input,12,13.0
+29,169412,Traffic,volatility_measurement,0,input,13,7.0
+29,169412,Traffic,volatility_measurement,0,input,14,2.0
+29,169412,Traffic,volatility_measurement,0,input,15,3.0
+29,169412,Traffic,volatility_measurement,0,input,16,1.0
+29,169412,Traffic,volatility_measurement,0,input,17,1.0
+29,169412,Traffic,volatility_measurement,0,input,18,25.0
+29,169412,Traffic,volatility_measurement,0,input,19,108.0
+29,169412,Traffic,volatility_measurement,0,input,20,418.0
+29,169412,Traffic,volatility_measurement,0,input,21,358.0
+29,169412,Traffic,volatility_measurement,0,input,22,518.0
+29,169412,Traffic,volatility_measurement,0,input,23,510.0
+30,172164,Traffic,cyclical_patterns,0,input,0,53.0
+30,172164,Traffic,cyclical_patterns,0,input,1,76.0
+30,172164,Traffic,cyclical_patterns,0,input,2,174.0
+30,172164,Traffic,cyclical_patterns,0,input,3,85.0
+30,172164,Traffic,cyclical_patterns,0,input,4,71.0
+30,172164,Traffic,cyclical_patterns,0,input,5,135.0
+30,172164,Traffic,cyclical_patterns,0,input,6,126.0
+30,172164,Traffic,cyclical_patterns,0,input,7,87.0
+30,172164,Traffic,cyclical_patterns,0,input,8,69.0
+30,172164,Traffic,cyclical_patterns,0,input,9,100.0
+30,172164,Traffic,cyclical_patterns,0,input,10,82.0
+30,172164,Traffic,cyclical_patterns,0,input,11,89.0
+30,172164,Traffic,cyclical_patterns,0,input,12,57.0
+30,172164,Traffic,cyclical_patterns,0,input,13,20.0
+30,172164,Traffic,cyclical_patterns,0,input,14,13.0
+30,172164,Traffic,cyclical_patterns,0,input,15,22.0
+30,172164,Traffic,cyclical_patterns,0,input,16,19.0
+30,172164,Traffic,cyclical_patterns,0,input,17,11.0
+30,172164,Traffic,cyclical_patterns,0,input,18,4.0
+30,172164,Traffic,cyclical_patterns,0,input,19,2.0
+30,172164,Traffic,cyclical_patterns,0,input,20,5.0
+30,172164,Traffic,cyclical_patterns,0,input,21,5.0
+30,172164,Traffic,cyclical_patterns,0,input,22,5.0
+30,172164,Traffic,cyclical_patterns,0,input,23,28.0
+31,164621,Traffic,statistical property analysis,0,input,0,463.0
+31,164621,Traffic,statistical property analysis,0,input,1,171.0
+31,164621,Traffic,statistical property analysis,0,input,2,80.0
+31,164621,Traffic,statistical property analysis,0,input,3,71.0
+31,164621,Traffic,statistical property analysis,0,input,4,101.0
+31,164621,Traffic,statistical property analysis,0,input,5,319.0
+31,164621,Traffic,statistical property analysis,0,input,6,739.0
+31,164621,Traffic,statistical property analysis,0,input,7,1680.0
+31,164621,Traffic,statistical property analysis,0,input,8,3500.0
+31,164621,Traffic,statistical property analysis,0,input,9,2776.0
+31,164621,Traffic,statistical property analysis,0,input,10,2759.0
+31,164621,Traffic,statistical property analysis,0,input,11,3832.0
+31,164621,Traffic,statistical property analysis,0,input,12,4897.0
+31,164621,Traffic,statistical property analysis,0,input,13,5045.0
+31,164621,Traffic,statistical property analysis,0,input,14,4301.0
+31,164621,Traffic,statistical property analysis,0,input,15,4545.0
+31,164621,Traffic,statistical property analysis,0,input,16,4583.0
+31,164621,Traffic,statistical property analysis,0,input,17,5146.0
+31,164621,Traffic,statistical property analysis,0,input,18,3862.0
+31,164621,Traffic,statistical property analysis,0,input,19,2800.0
+31,164621,Traffic,statistical property analysis,0,input,20,2271.0
+32,167203,Traffic,arithmetic operations,0,input,0,5.0
+32,167203,Traffic,arithmetic operations,0,input,1,15.0
+32,167203,Traffic,arithmetic operations,0,input,2,25.0
+32,167203,Traffic,arithmetic operations,0,input,3,35.0
+32,167203,Traffic,arithmetic operations,0,input,4,45.0
+32,167203,Traffic,arithmetic operations,0,input,5,55.0
+32,167203,Traffic,arithmetic operations,0,input,6,65.0
+32,167203,Traffic,arithmetic operations,0,input,7,75.0
+32,167203,Traffic,arithmetic operations,0,input,8,85.0
+32,167203,Traffic,arithmetic operations,0,input,9,95.0
+32,167203,Traffic,arithmetic operations,0,input,10,105.0
+32,167203,Traffic,arithmetic operations,0,input,11,115.0
+33,172834,Traffic,trend analysis,0,input,0,393.0
+33,172834,Traffic,trend analysis,0,input,1,699.0
+33,172834,Traffic,trend analysis,0,input,2,599.0
+33,172834,Traffic,trend analysis,0,input,3,430.0
+33,172834,Traffic,trend analysis,0,input,4,363.0
+33,172834,Traffic,trend analysis,0,input,5,415.0
+33,172834,Traffic,trend analysis,0,input,6,479.0
+33,172834,Traffic,trend analysis,0,input,7,578.0
+33,172834,Traffic,trend analysis,0,input,8,503.0
+33,172834,Traffic,trend analysis,0,input,9,446.0
+33,172834,Traffic,trend analysis,0,input,10,418.0
+33,172834,Traffic,trend analysis,0,input,11,313.0
+33,172834,Traffic,trend analysis,0,input,12,170.0
+33,172834,Traffic,trend analysis,0,input,13,71.0
+33,172834,Traffic,trend analysis,0,input,14,64.0
+33,172834,Traffic,trend analysis,0,input,15,25.0
+33,172834,Traffic,trend analysis,0,input,16,17.0
+33,172834,Traffic,trend analysis,0,input,17,14.0
+33,172834,Traffic,trend analysis,0,input,18,8.0
+33,172834,Traffic,trend analysis,0,input,19,24.0
+33,172834,Traffic,trend analysis,0,input,20,70.0
+33,172834,Traffic,trend analysis,0,input,21,185.0
+33,172834,Traffic,trend analysis,0,input,22,135.0
+33,172834,Traffic,trend analysis,0,input,23,219.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,0,405.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,1,370.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,2,245.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,3,168.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,4,58.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,5,63.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,6,42.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,7,31.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,8,38.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,9,43.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,10,72.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,11,231.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,12,357.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,13,347.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,14,374.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,15,587.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,16,910.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,17,814.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,18,616.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,19,617.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,20,640.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,21,853.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,22,641.0
+34,180038,Traffic,cyclical_patterns_detection,0,input,23,849.0
+35,168847,Traffic,seasonality_analysis,0,input,0,987.0
+35,168847,Traffic,seasonality_analysis,0,input,1,1156.0
+35,168847,Traffic,seasonality_analysis,0,input,2,1058.0
+35,168847,Traffic,seasonality_analysis,0,input,3,841.0
+35,168847,Traffic,seasonality_analysis,0,input,4,896.0
+35,168847,Traffic,seasonality_analysis,0,input,5,830.0
+35,168847,Traffic,seasonality_analysis,0,input,6,735.0
+35,168847,Traffic,seasonality_analysis,0,input,7,554.0
+35,168847,Traffic,seasonality_analysis,0,input,8,538.0
+35,168847,Traffic,seasonality_analysis,0,input,9,348.0
+35,168847,Traffic,seasonality_analysis,0,input,10,241.0
+35,168847,Traffic,seasonality_analysis,0,input,11,202.0
+35,168847,Traffic,seasonality_analysis,0,input,12,127.0
+35,168847,Traffic,seasonality_analysis,0,input,13,136.0
+35,168847,Traffic,seasonality_analysis,0,input,14,162.0
+35,168847,Traffic,seasonality_analysis,0,input,15,315.0
+35,168847,Traffic,seasonality_analysis,0,input,16,423.0
+35,168847,Traffic,seasonality_analysis,0,input,17,641.0
+35,168847,Traffic,seasonality_analysis,0,input,18,849.0
+35,168847,Traffic,seasonality_analysis,0,input,19,886.0
+35,168847,Traffic,seasonality_analysis,0,input,20,925.0
+35,168847,Traffic,seasonality_analysis,0,input,21,807.0
+35,168847,Traffic,seasonality_analysis,0,input,22,798.0
+35,168847,Traffic,seasonality_analysis,0,input,23,749.0
+36,163112,Traffic,data handling,0,input,0,1777.0
+36,163112,Traffic,data handling,0,input,1,2162.0
+36,163112,Traffic,data handling,0,input,2,1826.0
+36,163112,Traffic,data handling,0,input,3,2081.0
+36,163112,Traffic,data handling,0,input,4,1434.0
+36,163112,Traffic,data handling,0,input,5,1244.0
+36,163112,Traffic,data handling,0,input,6,1059.0
+36,163112,Traffic,data handling,0,input,7,755.0
+36,163112,Traffic,data handling,0,input,8,504.0
+36,163112,Traffic,data handling,0,input,9,182.0
+36,163112,Traffic,data handling,0,input,10,107.0
+36,163112,Traffic,data handling,0,input,11,70.0
+36,163112,Traffic,data handling,0,input,12,37.0
+36,163112,Traffic,data handling,0,input,13,21.0
+36,163112,Traffic,data handling,0,input,14,19.0
+36,163112,Traffic,data handling,0,input,15,40.0
+36,163112,Traffic,data handling,0,input,16,131.0
+36,163112,Traffic,data handling,0,input,17,493.0
+36,163112,Traffic,data handling,0,input,18,958.0
+36,163112,Traffic,data handling,0,input,19,753.0
+36,163112,Traffic,data handling,0,input,20,953.0
+36,163112,Traffic,data handling,0,input,21,1100.0
+36,163112,Traffic,data handling,0,input,22,2217.0
+36,163112,Traffic,data handling,0,input,23,2551.0
+37,192533,Traffic,statistical properties,0,input,0,756.0
+37,192533,Traffic,statistical properties,0,input,1,566.0
+37,192533,Traffic,statistical properties,0,input,2,1050.0
+37,192533,Traffic,statistical properties,0,input,3,1240.0
+37,192533,Traffic,statistical properties,0,input,4,1625.0
+37,192533,Traffic,statistical properties,0,input,5,1542.0
+37,192533,Traffic,statistical properties,0,input,6,1537.0
+37,192533,Traffic,statistical properties,0,input,7,1675.0
+37,192533,Traffic,statistical properties,0,input,8,1441.0
+37,192533,Traffic,statistical properties,0,input,9,1377.0
+37,192533,Traffic,statistical properties,0,input,10,1092.0
+37,192533,Traffic,statistical properties,0,input,11,1083.0
+37,192533,Traffic,statistical properties,0,input,12,969.0
+37,192533,Traffic,statistical properties,0,input,13,568.0
+37,192533,Traffic,statistical properties,0,input,14,300.0
+37,192533,Traffic,statistical properties,0,input,15,110.0
+37,192533,Traffic,statistical properties,0,input,16,45.0
+37,192533,Traffic,statistical properties,0,input,17,37.0
+37,192533,Traffic,statistical properties,0,input,18,33.0
+37,192533,Traffic,statistical properties,0,input,19,17.0
+37,192533,Traffic,statistical properties,0,input,20,37.0
+37,192533,Traffic,statistical properties,0,input,21,111.0
+37,192533,Traffic,statistical properties,0,input,22,404.0
+37,192533,Traffic,statistical properties,0,input,23,899.0
+38,190965,Traffic,seasonality detection,0,input,0,399.0
+38,190965,Traffic,seasonality detection,0,input,1,311.0
+38,190965,Traffic,seasonality detection,0,input,2,234.0
+38,190965,Traffic,seasonality detection,0,input,3,103.0
+38,190965,Traffic,seasonality detection,0,input,4,89.0
+38,190965,Traffic,seasonality detection,0,input,5,44.0
+38,190965,Traffic,seasonality detection,0,input,6,31.0
+38,190965,Traffic,seasonality detection,0,input,7,19.0
+38,190965,Traffic,seasonality detection,0,input,8,12.0
+38,190965,Traffic,seasonality detection,0,input,9,7.0
+38,190965,Traffic,seasonality detection,0,input,10,18.0
+38,190965,Traffic,seasonality detection,0,input,11,99.0
+38,190965,Traffic,seasonality detection,0,input,12,233.0
+38,190965,Traffic,seasonality detection,0,input,13,615.0
+38,190965,Traffic,seasonality detection,0,input,14,597.0
+38,190965,Traffic,seasonality detection,0,input,15,996.0
+38,190965,Traffic,seasonality detection,0,input,16,1483.0
+38,190965,Traffic,seasonality detection,0,input,17,2687.0
+38,190965,Traffic,seasonality detection,0,input,18,3142.0
+38,190965,Traffic,seasonality detection,0,input,19,2061.0
+38,190965,Traffic,seasonality detection,0,input,20,1954.0
+38,190965,Traffic,seasonality detection,0,input,21,1848.0
+38,190965,Traffic,seasonality detection,0,input,22,2114.0
+38,190965,Traffic,seasonality detection,0,input,23,1415.0
+39,166492,Traffic,seasonality_patterns,0,input,0,1.0
+39,166492,Traffic,seasonality_patterns,0,input,1,2.0
+39,166492,Traffic,seasonality_patterns,0,input,2,4.0
+39,166492,Traffic,seasonality_patterns,0,input,3,3.0
+39,166492,Traffic,seasonality_patterns,0,input,4,21.0
+39,166492,Traffic,seasonality_patterns,0,input,5,53.0
+39,166492,Traffic,seasonality_patterns,0,input,6,76.0
+39,166492,Traffic,seasonality_patterns,0,input,7,174.0
+39,166492,Traffic,seasonality_patterns,0,input,8,85.0
+39,166492,Traffic,seasonality_patterns,0,input,9,71.0
+39,166492,Traffic,seasonality_patterns,0,input,10,135.0
+39,166492,Traffic,seasonality_patterns,0,input,11,126.0
+39,166492,Traffic,seasonality_patterns,0,input,12,87.0
+39,166492,Traffic,seasonality_patterns,0,input,13,69.0
+39,166492,Traffic,seasonality_patterns,0,input,14,100.0
+39,166492,Traffic,seasonality_patterns,0,input,15,82.0
+39,166492,Traffic,seasonality_patterns,0,input,16,89.0
+39,166492,Traffic,seasonality_patterns,0,input,17,57.0
+39,166492,Traffic,seasonality_patterns,0,input,18,20.0
+39,166492,Traffic,seasonality_patterns,0,input,19,13.0
+39,166492,Traffic,seasonality_patterns,0,input,20,22.0
+39,166492,Traffic,seasonality_patterns,0,input,21,19.0
+39,166492,Traffic,seasonality_patterns,0,input,22,11.0
+39,166492,Traffic,seasonality_patterns,0,input,23,4.0
+40,176495,Traffic,trend analysis,0,input,0,608.0
+40,176495,Traffic,trend analysis,0,input,1,744.0
+40,176495,Traffic,trend analysis,0,input,2,826.0
+40,176495,Traffic,trend analysis,0,input,3,851.0
+40,176495,Traffic,trend analysis,0,input,4,793.0
+40,176495,Traffic,trend analysis,0,input,5,732.0
+40,176495,Traffic,trend analysis,0,input,6,791.0
+40,176495,Traffic,trend analysis,0,input,7,777.0
+40,176495,Traffic,trend analysis,0,input,8,835.0
+40,176495,Traffic,trend analysis,0,input,9,1064.0
+40,176495,Traffic,trend analysis,0,input,10,1102.0
+40,176495,Traffic,trend analysis,0,input,11,1098.0
+40,176495,Traffic,trend analysis,0,input,12,1058.0
+40,176495,Traffic,trend analysis,0,input,13,796.0
+40,176495,Traffic,trend analysis,0,input,14,404.0
+40,176495,Traffic,trend analysis,0,input,15,421.0
+40,176495,Traffic,trend analysis,0,input,16,175.0
+40,176495,Traffic,trend analysis,0,input,17,187.0
+40,176495,Traffic,trend analysis,0,input,18,74.0
+40,176495,Traffic,trend analysis,0,input,19,64.0
+40,176495,Traffic,trend analysis,0,input,20,96.0
+40,176495,Traffic,trend analysis,0,input,21,109.0
+40,176495,Traffic,trend analysis,0,input,22,223.0
+40,176495,Traffic,trend analysis,0,input,23,346.0
+41,174793,Traffic,seasonality_patterns,0,input,0,10.0
+41,174793,Traffic,seasonality_patterns,0,input,1,12.0
+41,174793,Traffic,seasonality_patterns,0,input,2,5.0
+41,174793,Traffic,seasonality_patterns,0,input,3,7.0
+41,174793,Traffic,seasonality_patterns,0,input,4,20.0
+41,174793,Traffic,seasonality_patterns,0,input,5,18.0
+41,174793,Traffic,seasonality_patterns,0,input,6,25.0
+41,174793,Traffic,seasonality_patterns,0,input,7,30.0
+41,174793,Traffic,seasonality_patterns,0,input,8,14.0
+41,174793,Traffic,seasonality_patterns,0,input,9,16.0
+41,174793,Traffic,seasonality_patterns,0,input,10,9.0
+41,174793,Traffic,seasonality_patterns,0,input,11,11.0
+41,174793,Traffic,seasonality_patterns,0,input,12,23.0
+41,174793,Traffic,seasonality_patterns,0,input,13,21.0
+41,174793,Traffic,seasonality_patterns,0,input,14,26.0
+41,174793,Traffic,seasonality_patterns,0,input,15,31.0
+41,174793,Traffic,seasonality_patterns,0,input,16,12.0
+41,174793,Traffic,seasonality_patterns,0,input,17,15.0
+41,174793,Traffic,seasonality_patterns,0,input,18,8.0
+41,174793,Traffic,seasonality_patterns,0,input,19,10.0
+41,174793,Traffic,seasonality_patterns,0,input,20,22.0
+41,174793,Traffic,seasonality_patterns,0,input,21,20.0
+41,174793,Traffic,seasonality_patterns,0,input,22,24.0
+41,174793,Traffic,seasonality_patterns,0,input,23,28.0

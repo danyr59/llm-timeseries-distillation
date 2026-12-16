@@ -1,0 +1,33 @@
+Grupo,Subgrupo,Metrica,Valor,Referencia_o_Unidad,Formula_o_Nota
+Grupo 1: Calidad de la serie temporal,1A. Distribución y pruebas estadísticas (vs. originales),Series temporales originales evaluadas,50,series (len>=6),Conjunto empírico recuperado por el Maestro
+Grupo 1: Calidad de la serie temporal,1A. Distribución y pruebas estadísticas (vs. originales),"Distancia de Wasserstein (W1, Z-score)",0.1195,menor es mejor (>=0),Integral |F_R(z) - F_S(z)| dz sobre series estandarizadas
+Grupo 1: Calidad de la serie temporal,1A. Distribución y pruebas estadísticas (vs. originales),Prueba de Kolmogorov-Smirnov (KS D),0.0779,"[0, 1], menor es mejor",sup_z |F_R(z) - F_S(z)|
+Grupo 1: Calidad de la serie temporal,1A. Distribución y pruebas estadísticas (vs. originales),Prueba U de Mann-Whitney (efecto |r|),0.0168,"[0, 1], <0.10 despreciable",|1 - 2U/(n1*n2)| (tamaño de efecto rank-biserial)
+Grupo 1: Calidad de la serie temporal,1B. Forma de la curva (vs. originales),Asimetría (Original / Sintética / |Δ|),0.346 / 0.005 / 0.341,mediana por serie,Tercer momento estandarizado (Skewness)
+Grupo 1: Calidad de la serie temporal,1B. Forma de la curva (vs. originales),Curtosis en exceso (Original / Sintética / |Δ|),-1.102 / -0.557 / 0.545,mediana por serie,Cuarto momento de Fisher (Kurtosis)
+Grupo 1: Calidad de la serie temporal,1C. Variación paso a paso (vs. originales),Wasserstein en primeras diferencias (W1 Δz),0.1378,menor es mejor (>=0),W1 entre incrementos estandarizados Δz_t = z_t - z_(t-1)
+Grupo 1: Calidad de la serie temporal,1D. Propiedades de frecuencia (vs. originales),Similitud del espectro de potencia (FFT),0.5962,"[0, 1], mayor es mejor",Coseno entre espectros log(1 + N*p_k) en 16 bandas
+Grupo 1: Calidad de la serie temporal,1D. Propiedades de frecuencia (vs. originales),Entropía espectral (Original / Sintética),0.408 / 0.484,"[0, 1]","-sum(p_k log2 p_k)/log2(N_f); Jiménez, Aguilar et al. (2021)"
+Grupo 1: Calidad de la serie temporal,"1E. Descriptores de Jiménez, Aguilar et al. (2021)",Estabilidad de medias (Original / Sintética),0.718 / 0.060,mediana por serie,Varianza de medias por ventanas sin solapamiento
+Grupo 1: Calidad de la serie temporal,"1E. Descriptores de Jiménez, Aguilar et al. (2021)",Irregularidad — Variabilidad local (Original / Sintética),0.041 / 0.150,mediana por serie,Varianza de varianzas por ventanas sin solapamiento
+Grupo 1: Calidad de la serie temporal,"1E. Descriptores de Jiménez, Aguilar et al. (2021)",Entropía de motivos (Original / Sintética),0.877 / 0.996,"[0, 1], mediana por serie",Entropía normalizada de palabras binarias de longitud 3
+Grupo 1: Calidad de la serie temporal,"1E. Descriptores de Jiménez, Aguilar et al. (2021)",Linealidad — Fuerza lineal (Original / Sintética),0.232 / 0.000,"[0, 1], mediana por serie",R² de ajuste lineal sobre serie estandarizada
+Grupo 1: Calidad de la serie temporal,1F. Cumplimiento del perfil,Cumplimiento de límites físicos del dominio,100.00%,100% ideal,Pasajeros >= 0 (no negatividad estricta)
+Grupo 1: Calidad de la serie temporal,1F. Cumplimiento del perfil,Pendiente lineal media (β1) y periodo dominante,β1=-0.0560 | T=7 (ACF=0.68),unidades/paso | lags 2..30,Tendencia lineal y pico de autocorrelación sin tendencia
+Grupo 2: Calidad del LLM y destilación,2A. Exactitud y fidelidad frente a la entrada,Extracción JSON y variables exactas,Sí (100%),Pasajeros,"missing=0, pending=0; esperadas: Pasajeros"
+Grupo 2: Calidad del LLM y destilación,2A. Exactitud y fidelidad frente a la entrada,Tasa de generación válida (N x T sin NaNs),100.00%,20x400 (NaNs=0),Cuota objetivo: 20 series x 400 puntos = 8.000
+Grupo 2: Calidad del LLM y destilación,2A. Exactitud y fidelidad frente a la entrada,BERTScore (F1 / Precisión / Exhaustividad),0.7120 (0.7284 / 0.6963),"[0, 1], mayor es mejor",Similitud contextual por tokens (entrada vs. interpretación LLM)
+Grupo 2: Calidad del LLM y destilación,2B. Alucinaciones y revisión (M8),Tasa de alucinaciones (4 pruebas estadísticas),0.09%,N=1140 preds,(V_3σ + V_salto>50% + V_Pearson + V_KS) / N
+Grupo 2: Calidad del LLM y destilación,2B. Alucinaciones y revisión (M8),Desglose alucinaciones (3σ / Salto>50% / Pearson / KS),0 / 0 / 0 / 1,conteo de violaciones,"Regla 3σ, salto consecutivo >50%, |Δr|>0.4, KS α=0.05"
+Grupo 2: Calidad del LLM y destilación,2B. Alucinaciones y revisión (M8),Veredicto y confianza del Módulo Juez,APROBADO (1.00),umbral >= 0.60,"Promedio de (S_métricas, S_físico, S_consist, S_dist)"
+Grupo 2: Calidad del LLM y destilación,2C. Proceso de destilación,Par Maestro -> Estudiante (Modalidad),gemma-2-9b-it -> Qwen2.5-1.5B-Instruct (Inter-Familia),9.0B -> 1.5B,Registro directo de ejecución
+Grupo 2: Calidad del LLM y destilación,2C. Proceso de destilación,Factor de reducción de tamaño del modelo,6.00x (83.3% menos),Params_M / Params_E,(1 - Params_E / Params_M) * 100
+Grupo 2: Calidad del LLM y destilación,2D. Eficiencia computacional,Memoria VRAM pico,7.17,GB,torch.cuda.max_memory_allocated() / 1e9
+Grupo 2: Calidad del LLM y destilación,2D. Eficiencia computacional,Tiempo total de ejecución,1046.94,segundos,Tiempo completo de extremo a extremo
+Grupo 3: Utilidad práctica (Predicción LSTM),3A. LSTM sobre serie sintética (escala original),Coeficiente de determinación (R²),0.6589,"(-inf, 1], mayor es mejor","Evaluación oficial M7 (ventana=60, 1140 pasos test)"
+Grupo 3: Utilidad práctica (Predicción LSTM),3A. LSTM sobre serie sintética (escala original),Error Porcentual Absoluto Medio (MAPE),4.22,% (menor es mejor),mean(|(y - y_hat)/y|) * 100
+Grupo 3: Utilidad práctica (Predicción LSTM),3A. LSTM sobre serie sintética (escala original),Raíz del Error Cuadrático Medio (RMSE),749.3327,unidades originales,sqrt(mean((y - y_hat)^2))
+Grupo 3: Utilidad práctica (Predicción LSTM),3A. LSTM sobre serie sintética (escala original),Error Absoluto Medio (MAE),594.9011,unidades originales,mean(|y - y_hat|)
+Grupo 3: Utilidad práctica (Predicción LSTM),3B. Contraste LSTM Sintética vs. Original (Z-score),MAE en escala Z-score (Sintética / Original),0.4818 / 0.5001,Z-score (seq_len=8),Misma LSTM y división 70/30 por series (Sintéticas vs. Originales)
+Grupo 3: Utilidad práctica (Predicción LSTM),3B. Contraste LSTM Sintética vs. Original (Z-score),RMSE en escala Z-score (Sintética / Original),0.6132 / 0.6956,Z-score (seq_len=8),Misma LSTM y división 70/30 por series (Sintéticas vs. Originales)
+Grupo 3: Utilidad práctica (Predicción LSTM),3B. Contraste LSTM Sintética vs. Original (Z-score),R² en escala Z-score (Sintética / Original),0.6314 / 0.5364,Z-score (seq_len=8),Misma LSTM y división 70/30 por series (Sintéticas vs. Originales)

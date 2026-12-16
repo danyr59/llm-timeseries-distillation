@@ -3,12 +3,13 @@
 finetune_maestro.py: Script CLI para entrenamiento ligero (QLoRA 4-bit) de Modelos Maestros
 de Series Temporales (Qwen2.5-7B, LLaMA-3.1-8B, Gemma-2-9B o modelos personalizados).
 
-Permite fine-tunear localmente o en servidores de cómputo (Kaggle/Colab/Slurm/Local)
-usando adaptadores PEFT LoRA sobre representaciones instructivas de series temporales.
+Entrena adaptadores PEFT LoRA sobre el dataset instructivo de razonamiento temporal
+`data/TS_Dataset.jsonl` (fuente original: mikeam/time-series-reasoning en Hugging Face,
+https://huggingface.co/datasets/mikeam/time-series-reasoning).
 
 Uso típico:
     python scripts/finetune_maestro.py --model qwen --epochs 1 --batch_size 2
-    python scripts/finetune_maestro.py --model llama --dataset data/time_series_generation.jsonl
+    python scripts/finetune_maestro.py --model llama --dataset data/TS_Dataset.jsonl
     python scripts/finetune_maestro.py --model gemma --max_samples 500
 """
 
@@ -164,10 +165,11 @@ def locate_dataset(provided_path: str = None) -> Path:
             return p_rel
         raise FileNotFoundError(f"No se encontró el dataset en: {provided_path}")
 
-    # Búsqueda automática en rutas habituales
+    # Búsqueda automática en rutas habituales (priorizando el dataset de razonamiento)
     candidates = [
-        REPO_ROOT / "data" / "time_series_generation.jsonl",
         REPO_ROOT / "data" / "TS_Dataset.jsonl",
+        REPO_ROOT / "data" / "time_series_generation.jsonl",
+        Path("/kaggle/input/ts-dataset-jsonl/TS_Dataset.jsonl"),
         Path("/kaggle/input/ts-dataset/TS_Dataset.jsonl"),
         Path("/kaggle/input/dataset-series-temporales/TS_Dataset.jsonl"),
         Path("/kaggle/input/time-series-generation/time_series_generation.jsonl"),

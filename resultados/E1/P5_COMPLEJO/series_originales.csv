@@ -1,0 +1,1137 @@
+seed_index,seed_id,dominio,tipo_tarea,canal,split,paso,valor
+1,171537,Healthcare,statistical_property_analysis,0,input,0,0.45
+1,171537,Healthcare,statistical_property_analysis,0,input,1,0.43
+1,171537,Healthcare,statistical_property_analysis,0,input,2,0.42
+1,171537,Healthcare,statistical_property_analysis,0,input,3,0.41
+1,171537,Healthcare,statistical_property_analysis,0,input,4,0.4
+1,171537,Healthcare,statistical_property_analysis,0,input,5,0.39
+1,171537,Healthcare,statistical_property_analysis,0,input,6,0.39
+1,171537,Healthcare,statistical_property_analysis,0,input,7,0.39
+1,171537,Healthcare,statistical_property_analysis,0,input,8,0.38
+1,171537,Healthcare,statistical_property_analysis,0,input,9,0.38
+1,171537,Healthcare,statistical_property_analysis,0,input,10,0.38
+1,171537,Healthcare,statistical_property_analysis,0,input,11,0.38
+1,171537,Healthcare,statistical_property_analysis,0,input,12,0.38
+1,171537,Healthcare,statistical_property_analysis,0,input,13,0.38
+1,171537,Healthcare,statistical_property_analysis,0,input,14,0.38
+1,171537,Healthcare,statistical_property_analysis,0,input,15,0.37
+1,171537,Healthcare,statistical_property_analysis,0,input,16,0.37
+1,171537,Healthcare,statistical_property_analysis,0,input,17,0.36
+1,171537,Healthcare,statistical_property_analysis,0,input,18,0.36
+1,171537,Healthcare,statistical_property_analysis,0,input,19,0.36
+1,171537,Healthcare,statistical_property_analysis,0,input,20,0.35
+1,171537,Healthcare,statistical_property_analysis,0,input,21,0.35
+1,171537,Healthcare,statistical_property_analysis,0,input,22,0.34
+1,171537,Healthcare,statistical_property_analysis,0,input,23,0.34
+2,170191,Healthcare,trend analysis,0,input,0,1735.7
+2,170191,Healthcare,trend analysis,0,input,1,1737.09
+2,170191,Healthcare,trend analysis,0,input,2,1745.78
+2,170191,Healthcare,trend analysis,0,input,3,1757.29
+2,170191,Healthcare,trend analysis,0,input,4,1778.71
+2,170191,Healthcare,trend analysis,0,input,5,1801.85
+2,170191,Healthcare,trend analysis,0,input,6,1815.23
+2,170191,Healthcare,trend analysis,0,input,7,1823.39
+2,170191,Healthcare,trend analysis,0,input,8,1825.87
+2,170191,Healthcare,trend analysis,0,input,9,1824.66
+2,170191,Healthcare,trend analysis,0,input,10,1826.44
+2,170191,Healthcare,trend analysis,0,input,11,1825.4
+3,189401,Healthcare,trend_analysis,0,input,0,7308.97
+3,189401,Healthcare,trend_analysis,0,input,1,7311.3
+3,189401,Healthcare,trend_analysis,0,input,2,7314.62
+3,189401,Healthcare,trend_analysis,0,input,3,7325.38
+3,189401,Healthcare,trend_analysis,0,input,4,7339.36
+3,189401,Healthcare,trend_analysis,0,input,5,7335.85
+3,189401,Healthcare,trend_analysis,0,input,6,7334.23
+3,189401,Healthcare,trend_analysis,0,input,7,7344.79
+3,189401,Healthcare,trend_analysis,0,input,8,7340.36
+3,189401,Healthcare,trend_analysis,0,input,9,7333.43
+3,189401,Healthcare,trend_analysis,0,input,10,7335.74
+3,189401,Healthcare,trend_analysis,0,input,11,7329.26
+3,189401,Healthcare,trend_analysis,0,input,12,7322.23
+3,189401,Healthcare,trend_analysis,0,input,13,7327.66
+3,189401,Healthcare,trend_analysis,0,input,14,7326.32
+3,189401,Healthcare,trend_analysis,0,input,15,7319.72
+3,189401,Healthcare,trend_analysis,0,input,16,7315.49
+3,189401,Healthcare,trend_analysis,0,input,17,7318.75
+3,189401,Healthcare,trend_analysis,0,input,18,7317.23
+3,189401,Healthcare,trend_analysis,0,input,19,7312.61
+3,189401,Healthcare,trend_analysis,0,input,20,7314.88
+3,189401,Healthcare,trend_analysis,0,input,21,7315.47
+3,189401,Healthcare,trend_analysis,0,input,22,7307.29
+3,189401,Healthcare,trend_analysis,0,input,23,7307.05
+4,165637,Healthcare,trend_analysis,0,input,0,0.31
+4,165637,Healthcare,trend_analysis,0,input,1,0.33
+4,165637,Healthcare,trend_analysis,0,input,2,0.36
+4,165637,Healthcare,trend_analysis,0,input,3,0.39
+4,165637,Healthcare,trend_analysis,0,input,4,0.43
+4,165637,Healthcare,trend_analysis,0,input,5,0.48
+4,165637,Healthcare,trend_analysis,0,input,6,0.53
+4,165637,Healthcare,trend_analysis,0,input,7,0.57
+4,165637,Healthcare,trend_analysis,0,input,8,0.62
+4,165637,Healthcare,trend_analysis,0,input,9,0.66
+4,165637,Healthcare,trend_analysis,0,input,10,0.69
+4,165637,Healthcare,trend_analysis,0,input,11,0.71
+4,165637,Healthcare,trend_analysis,0,input,12,0.72
+4,165637,Healthcare,trend_analysis,0,input,13,0.72
+4,165637,Healthcare,trend_analysis,0,input,14,0.72
+4,165637,Healthcare,trend_analysis,0,input,15,0.72
+4,165637,Healthcare,trend_analysis,0,input,16,0.71
+4,165637,Healthcare,trend_analysis,0,input,17,0.7
+4,165637,Healthcare,trend_analysis,0,input,18,0.69
+4,165637,Healthcare,trend_analysis,0,input,19,0.68
+4,165637,Healthcare,trend_analysis,0,input,20,0.66
+4,165637,Healthcare,trend_analysis,0,input,21,0.65
+4,165637,Healthcare,trend_analysis,0,input,22,0.63
+4,165637,Healthcare,trend_analysis,0,input,23,0.62
+5,171098,Healthcare,structural analysis,0,input,0,17.47
+5,171098,Healthcare,structural analysis,0,input,1,18.5
+5,171098,Healthcare,structural analysis,0,input,2,19.88
+5,171098,Healthcare,structural analysis,0,input,3,20.81
+5,171098,Healthcare,structural analysis,0,input,4,20.66
+5,171098,Healthcare,structural analysis,0,input,5,19.94
+5,171098,Healthcare,structural analysis,0,input,6,19.22
+5,171098,Healthcare,structural analysis,0,input,7,18.81
+5,171098,Healthcare,structural analysis,0,input,8,18.59
+5,171098,Healthcare,structural analysis,0,input,9,17.38
+5,171098,Healthcare,structural analysis,0,input,10,16.31
+5,171098,Healthcare,structural analysis,0,input,11,15.75
+5,171098,Healthcare,structural analysis,0,input,12,15.16
+5,171098,Healthcare,structural analysis,0,input,13,13.78
+5,171098,Healthcare,structural analysis,0,input,14,12.0
+5,171098,Healthcare,structural analysis,0,input,15,11.09
+5,171098,Healthcare,structural analysis,0,input,16,10.31
+5,171098,Healthcare,structural analysis,0,input,17,9.19
+5,171098,Healthcare,structural analysis,0,input,18,8.03
+5,171098,Healthcare,structural analysis,0,input,19,8.0
+5,171098,Healthcare,structural analysis,0,input,20,8.53
+5,171098,Healthcare,structural analysis,0,input,21,9.44
+5,171098,Healthcare,structural analysis,0,input,22,10.38
+5,171098,Healthcare,structural analysis,0,input,23,11.41
+6,178714,Healthcare,trend analysis,0,input,0,78.09
+6,178714,Healthcare,trend analysis,0,input,1,78.25
+6,178714,Healthcare,trend analysis,0,input,2,78.62
+6,178714,Healthcare,trend analysis,0,input,3,79.62
+6,178714,Healthcare,trend analysis,0,input,4,79.25
+6,178714,Healthcare,trend analysis,0,input,5,79.78
+6,178714,Healthcare,trend analysis,0,input,6,79.56
+6,178714,Healthcare,trend analysis,0,input,7,81.84
+6,178714,Healthcare,trend analysis,0,input,8,84.25
+6,178714,Healthcare,trend analysis,0,input,9,83.53
+6,178714,Healthcare,trend analysis,0,input,10,86.59
+6,178714,Healthcare,trend analysis,0,input,11,86.94
+6,178714,Healthcare,trend analysis,0,input,12,85.59
+6,178714,Healthcare,trend analysis,0,input,13,85.53
+6,178714,Healthcare,trend analysis,0,input,14,83.28
+6,178714,Healthcare,trend analysis,0,input,15,81.47
+6,178714,Healthcare,trend analysis,0,input,16,78.53
+6,178714,Healthcare,trend analysis,0,input,17,78.28
+6,178714,Healthcare,trend analysis,0,input,18,77.19
+6,178714,Healthcare,trend analysis,0,input,19,76.19
+6,178714,Healthcare,trend analysis,0,input,20,77.31
+6,178714,Healthcare,trend analysis,0,input,21,77.38
+6,178714,Healthcare,trend analysis,0,input,22,77.5
+6,178714,Healthcare,trend analysis,0,input,23,76.66
+7,163674,Healthcare,trend_analysis,0,input,0,0.3
+7,163674,Healthcare,trend_analysis,0,input,1,0.32
+7,163674,Healthcare,trend_analysis,0,input,2,0.34
+7,163674,Healthcare,trend_analysis,0,input,3,0.37
+7,163674,Healthcare,trend_analysis,0,input,4,0.41
+7,163674,Healthcare,trend_analysis,0,input,5,0.45
+7,163674,Healthcare,trend_analysis,0,input,6,0.51
+7,163674,Healthcare,trend_analysis,0,input,7,0.56
+7,163674,Healthcare,trend_analysis,0,input,8,0.6
+7,163674,Healthcare,trend_analysis,0,input,9,0.64
+7,163674,Healthcare,trend_analysis,0,input,10,0.67
+7,163674,Healthcare,trend_analysis,0,input,11,0.7
+7,163674,Healthcare,trend_analysis,0,input,12,0.71
+7,163674,Healthcare,trend_analysis,0,input,13,0.72
+7,163674,Healthcare,trend_analysis,0,input,14,0.72
+7,163674,Healthcare,trend_analysis,0,input,15,0.71
+7,163674,Healthcare,trend_analysis,0,input,16,0.7
+7,163674,Healthcare,trend_analysis,0,input,17,0.69
+7,163674,Healthcare,trend_analysis,0,input,18,0.68
+7,163674,Healthcare,trend_analysis,0,input,19,0.67
+7,163674,Healthcare,trend_analysis,0,input,20,0.65
+7,163674,Healthcare,trend_analysis,0,input,21,0.64
+7,163674,Healthcare,trend_analysis,0,input,22,0.62
+7,163674,Healthcare,trend_analysis,0,input,23,0.61
+8,178134,Healthcare,statistical_analysis,0,input,0,593.72
+8,178134,Healthcare,statistical_analysis,0,input,1,595.65
+8,178134,Healthcare,statistical_analysis,0,input,2,602.7
+8,178134,Healthcare,statistical_analysis,0,input,3,608.13
+8,178134,Healthcare,statistical_analysis,0,input,4,603.72
+8,178134,Healthcare,statistical_analysis,0,input,5,605.78
+8,178134,Healthcare,statistical_analysis,0,input,6,610.75
+8,178134,Healthcare,statistical_analysis,0,input,7,612.48
+8,178134,Healthcare,statistical_analysis,0,input,8,616.79
+8,178134,Healthcare,statistical_analysis,0,input,9,611.64
+8,178134,Healthcare,statistical_analysis,0,input,10,602.1
+8,178134,Healthcare,statistical_analysis,0,input,11,596.79
+8,178134,Healthcare,statistical_analysis,0,input,12,593.21
+8,178134,Healthcare,statistical_analysis,0,input,13,589.44
+8,178134,Healthcare,statistical_analysis,0,input,14,580.98
+8,178134,Healthcare,statistical_analysis,0,input,15,572.8
+8,178134,Healthcare,statistical_analysis,0,input,16,568.27
+8,178134,Healthcare,statistical_analysis,0,input,17,568.96
+8,178134,Healthcare,statistical_analysis,0,input,18,571.14
+8,178134,Healthcare,statistical_analysis,0,input,19,567.48
+8,178134,Healthcare,statistical_analysis,0,input,20,565.19
+8,178134,Healthcare,statistical_analysis,0,input,21,561.53
+8,178134,Healthcare,statistical_analysis,0,input,22,558.22
+8,178134,Healthcare,statistical_analysis,0,input,23,559.99
+9,183145,Healthcare,summary_statistical_property,0,input,0,0.35
+9,183145,Healthcare,summary_statistical_property,0,input,1,0.34
+9,183145,Healthcare,summary_statistical_property,0,input,2,0.34
+9,183145,Healthcare,summary_statistical_property,0,input,3,0.33
+9,183145,Healthcare,summary_statistical_property,0,input,4,0.33
+9,183145,Healthcare,summary_statistical_property,0,input,5,0.33
+9,183145,Healthcare,summary_statistical_property,0,input,6,0.33
+9,183145,Healthcare,summary_statistical_property,0,input,7,0.32
+9,183145,Healthcare,summary_statistical_property,0,input,8,0.32
+9,183145,Healthcare,summary_statistical_property,0,input,9,0.32
+9,183145,Healthcare,summary_statistical_property,0,input,10,0.31
+9,183145,Healthcare,summary_statistical_property,0,input,11,0.31
+9,183145,Healthcare,summary_statistical_property,0,input,12,0.31
+9,183145,Healthcare,summary_statistical_property,0,input,13,0.31
+9,183145,Healthcare,summary_statistical_property,0,input,14,0.3
+9,183145,Healthcare,summary_statistical_property,0,input,15,0.3
+9,183145,Healthcare,summary_statistical_property,0,input,16,0.3
+9,183145,Healthcare,summary_statistical_property,0,input,17,0.3
+9,183145,Healthcare,summary_statistical_property,0,input,18,0.29
+9,183145,Healthcare,summary_statistical_property,0,input,19,0.29
+9,183145,Healthcare,summary_statistical_property,0,input,20,0.29
+9,183145,Healthcare,summary_statistical_property,0,input,21,0.29
+9,183145,Healthcare,summary_statistical_property,0,input,22,0.28
+9,183145,Healthcare,summary_statistical_property,0,input,23,0.28
+10,185665,Healthcare,cross-sectional analysis,0,input,0,0.36
+10,185665,Healthcare,cross-sectional analysis,0,input,1,0.39
+10,185665,Healthcare,cross-sectional analysis,0,input,2,0.42
+10,185665,Healthcare,cross-sectional analysis,0,input,3,0.45
+10,185665,Healthcare,cross-sectional analysis,0,input,4,0.48
+10,185665,Healthcare,cross-sectional analysis,0,input,5,0.51
+10,185665,Healthcare,cross-sectional analysis,0,input,6,0.54
+10,185665,Healthcare,cross-sectional analysis,0,input,7,0.56
+10,185665,Healthcare,cross-sectional analysis,0,input,8,0.57
+10,185665,Healthcare,cross-sectional analysis,0,input,9,0.59
+10,185665,Healthcare,cross-sectional analysis,0,input,10,0.6
+10,185665,Healthcare,cross-sectional analysis,0,input,11,0.6
+10,185665,Healthcare,cross-sectional analysis,0,input,12,0.6
+10,185665,Healthcare,cross-sectional analysis,0,input,13,0.6
+10,185665,Healthcare,cross-sectional analysis,0,input,14,0.6
+10,185665,Healthcare,cross-sectional analysis,0,input,15,0.59
+10,185665,Healthcare,cross-sectional analysis,0,input,16,0.58
+10,185665,Healthcare,cross-sectional analysis,0,input,17,0.57
+10,185665,Healthcare,cross-sectional analysis,0,input,18,0.55
+10,185665,Healthcare,cross-sectional analysis,0,input,19,0.54
+10,185665,Healthcare,cross-sectional analysis,0,input,20,0.52
+10,185665,Healthcare,cross-sectional analysis,0,input,21,0.5
+10,185665,Healthcare,cross-sectional analysis,0,input,22,0.48
+10,185665,Healthcare,cross-sectional analysis,0,input,23,0.46
+11,189696,Healthcare,trend_analysis,0,input,0,22.59
+11,189696,Healthcare,trend_analysis,0,input,1,22.72
+11,189696,Healthcare,trend_analysis,0,input,2,25.41
+11,189696,Healthcare,trend_analysis,0,input,3,28.06
+11,189696,Healthcare,trend_analysis,0,input,4,28.56
+11,189696,Healthcare,trend_analysis,0,input,5,28.16
+11,189696,Healthcare,trend_analysis,0,input,6,29.19
+11,189696,Healthcare,trend_analysis,0,input,7,30.12
+11,189696,Healthcare,trend_analysis,0,input,8,28.59
+11,189696,Healthcare,trend_analysis,0,input,9,25.06
+11,189696,Healthcare,trend_analysis,0,input,10,22.75
+11,189696,Healthcare,trend_analysis,0,input,11,22.69
+11,189696,Healthcare,trend_analysis,0,input,12,22.25
+11,189696,Healthcare,trend_analysis,0,input,13,21.09
+11,189696,Healthcare,trend_analysis,0,input,14,21.91
+11,189696,Healthcare,trend_analysis,0,input,15,25.44
+11,189696,Healthcare,trend_analysis,0,input,16,28.53
+11,189696,Healthcare,trend_analysis,0,input,17,29.09
+11,189696,Healthcare,trend_analysis,0,input,18,28.75
+11,189696,Healthcare,trend_analysis,0,input,19,30.25
+11,189696,Healthcare,trend_analysis,0,input,20,31.0
+11,189696,Healthcare,trend_analysis,0,input,21,30.44
+11,189696,Healthcare,trend_analysis,0,input,22,28.88
+11,189696,Healthcare,trend_analysis,0,input,23,29.72
+12,177121,Healthcare,summary_statistical_property,0,input,0,266.13
+12,177121,Healthcare,summary_statistical_property,0,input,1,274.22
+12,177121,Healthcare,summary_statistical_property,0,input,2,278.5
+12,177121,Healthcare,summary_statistical_property,0,input,3,276.73
+12,177121,Healthcare,summary_statistical_property,0,input,4,274.47
+12,177121,Healthcare,summary_statistical_property,0,input,5,276.33
+12,177121,Healthcare,summary_statistical_property,0,input,6,284.01
+12,177121,Healthcare,summary_statistical_property,0,input,7,283.1
+12,177121,Healthcare,summary_statistical_property,0,input,8,275.91
+12,177121,Healthcare,summary_statistical_property,0,input,9,276.43
+12,177121,Healthcare,summary_statistical_property,0,input,10,276.99
+12,177121,Healthcare,summary_statistical_property,0,input,11,278.36
+12,177121,Healthcare,summary_statistical_property,0,input,12,279.79
+12,177121,Healthcare,summary_statistical_property,0,input,13,283.11
+12,177121,Healthcare,summary_statistical_property,0,input,14,286.82
+12,177121,Healthcare,summary_statistical_property,0,input,15,291.7
+12,177121,Healthcare,summary_statistical_property,0,input,16,293.77
+12,177121,Healthcare,summary_statistical_property,0,input,17,290.42
+12,177121,Healthcare,summary_statistical_property,0,input,18,286.17
+12,177121,Healthcare,summary_statistical_property,0,input,19,281.7
+12,177121,Healthcare,summary_statistical_property,0,input,20,287.16
+12,177121,Healthcare,summary_statistical_property,0,input,21,282.47
+12,177121,Healthcare,summary_statistical_property,0,input,22,278.25
+12,177121,Healthcare,summary_statistical_property,0,input,23,284.96
+13,175944,Healthcare,statistical_property_analysis,0,input,0,0.37
+13,175944,Healthcare,statistical_property_analysis,0,input,1,0.37
+13,175944,Healthcare,statistical_property_analysis,0,input,2,0.36
+13,175944,Healthcare,statistical_property_analysis,0,input,3,0.36
+13,175944,Healthcare,statistical_property_analysis,0,input,4,0.35
+13,175944,Healthcare,statistical_property_analysis,0,input,5,0.35
+13,175944,Healthcare,statistical_property_analysis,0,input,6,0.34
+13,175944,Healthcare,statistical_property_analysis,0,input,7,0.34
+13,175944,Healthcare,statistical_property_analysis,0,input,8,0.33
+13,175944,Healthcare,statistical_property_analysis,0,input,9,0.33
+13,175944,Healthcare,statistical_property_analysis,0,input,10,0.32
+13,175944,Healthcare,statistical_property_analysis,0,input,11,0.32
+13,175944,Healthcare,statistical_property_analysis,0,input,12,0.32
+13,175944,Healthcare,statistical_property_analysis,0,input,13,0.32
+13,175944,Healthcare,statistical_property_analysis,0,input,14,0.32
+13,175944,Healthcare,statistical_property_analysis,0,input,15,0.31
+13,175944,Healthcare,statistical_property_analysis,0,input,16,0.31
+13,175944,Healthcare,statistical_property_analysis,0,input,17,0.31
+13,175944,Healthcare,statistical_property_analysis,0,input,18,0.3
+13,175944,Healthcare,statistical_property_analysis,0,input,19,0.3
+13,175944,Healthcare,statistical_property_analysis,0,input,20,0.3
+13,175944,Healthcare,statistical_property_analysis,0,input,21,0.3
+13,175944,Healthcare,statistical_property_analysis,0,input,22,0.3
+13,175944,Healthcare,statistical_property_analysis,0,input,23,0.29
+14,168986,Healthcare,trend_analysis,0,input,0,17.47
+14,168986,Healthcare,trend_analysis,0,input,1,19.72
+14,168986,Healthcare,trend_analysis,0,input,2,21.41
+14,168986,Healthcare,trend_analysis,0,input,3,24.09
+14,168986,Healthcare,trend_analysis,0,input,4,24.94
+14,168986,Healthcare,trend_analysis,0,input,5,26.41
+14,168986,Healthcare,trend_analysis,0,input,6,26.75
+14,168986,Healthcare,trend_analysis,0,input,7,26.81
+14,168986,Healthcare,trend_analysis,0,input,8,25.84
+14,168986,Healthcare,trend_analysis,0,input,9,24.44
+14,168986,Healthcare,trend_analysis,0,input,10,22.78
+14,168986,Healthcare,trend_analysis,0,input,11,20.75
+14,168986,Healthcare,trend_analysis,0,input,12,17.91
+14,168986,Healthcare,trend_analysis,0,input,13,16.06
+14,168986,Healthcare,trend_analysis,0,input,14,14.12
+14,168986,Healthcare,trend_analysis,0,input,15,13.06
+14,168986,Healthcare,trend_analysis,0,input,16,12.5
+14,168986,Healthcare,trend_analysis,0,input,17,11.81
+14,168986,Healthcare,trend_analysis,0,input,18,12.28
+14,168986,Healthcare,trend_analysis,0,input,19,12.75
+14,168986,Healthcare,trend_analysis,0,input,20,12.69
+14,168986,Healthcare,trend_analysis,0,input,21,13.66
+14,168986,Healthcare,trend_analysis,0,input,22,14.91
+14,168986,Healthcare,trend_analysis,0,input,23,16.28
+15,165039,Healthcare,trend_analysis,0,input,0,11.75
+15,165039,Healthcare,trend_analysis,0,input,1,9.91
+15,165039,Healthcare,trend_analysis,0,input,2,9.16
+15,165039,Healthcare,trend_analysis,0,input,3,6.91
+15,165039,Healthcare,trend_analysis,0,input,4,3.81
+15,165039,Healthcare,trend_analysis,0,input,5,2.75
+15,165039,Healthcare,trend_analysis,0,input,6,4.38
+15,165039,Healthcare,trend_analysis,0,input,7,6.44
+15,165039,Healthcare,trend_analysis,0,input,8,7.56
+15,165039,Healthcare,trend_analysis,0,input,9,9.91
+15,165039,Healthcare,trend_analysis,0,input,10,14.72
+15,165039,Healthcare,trend_analysis,0,input,11,19.03
+15,165039,Healthcare,trend_analysis,0,input,12,21.62
+15,165039,Healthcare,trend_analysis,0,input,13,23.06
+15,165039,Healthcare,trend_analysis,0,input,14,26.41
+15,165039,Healthcare,trend_analysis,0,input,15,29.66
+15,165039,Healthcare,trend_analysis,0,input,16,30.81
+15,165039,Healthcare,trend_analysis,0,input,17,30.22
+15,165039,Healthcare,trend_analysis,0,input,18,31.0
+15,165039,Healthcare,trend_analysis,0,input,19,32.38
+15,165039,Healthcare,trend_analysis,0,input,20,32.22
+15,165039,Healthcare,trend_analysis,0,input,21,30.16
+15,165039,Healthcare,trend_analysis,0,input,22,28.94
+15,165039,Healthcare,trend_analysis,0,input,23,28.72
+16,179051,Healthcare,statistical properties,0,input,0,15.06
+16,179051,Healthcare,statistical properties,0,input,1,24.44
+16,179051,Healthcare,statistical properties,0,input,2,24.41
+16,179051,Healthcare,statistical properties,0,input,3,22.5
+16,179051,Healthcare,statistical properties,0,input,4,19.97
+16,179051,Healthcare,statistical properties,0,input,5,16.59
+16,179051,Healthcare,statistical properties,0,input,6,12.66
+16,179051,Healthcare,statistical properties,0,input,7,9.72
+16,179051,Healthcare,statistical properties,0,input,8,8.12
+16,179051,Healthcare,statistical properties,0,input,9,7.84
+16,179051,Healthcare,statistical properties,0,input,10,10.41
+16,179051,Healthcare,statistical properties,0,input,11,11.81
+16,179051,Healthcare,statistical properties,0,input,12,12.84
+16,179051,Healthcare,statistical properties,0,input,13,16.19
+16,179051,Healthcare,statistical properties,0,input,14,19.06
+16,179051,Healthcare,statistical properties,0,input,15,20.5
+16,179051,Healthcare,statistical properties,0,input,16,23.97
+16,179051,Healthcare,statistical properties,0,input,17,26.19
+16,179051,Healthcare,statistical properties,0,input,18,26.5
+16,179051,Healthcare,statistical properties,0,input,19,26.16
+16,179051,Healthcare,statistical properties,0,input,20,24.31
+16,179051,Healthcare,statistical properties,0,input,21,21.53
+16,179051,Healthcare,statistical properties,0,input,22,19.38
+16,179051,Healthcare,statistical properties,0,input,23,16.78
+17,171167,Healthcare,trend_analysis,0,input,0,24.03
+17,171167,Healthcare,trend_analysis,0,input,1,23.91
+17,171167,Healthcare,trend_analysis,0,input,2,22.19
+17,171167,Healthcare,trend_analysis,0,input,3,21.12
+17,171167,Healthcare,trend_analysis,0,input,4,21.94
+17,171167,Healthcare,trend_analysis,0,input,5,21.41
+17,171167,Healthcare,trend_analysis,0,input,6,19.34
+17,171167,Healthcare,trend_analysis,0,input,7,18.84
+17,171167,Healthcare,trend_analysis,0,input,8,20.91
+17,171167,Healthcare,trend_analysis,0,input,9,22.5
+17,171167,Healthcare,trend_analysis,0,input,10,21.94
+17,171167,Healthcare,trend_analysis,0,input,11,21.22
+17,171167,Healthcare,trend_analysis,0,input,12,21.94
+17,171167,Healthcare,trend_analysis,0,input,13,23.19
+17,171167,Healthcare,trend_analysis,0,input,14,22.41
+17,171167,Healthcare,trend_analysis,0,input,15,20.81
+17,171167,Healthcare,trend_analysis,0,input,16,21.34
+17,171167,Healthcare,trend_analysis,0,input,17,23.03
+17,171167,Healthcare,trend_analysis,0,input,18,23.06
+17,171167,Healthcare,trend_analysis,0,input,19,21.19
+17,171167,Healthcare,trend_analysis,0,input,20,20.75
+17,171167,Healthcare,trend_analysis,0,input,21,22.19
+17,171167,Healthcare,trend_analysis,0,input,22,22.75
+17,171167,Healthcare,trend_analysis,0,input,23,21.53
+18,181975,Healthcare,descriptive_statistics,0,input,0,-958.29
+18,181975,Healthcare,descriptive_statistics,0,input,1,-961.86
+18,181975,Healthcare,descriptive_statistics,0,input,2,-959.31
+18,181975,Healthcare,descriptive_statistics,0,input,3,-958.54
+18,181975,Healthcare,descriptive_statistics,0,input,4,-964.13
+18,181975,Healthcare,descriptive_statistics,0,input,5,-969.51
+18,181975,Healthcare,descriptive_statistics,0,input,6,-973.13
+18,181975,Healthcare,descriptive_statistics,0,input,7,-975.24
+18,181975,Healthcare,descriptive_statistics,0,input,8,-980.44
+18,181975,Healthcare,descriptive_statistics,0,input,9,-986.5
+18,181975,Healthcare,descriptive_statistics,0,input,10,-990.92
+18,181975,Healthcare,descriptive_statistics,0,input,11,-992.58
+18,181975,Healthcare,descriptive_statistics,0,input,12,-990.29
+18,181975,Healthcare,descriptive_statistics,0,input,13,-994.6
+18,181975,Healthcare,descriptive_statistics,0,input,14,-1000.02
+18,181975,Healthcare,descriptive_statistics,0,input,15,-1005.38
+18,181975,Healthcare,descriptive_statistics,0,input,16,-1012.76
+18,181975,Healthcare,descriptive_statistics,0,input,17,-1017.26
+18,181975,Healthcare,descriptive_statistics,0,input,18,-1019.84
+18,181975,Healthcare,descriptive_statistics,0,input,19,-1021.04
+18,181975,Healthcare,descriptive_statistics,0,input,20,-1018.5
+18,181975,Healthcare,descriptive_statistics,0,input,21,-1015.43
+18,181975,Healthcare,descriptive_statistics,0,input,22,-1008.16
+18,181975,Healthcare,descriptive_statistics,0,input,23,-1003.08
+19,168770,Healthcare,trend analysis,0,input,0,26.91
+19,168770,Healthcare,trend analysis,0,input,1,25.38
+19,168770,Healthcare,trend analysis,0,input,2,23.56
+19,168770,Healthcare,trend analysis,0,input,3,21.91
+19,168770,Healthcare,trend analysis,0,input,4,21.44
+19,168770,Healthcare,trend analysis,0,input,5,22.03
+19,168770,Healthcare,trend analysis,0,input,6,22.53
+19,168770,Healthcare,trend analysis,0,input,7,22.72
+19,168770,Healthcare,trend analysis,0,input,8,23.16
+19,168770,Healthcare,trend analysis,0,input,9,23.59
+19,168770,Healthcare,trend analysis,0,input,10,23.0
+19,168770,Healthcare,trend analysis,0,input,11,21.25
+19,168770,Healthcare,trend analysis,0,input,12,19.28
+19,168770,Healthcare,trend analysis,0,input,13,18.22
+19,168770,Healthcare,trend analysis,0,input,14,17.38
+19,168770,Healthcare,trend analysis,0,input,15,16.53
+19,168770,Healthcare,trend analysis,0,input,16,15.94
+19,168770,Healthcare,trend analysis,0,input,17,16.5
+19,168770,Healthcare,trend analysis,0,input,18,17.28
+19,168770,Healthcare,trend analysis,0,input,19,17.91
+19,168770,Healthcare,trend analysis,0,input,20,18.41
+19,168770,Healthcare,trend analysis,0,input,21,19.94
+19,168770,Healthcare,trend analysis,0,input,22,21.78
+19,168770,Healthcare,trend analysis,0,input,23,23.5
+20,187056,Healthcare,trend analysis,0,input,0,29.19
+20,187056,Healthcare,trend analysis,0,input,1,30.09
+20,187056,Healthcare,trend analysis,0,input,2,31.44
+20,187056,Healthcare,trend analysis,0,input,3,32.09
+20,187056,Healthcare,trend analysis,0,input,4,31.75
+20,187056,Healthcare,trend analysis,0,input,5,32.31
+20,187056,Healthcare,trend analysis,0,input,6,33.19
+20,187056,Healthcare,trend analysis,0,input,7,33.31
+20,187056,Healthcare,trend analysis,0,input,8,33.34
+20,187056,Healthcare,trend analysis,0,input,9,33.88
+20,187056,Healthcare,trend analysis,0,input,10,35.06
+20,187056,Healthcare,trend analysis,0,input,11,35.81
+20,187056,Healthcare,trend analysis,0,input,12,35.56
+20,187056,Healthcare,trend analysis,0,input,13,34.91
+20,187056,Healthcare,trend analysis,0,input,14,35.06
+20,187056,Healthcare,trend analysis,0,input,15,35.34
+20,187056,Healthcare,trend analysis,0,input,16,34.66
+20,187056,Healthcare,trend analysis,0,input,17,33.62
+20,187056,Healthcare,trend analysis,0,input,18,33.47
+20,187056,Healthcare,trend analysis,0,input,19,34.31
+20,187056,Healthcare,trend analysis,0,input,20,34.41
+20,187056,Healthcare,trend analysis,0,input,21,33.78
+20,187056,Healthcare,trend analysis,0,input,22,34.16
+20,187056,Healthcare,trend analysis,0,input,23,34.78
+21,184791,Healthcare,trend_analysis,0,input,0,18.53
+21,184791,Healthcare,trend_analysis,0,input,1,18.84
+21,184791,Healthcare,trend_analysis,0,input,2,18.97
+21,184791,Healthcare,trend_analysis,0,input,3,20.19
+21,184791,Healthcare,trend_analysis,0,input,4,22.19
+21,184791,Healthcare,trend_analysis,0,input,5,21.91
+21,184791,Healthcare,trend_analysis,0,input,6,20.12
+21,184791,Healthcare,trend_analysis,0,input,7,20.06
+21,184791,Healthcare,trend_analysis,0,input,8,22.06
+21,184791,Healthcare,trend_analysis,0,input,9,23.03
+21,184791,Healthcare,trend_analysis,0,input,10,21.94
+21,184791,Healthcare,trend_analysis,0,input,11,21.41
+21,184791,Healthcare,trend_analysis,0,input,12,22.41
+21,184791,Healthcare,trend_analysis,0,input,13,22.81
+21,184791,Healthcare,trend_analysis,0,input,14,20.41
+21,184791,Healthcare,trend_analysis,0,input,15,18.19
+21,184791,Healthcare,trend_analysis,0,input,16,17.72
+21,184791,Healthcare,trend_analysis,0,input,17,18.72
+21,184791,Healthcare,trend_analysis,0,input,18,17.69
+21,184791,Healthcare,trend_analysis,0,input,19,15.94
+21,184791,Healthcare,trend_analysis,0,input,20,17.0
+21,184791,Healthcare,trend_analysis,0,input,21,19.5
+21,184791,Healthcare,trend_analysis,0,input,22,20.81
+21,184791,Healthcare,trend_analysis,0,input,23,20.31
+22,187866,Healthcare,trend_analysis,0,input,0,326.37
+22,187866,Healthcare,trend_analysis,0,input,1,328.08
+22,187866,Healthcare,trend_analysis,0,input,2,330.86
+22,187866,Healthcare,trend_analysis,0,input,3,334.35
+22,187866,Healthcare,trend_analysis,0,input,4,335.69
+22,187866,Healthcare,trend_analysis,0,input,5,339.38
+22,187866,Healthcare,trend_analysis,0,input,6,343.52
+22,187866,Healthcare,trend_analysis,0,input,7,346.96
+22,187866,Healthcare,trend_analysis,0,input,8,349.71
+22,187866,Healthcare,trend_analysis,0,input,9,343.78
+22,187866,Healthcare,trend_analysis,0,input,10,339.48
+22,187866,Healthcare,trend_analysis,0,input,11,339.77
+22,187866,Healthcare,trend_analysis,0,input,12,336.49
+22,187866,Healthcare,trend_analysis,0,input,13,327.72
+22,187866,Healthcare,trend_analysis,0,input,14,318.01
+22,187866,Healthcare,trend_analysis,0,input,15,314.58
+22,187866,Healthcare,trend_analysis,0,input,16,312.69
+22,187866,Healthcare,trend_analysis,0,input,17,307.38
+22,187866,Healthcare,trend_analysis,0,input,18,301.93
+22,187866,Healthcare,trend_analysis,0,input,19,300.7
+22,187866,Healthcare,trend_analysis,0,input,20,295.65
+22,187866,Healthcare,trend_analysis,0,input,21,288.99
+22,187866,Healthcare,trend_analysis,0,input,22,293.35
+22,187866,Healthcare,trend_analysis,0,input,23,297.29
+23,166883,Healthcare,trend analysis,0,input,0,28.97
+23,166883,Healthcare,trend analysis,0,input,1,28.84
+23,166883,Healthcare,trend analysis,0,input,2,27.62
+23,166883,Healthcare,trend analysis,0,input,3,26.47
+23,166883,Healthcare,trend analysis,0,input,4,25.44
+23,166883,Healthcare,trend analysis,0,input,5,23.66
+23,166883,Healthcare,trend analysis,0,input,6,22.62
+23,166883,Healthcare,trend analysis,0,input,7,20.84
+23,166883,Healthcare,trend analysis,0,input,8,19.91
+23,166883,Healthcare,trend analysis,0,input,9,19.53
+23,166883,Healthcare,trend analysis,0,input,10,18.16
+23,166883,Healthcare,trend analysis,0,input,11,16.59
+23,166883,Healthcare,trend analysis,0,input,12,16.94
+23,166883,Healthcare,trend analysis,0,input,13,14.97
+23,166883,Healthcare,trend analysis,0,input,14,13.44
+23,166883,Healthcare,trend analysis,0,input,15,14.78
+23,166883,Healthcare,trend analysis,0,input,16,14.12
+23,166883,Healthcare,trend analysis,0,input,17,12.94
+23,166883,Healthcare,trend analysis,0,input,18,13.47
+23,166883,Healthcare,trend analysis,0,input,19,13.16
+23,166883,Healthcare,trend analysis,0,input,20,12.44
+23,166883,Healthcare,trend analysis,0,input,21,12.56
+23,166883,Healthcare,trend analysis,0,input,22,12.12
+23,166883,Healthcare,trend analysis,0,input,23,13.19
+24,185755,Healthcare,summarization,0,input,0,0.25
+24,185755,Healthcare,summarization,0,input,1,0.27
+24,185755,Healthcare,summarization,0,input,2,0.31
+24,185755,Healthcare,summarization,0,input,3,0.35
+24,185755,Healthcare,summarization,0,input,4,0.39
+24,185755,Healthcare,summarization,0,input,5,0.46
+24,185755,Healthcare,summarization,0,input,6,0.55
+24,185755,Healthcare,summarization,0,input,7,0.59
+24,185755,Healthcare,summarization,0,input,8,0.62
+24,185755,Healthcare,summarization,0,input,9,0.7
+24,185755,Healthcare,summarization,0,input,10,0.71
+24,185755,Healthcare,summarization,0,input,11,0.7
+25,169058,Healthcare,data_summary,0,input,0,0.32
+25,169058,Healthcare,data_summary,0,input,1,0.31
+25,169058,Healthcare,data_summary,0,input,2,0.31
+25,169058,Healthcare,data_summary,0,input,3,0.3
+25,169058,Healthcare,data_summary,0,input,4,0.3
+25,169058,Healthcare,data_summary,0,input,5,0.29
+25,169058,Healthcare,data_summary,0,input,6,0.29
+25,169058,Healthcare,data_summary,0,input,7,0.28
+25,169058,Healthcare,data_summary,0,input,8,0.28
+25,169058,Healthcare,data_summary,0,input,9,0.27
+25,169058,Healthcare,data_summary,0,input,10,0.27
+25,169058,Healthcare,data_summary,0,input,11,0.26
+25,169058,Healthcare,data_summary,0,input,12,0.26
+25,169058,Healthcare,data_summary,0,input,13,0.26
+25,169058,Healthcare,data_summary,0,input,14,0.26
+25,169058,Healthcare,data_summary,0,input,15,0.26
+25,169058,Healthcare,data_summary,0,input,16,0.28
+25,169058,Healthcare,data_summary,0,input,17,0.3
+25,169058,Healthcare,data_summary,0,input,18,0.34
+25,169058,Healthcare,data_summary,0,input,19,0.38
+25,169058,Healthcare,data_summary,0,input,20,0.42
+25,169058,Healthcare,data_summary,0,input,21,0.46
+25,169058,Healthcare,data_summary,0,input,22,0.5
+25,169058,Healthcare,data_summary,0,input,23,0.55
+26,176584,Healthcare,summary statistics,0,input,0,0.66
+26,176584,Healthcare,summary statistics,0,input,1,0.91
+26,176584,Healthcare,summary statistics,0,input,2,0.62
+26,176584,Healthcare,summary statistics,0,input,3,-0.69
+26,176584,Healthcare,summary statistics,0,input,4,-1.91
+26,176584,Healthcare,summary statistics,0,input,5,-3.47
+26,176584,Healthcare,summary statistics,0,input,6,-5.34
+26,176584,Healthcare,summary statistics,0,input,7,-7.5
+26,176584,Healthcare,summary statistics,0,input,8,-9.06
+26,176584,Healthcare,summary statistics,0,input,9,-8.72
+26,176584,Healthcare,summary statistics,0,input,10,-7.53
+26,176584,Healthcare,summary statistics,0,input,11,-5.88
+26,176584,Healthcare,summary statistics,0,input,12,-2.81
+26,176584,Healthcare,summary statistics,0,input,13,-0.72
+26,176584,Healthcare,summary statistics,0,input,14,1.09
+26,176584,Healthcare,summary statistics,0,input,15,1.97
+26,176584,Healthcare,summary statistics,0,input,16,2.56
+26,176584,Healthcare,summary statistics,0,input,17,2.59
+26,176584,Healthcare,summary statistics,0,input,18,4.25
+26,176584,Healthcare,summary statistics,0,input,19,4.69
+26,176584,Healthcare,summary statistics,0,input,20,5.94
+26,176584,Healthcare,summary statistics,0,input,21,7.88
+26,176584,Healthcare,summary statistics,0,input,22,8.53
+26,176584,Healthcare,summary statistics,0,input,23,8.0
+27,177227,Healthcare,statistical_analysis,0,input,0,0.44
+27,177227,Healthcare,statistical_analysis,0,input,1,0.43
+27,177227,Healthcare,statistical_analysis,0,input,2,0.42
+27,177227,Healthcare,statistical_analysis,0,input,3,0.41
+27,177227,Healthcare,statistical_analysis,0,input,4,0.4
+27,177227,Healthcare,statistical_analysis,0,input,5,0.4
+27,177227,Healthcare,statistical_analysis,0,input,6,0.39
+27,177227,Healthcare,statistical_analysis,0,input,7,0.39
+27,177227,Healthcare,statistical_analysis,0,input,8,0.39
+27,177227,Healthcare,statistical_analysis,0,input,9,0.38
+27,177227,Healthcare,statistical_analysis,0,input,10,0.38
+27,177227,Healthcare,statistical_analysis,0,input,11,0.38
+27,177227,Healthcare,statistical_analysis,0,input,12,0.38
+27,177227,Healthcare,statistical_analysis,0,input,13,0.37
+27,177227,Healthcare,statistical_analysis,0,input,14,0.37
+27,177227,Healthcare,statistical_analysis,0,input,15,0.37
+27,177227,Healthcare,statistical_analysis,0,input,16,0.36
+27,177227,Healthcare,statistical_analysis,0,input,17,0.36
+27,177227,Healthcare,statistical_analysis,0,input,18,0.35
+27,177227,Healthcare,statistical_analysis,0,input,19,0.35
+27,177227,Healthcare,statistical_analysis,0,input,20,0.34
+27,177227,Healthcare,statistical_analysis,0,input,21,0.34
+27,177227,Healthcare,statistical_analysis,0,input,22,0.34
+27,177227,Healthcare,statistical_analysis,0,input,23,0.33
+28,174220,Healthcare,exploratory_data_analysis,0,input,0,19.5
+28,174220,Healthcare,exploratory_data_analysis,0,input,1,19.12
+28,174220,Healthcare,exploratory_data_analysis,0,input,2,17.84
+28,174220,Healthcare,exploratory_data_analysis,0,input,3,14.62
+28,174220,Healthcare,exploratory_data_analysis,0,input,4,14.22
+28,174220,Healthcare,exploratory_data_analysis,0,input,5,11.59
+28,174220,Healthcare,exploratory_data_analysis,0,input,6,10.66
+28,174220,Healthcare,exploratory_data_analysis,0,input,7,10.44
+28,174220,Healthcare,exploratory_data_analysis,0,input,8,11.03
+28,174220,Healthcare,exploratory_data_analysis,0,input,9,11.41
+28,174220,Healthcare,exploratory_data_analysis,0,input,10,12.66
+28,174220,Healthcare,exploratory_data_analysis,0,input,11,13.16
+28,174220,Healthcare,exploratory_data_analysis,0,input,12,12.94
+28,174220,Healthcare,exploratory_data_analysis,0,input,13,12.44
+28,174220,Healthcare,exploratory_data_analysis,0,input,14,13.12
+28,174220,Healthcare,exploratory_data_analysis,0,input,15,12.19
+28,174220,Healthcare,exploratory_data_analysis,0,input,16,11.06
+28,174220,Healthcare,exploratory_data_analysis,0,input,17,11.28
+28,174220,Healthcare,exploratory_data_analysis,0,input,18,11.19
+28,174220,Healthcare,exploratory_data_analysis,0,input,19,10.91
+28,174220,Healthcare,exploratory_data_analysis,0,input,20,11.84
+28,174220,Healthcare,exploratory_data_analysis,0,input,21,12.81
+28,174220,Healthcare,exploratory_data_analysis,0,input,22,12.69
+28,174220,Healthcare,exploratory_data_analysis,0,input,23,13.19
+29,179213,Healthcare,trend_analysis,0,input,0,-573.18
+29,179213,Healthcare,trend_analysis,0,input,1,-571.88
+29,179213,Healthcare,trend_analysis,0,input,2,-569.84
+29,179213,Healthcare,trend_analysis,0,input,3,-566.4
+29,179213,Healthcare,trend_analysis,0,input,4,-565.99
+29,179213,Healthcare,trend_analysis,0,input,5,-568.14
+29,179213,Healthcare,trend_analysis,0,input,6,-565.63
+29,179213,Healthcare,trend_analysis,0,input,7,-560.52
+29,179213,Healthcare,trend_analysis,0,input,8,-556.26
+29,179213,Healthcare,trend_analysis,0,input,9,-553.84
+29,179213,Healthcare,trend_analysis,0,input,10,-552.66
+29,179213,Healthcare,trend_analysis,0,input,11,-551.54
+29,179213,Healthcare,trend_analysis,0,input,12,-549.21
+29,179213,Healthcare,trend_analysis,0,input,13,-545.31
+29,179213,Healthcare,trend_analysis,0,input,14,-540.38
+29,179213,Healthcare,trend_analysis,0,input,15,-537.14
+29,179213,Healthcare,trend_analysis,0,input,16,-538.47
+29,179213,Healthcare,trend_analysis,0,input,17,-536.16
+29,179213,Healthcare,trend_analysis,0,input,18,-533.13
+29,179213,Healthcare,trend_analysis,0,input,19,-538.16
+29,179213,Healthcare,trend_analysis,0,input,20,-538.61
+29,179213,Healthcare,trend_analysis,0,input,21,-537.49
+29,179213,Healthcare,trend_analysis,0,input,22,-543.59
+29,179213,Healthcare,trend_analysis,0,input,23,-551.42
+30,173839,Healthcare,data interpretation,0,input,0,52.41
+30,173839,Healthcare,data interpretation,0,input,1,50.34
+30,173839,Healthcare,data interpretation,0,input,2,49.5
+30,173839,Healthcare,data interpretation,0,input,3,48.81
+30,173839,Healthcare,data interpretation,0,input,4,47.16
+30,173839,Healthcare,data interpretation,0,input,5,45.62
+30,173839,Healthcare,data interpretation,0,input,6,45.47
+30,173839,Healthcare,data interpretation,0,input,7,46.41
+30,173839,Healthcare,data interpretation,0,input,8,46.69
+30,173839,Healthcare,data interpretation,0,input,9,45.75
+30,173839,Healthcare,data interpretation,0,input,10,44.94
+30,173839,Healthcare,data interpretation,0,input,11,45.03
+30,173839,Healthcare,data interpretation,0,input,12,44.31
+30,173839,Healthcare,data interpretation,0,input,13,42.0
+30,173839,Healthcare,data interpretation,0,input,14,40.81
+30,173839,Healthcare,data interpretation,0,input,15,41.47
+30,173839,Healthcare,data interpretation,0,input,16,42.53
+30,173839,Healthcare,data interpretation,0,input,17,41.12
+30,173839,Healthcare,data interpretation,0,input,18,42.81
+30,173839,Healthcare,data interpretation,0,input,19,44.34
+30,173839,Healthcare,data interpretation,0,input,20,44.66
+30,173839,Healthcare,data interpretation,0,input,21,45.44
+30,173839,Healthcare,data interpretation,0,input,22,47.59
+30,173839,Healthcare,data interpretation,0,input,23,49.47
+31,186027,Healthcare,trend_analysis,0,input,0,0.26
+31,186027,Healthcare,trend_analysis,0,input,1,0.27
+31,186027,Healthcare,trend_analysis,0,input,2,0.29
+31,186027,Healthcare,trend_analysis,0,input,3,0.32
+31,186027,Healthcare,trend_analysis,0,input,4,0.35
+31,186027,Healthcare,trend_analysis,0,input,5,0.39
+31,186027,Healthcare,trend_analysis,0,input,6,0.43
+31,186027,Healthcare,trend_analysis,0,input,7,0.48
+31,186027,Healthcare,trend_analysis,0,input,8,0.53
+31,186027,Healthcare,trend_analysis,0,input,9,0.57
+31,186027,Healthcare,trend_analysis,0,input,10,0.61
+31,186027,Healthcare,trend_analysis,0,input,11,0.64
+31,186027,Healthcare,trend_analysis,0,input,12,0.67
+31,186027,Healthcare,trend_analysis,0,input,13,0.69
+31,186027,Healthcare,trend_analysis,0,input,14,0.71
+31,186027,Healthcare,trend_analysis,0,input,15,0.72
+31,186027,Healthcare,trend_analysis,0,input,16,0.73
+31,186027,Healthcare,trend_analysis,0,input,17,0.73
+31,186027,Healthcare,trend_analysis,0,input,18,0.73
+31,186027,Healthcare,trend_analysis,0,input,19,0.73
+31,186027,Healthcare,trend_analysis,0,input,20,0.72
+31,186027,Healthcare,trend_analysis,0,input,21,0.72
+31,186027,Healthcare,trend_analysis,0,input,22,0.71
+31,186027,Healthcare,trend_analysis,0,input,23,0.7
+32,165069,Healthcare,trend_analysis,0,input,0,-15.69
+32,165069,Healthcare,trend_analysis,0,input,1,-16.44
+32,165069,Healthcare,trend_analysis,0,input,2,-18.28
+32,165069,Healthcare,trend_analysis,0,input,3,-19.91
+32,165069,Healthcare,trend_analysis,0,input,4,-22.81
+32,165069,Healthcare,trend_analysis,0,input,5,-25.03
+32,165069,Healthcare,trend_analysis,0,input,6,-27.16
+32,165069,Healthcare,trend_analysis,0,input,7,-28.03
+32,165069,Healthcare,trend_analysis,0,input,8,-28.84
+32,165069,Healthcare,trend_analysis,0,input,9,-28.72
+32,165069,Healthcare,trend_analysis,0,input,10,-28.69
+32,165069,Healthcare,trend_analysis,0,input,11,-27.97
+32,165069,Healthcare,trend_analysis,0,input,12,-27.28
+32,165069,Healthcare,trend_analysis,0,input,13,-26.28
+32,165069,Healthcare,trend_analysis,0,input,14,-26.31
+32,165069,Healthcare,trend_analysis,0,input,15,-25.97
+32,165069,Healthcare,trend_analysis,0,input,16,-26.25
+32,165069,Healthcare,trend_analysis,0,input,17,-25.22
+32,165069,Healthcare,trend_analysis,0,input,18,-23.97
+32,165069,Healthcare,trend_analysis,0,input,19,-21.84
+32,165069,Healthcare,trend_analysis,0,input,20,-20.47
+32,165069,Healthcare,trend_analysis,0,input,21,-18.16
+32,165069,Healthcare,trend_analysis,0,input,22,-16.66
+32,165069,Healthcare,trend_analysis,0,input,23,-17.19
+33,172893,Healthcare,summary_analysis,0,input,0,190.97
+33,172893,Healthcare,summary_analysis,0,input,1,191.33
+33,172893,Healthcare,summary_analysis,0,input,2,186.63
+33,172893,Healthcare,summary_analysis,0,input,3,181.72
+33,172893,Healthcare,summary_analysis,0,input,4,182.08
+33,172893,Healthcare,summary_analysis,0,input,5,180.24
+33,172893,Healthcare,summary_analysis,0,input,6,175.24
+33,172893,Healthcare,summary_analysis,0,input,7,176.74
+33,172893,Healthcare,summary_analysis,0,input,8,179.32
+33,172893,Healthcare,summary_analysis,0,input,9,184.96
+33,172893,Healthcare,summary_analysis,0,input,10,191.27
+33,172893,Healthcare,summary_analysis,0,input,11,196.07
+34,168973,Healthcare,trend_analysis,0,input,0,29.78
+34,168973,Healthcare,trend_analysis,0,input,1,30.38
+34,168973,Healthcare,trend_analysis,0,input,2,32.38
+34,168973,Healthcare,trend_analysis,0,input,3,33.16
+34,168973,Healthcare,trend_analysis,0,input,4,33.59
+34,168973,Healthcare,trend_analysis,0,input,5,32.5
+34,168973,Healthcare,trend_analysis,0,input,6,31.38
+34,168973,Healthcare,trend_analysis,0,input,7,29.0
+34,168973,Healthcare,trend_analysis,0,input,8,27.12
+34,168973,Healthcare,trend_analysis,0,input,9,25.12
+34,168973,Healthcare,trend_analysis,0,input,10,25.81
+34,168973,Healthcare,trend_analysis,0,input,11,26.16
+34,168973,Healthcare,trend_analysis,0,input,12,26.75
+34,168973,Healthcare,trend_analysis,0,input,13,28.88
+34,168973,Healthcare,trend_analysis,0,input,14,29.69
+34,168973,Healthcare,trend_analysis,0,input,15,30.62
+34,168973,Healthcare,trend_analysis,0,input,16,31.38
+34,168973,Healthcare,trend_analysis,0,input,17,31.28
+34,168973,Healthcare,trend_analysis,0,input,18,31.06
+34,168973,Healthcare,trend_analysis,0,input,19,30.81
+34,168973,Healthcare,trend_analysis,0,input,20,31.53
+34,168973,Healthcare,trend_analysis,0,input,21,31.75
+34,168973,Healthcare,trend_analysis,0,input,22,32.25
+34,168973,Healthcare,trend_analysis,0,input,23,33.34
+35,181257,Healthcare,trend_analysis,0,input,0,1050.65
+35,181257,Healthcare,trend_analysis,0,input,1,1051.83
+35,181257,Healthcare,trend_analysis,0,input,2,1045.98
+35,181257,Healthcare,trend_analysis,0,input,3,1035.93
+35,181257,Healthcare,trend_analysis,0,input,4,1029.57
+35,181257,Healthcare,trend_analysis,0,input,5,1025.59
+35,181257,Healthcare,trend_analysis,0,input,6,1021.67
+35,181257,Healthcare,trend_analysis,0,input,7,1021.11
+35,181257,Healthcare,trend_analysis,0,input,8,1020.71
+35,181257,Healthcare,trend_analysis,0,input,9,1017.83
+35,181257,Healthcare,trend_analysis,0,input,10,1013.42
+35,181257,Healthcare,trend_analysis,0,input,11,1014.99
+35,181257,Healthcare,trend_analysis,0,input,12,1021.99
+35,181257,Healthcare,trend_analysis,0,input,13,1030.35
+35,181257,Healthcare,trend_analysis,0,input,14,1032.6
+35,181257,Healthcare,trend_analysis,0,input,15,1027.67
+35,181257,Healthcare,trend_analysis,0,input,16,1032.81
+35,181257,Healthcare,trend_analysis,0,input,17,1044.41
+35,181257,Healthcare,trend_analysis,0,input,18,1046.03
+35,181257,Healthcare,trend_analysis,0,input,19,1039.98
+35,181257,Healthcare,trend_analysis,0,input,20,1038.19
+35,181257,Healthcare,trend_analysis,0,input,21,1042.6
+35,181257,Healthcare,trend_analysis,0,input,22,1041.75
+35,181257,Healthcare,trend_analysis,0,input,23,1041.73
+36,177035,Healthcare,trend analysis,0,input,0,0.33
+36,177035,Healthcare,trend analysis,0,input,1,0.35
+36,177035,Healthcare,trend analysis,0,input,2,0.39
+36,177035,Healthcare,trend analysis,0,input,3,0.43
+36,177035,Healthcare,trend analysis,0,input,4,0.47
+36,177035,Healthcare,trend analysis,0,input,5,0.52
+36,177035,Healthcare,trend analysis,0,input,6,0.56
+36,177035,Healthcare,trend analysis,0,input,7,0.6
+36,177035,Healthcare,trend analysis,0,input,8,0.64
+36,177035,Healthcare,trend analysis,0,input,9,0.67
+36,177035,Healthcare,trend analysis,0,input,10,0.69
+36,177035,Healthcare,trend analysis,0,input,11,0.71
+36,177035,Healthcare,trend analysis,0,input,12,0.72
+36,177035,Healthcare,trend analysis,0,input,13,0.73
+36,177035,Healthcare,trend analysis,0,input,14,0.73
+36,177035,Healthcare,trend analysis,0,input,15,0.73
+36,177035,Healthcare,trend analysis,0,input,16,0.73
+36,177035,Healthcare,trend analysis,0,input,17,0.72
+36,177035,Healthcare,trend analysis,0,input,18,0.72
+36,177035,Healthcare,trend analysis,0,input,19,0.71
+36,177035,Healthcare,trend analysis,0,input,20,0.7
+36,177035,Healthcare,trend analysis,0,input,21,0.68
+36,177035,Healthcare,trend analysis,0,input,22,0.67
+36,177035,Healthcare,trend analysis,0,input,23,0.65
+37,167736,Healthcare,trend_analysis,0,input,0,-5.5
+37,167736,Healthcare,trend_analysis,0,input,1,-4.0
+37,167736,Healthcare,trend_analysis,0,input,2,-3.5
+37,167736,Healthcare,trend_analysis,0,input,3,-4.0
+37,167736,Healthcare,trend_analysis,0,input,4,-4.5
+37,167736,Healthcare,trend_analysis,0,input,5,-4.5
+37,167736,Healthcare,trend_analysis,0,input,6,-4.0
+37,167736,Healthcare,trend_analysis,0,input,7,-1.5
+37,167736,Healthcare,trend_analysis,0,input,8,1.5
+37,167736,Healthcare,trend_analysis,0,input,9,4.0
+37,167736,Healthcare,trend_analysis,0,input,10,8.0
+37,167736,Healthcare,trend_analysis,0,input,11,11.5
+37,167736,Healthcare,trend_analysis,0,input,12,14.5
+37,167736,Healthcare,trend_analysis,0,input,13,18.0
+37,167736,Healthcare,trend_analysis,0,input,14,20.0
+37,167736,Healthcare,trend_analysis,0,input,15,21.0
+37,167736,Healthcare,trend_analysis,0,input,16,22.5
+37,167736,Healthcare,trend_analysis,0,input,17,23.0
+37,167736,Healthcare,trend_analysis,0,input,18,25.0
+37,167736,Healthcare,trend_analysis,0,input,19,26.0
+37,167736,Healthcare,trend_analysis,0,input,20,27.0
+37,167736,Healthcare,trend_analysis,0,input,21,29.0
+37,167736,Healthcare,trend_analysis,0,input,22,31.0
+37,167736,Healthcare,trend_analysis,0,input,23,33.5
+38,176728,Healthcare,trend_analysis,0,input,0,13.78
+38,176728,Healthcare,trend_analysis,0,input,1,14.28
+38,176728,Healthcare,trend_analysis,0,input,2,15.12
+38,176728,Healthcare,trend_analysis,0,input,3,15.31
+38,176728,Healthcare,trend_analysis,0,input,4,15.72
+38,176728,Healthcare,trend_analysis,0,input,5,17.44
+38,176728,Healthcare,trend_analysis,0,input,6,18.44
+38,176728,Healthcare,trend_analysis,0,input,7,17.5
+38,176728,Healthcare,trend_analysis,0,input,8,17.16
+38,176728,Healthcare,trend_analysis,0,input,9,18.03
+38,176728,Healthcare,trend_analysis,0,input,10,18.66
+38,176728,Healthcare,trend_analysis,0,input,11,17.69
+38,176728,Healthcare,trend_analysis,0,input,12,16.97
+38,176728,Healthcare,trend_analysis,0,input,13,17.5
+38,176728,Healthcare,trend_analysis,0,input,14,16.94
+38,176728,Healthcare,trend_analysis,0,input,15,15.5
+38,176728,Healthcare,trend_analysis,0,input,16,14.88
+38,176728,Healthcare,trend_analysis,0,input,17,14.25
+38,176728,Healthcare,trend_analysis,0,input,18,13.06
+38,176728,Healthcare,trend_analysis,0,input,19,12.53
+38,176728,Healthcare,trend_analysis,0,input,20,13.28
+38,176728,Healthcare,trend_analysis,0,input,21,13.06
+38,176728,Healthcare,trend_analysis,0,input,22,11.66
+38,176728,Healthcare,trend_analysis,0,input,23,10.62
+39,168580,Healthcare,trend_analysis,0,input,0,28.75
+39,168580,Healthcare,trend_analysis,0,input,1,30.72
+39,168580,Healthcare,trend_analysis,0,input,2,31.0
+39,168580,Healthcare,trend_analysis,0,input,3,30.38
+39,168580,Healthcare,trend_analysis,0,input,4,30.78
+39,168580,Healthcare,trend_analysis,0,input,5,30.88
+39,168580,Healthcare,trend_analysis,0,input,6,29.38
+39,168580,Healthcare,trend_analysis,0,input,7,27.12
+39,168580,Healthcare,trend_analysis,0,input,8,25.81
+39,168580,Healthcare,trend_analysis,0,input,9,25.69
+39,168580,Healthcare,trend_analysis,0,input,10,24.62
+39,168580,Healthcare,trend_analysis,0,input,11,23.09
+39,168580,Healthcare,trend_analysis,0,input,12,22.81
+39,168580,Healthcare,trend_analysis,0,input,13,24.25
+39,168580,Healthcare,trend_analysis,0,input,14,25.25
+39,168580,Healthcare,trend_analysis,0,input,15,24.59
+39,168580,Healthcare,trend_analysis,0,input,16,24.25
+39,168580,Healthcare,trend_analysis,0,input,17,24.34
+39,168580,Healthcare,trend_analysis,0,input,18,24.38
+39,168580,Healthcare,trend_analysis,0,input,19,22.25
+39,168580,Healthcare,trend_analysis,0,input,20,20.03
+39,168580,Healthcare,trend_analysis,0,input,21,19.41
+39,168580,Healthcare,trend_analysis,0,input,22,19.72
+39,168580,Healthcare,trend_analysis,0,input,23,19.22
+40,174766,Healthcare,comparing_gains_and_losses,0,input,0,30.78
+40,174766,Healthcare,comparing_gains_and_losses,0,input,1,29.31
+40,174766,Healthcare,comparing_gains_and_losses,0,input,2,28.56
+40,174766,Healthcare,comparing_gains_and_losses,0,input,3,29.75
+40,174766,Healthcare,comparing_gains_and_losses,0,input,4,30.72
+40,174766,Healthcare,comparing_gains_and_losses,0,input,5,29.53
+40,174766,Healthcare,comparing_gains_and_losses,0,input,6,29.0
+40,174766,Healthcare,comparing_gains_and_losses,0,input,7,30.66
+40,174766,Healthcare,comparing_gains_and_losses,0,input,8,32.31
+40,174766,Healthcare,comparing_gains_and_losses,0,input,9,31.88
+40,174766,Healthcare,comparing_gains_and_losses,0,input,10,29.59
+40,174766,Healthcare,comparing_gains_and_losses,0,input,11,29.03
+40,174766,Healthcare,comparing_gains_and_losses,0,input,12,30.06
+40,174766,Healthcare,comparing_gains_and_losses,0,input,13,30.0
+40,174766,Healthcare,comparing_gains_and_losses,0,input,14,28.88
+40,174766,Healthcare,comparing_gains_and_losses,0,input,15,29.53
+40,174766,Healthcare,comparing_gains_and_losses,0,input,16,32.66
+40,174766,Healthcare,comparing_gains_and_losses,0,input,17,34.88
+40,174766,Healthcare,comparing_gains_and_losses,0,input,18,34.91
+40,174766,Healthcare,comparing_gains_and_losses,0,input,19,35.06
+41,180968,Healthcare,trend analysis,0,input,0,15.62
+41,180968,Healthcare,trend analysis,0,input,1,15.5
+41,180968,Healthcare,trend analysis,0,input,2,15.5
+41,180968,Healthcare,trend analysis,0,input,3,15.09
+41,180968,Healthcare,trend analysis,0,input,4,14.81
+41,180968,Healthcare,trend analysis,0,input,5,11.22
+41,180968,Healthcare,trend analysis,0,input,6,10.88
+41,180968,Healthcare,trend analysis,0,input,7,10.59
+41,180968,Healthcare,trend analysis,0,input,8,10.25
+41,180968,Healthcare,trend analysis,0,input,9,12.06
+41,180968,Healthcare,trend analysis,0,input,10,15.19
+41,180968,Healthcare,trend analysis,0,input,11,18.31
+41,180968,Healthcare,trend analysis,0,input,12,20.44
+41,180968,Healthcare,trend analysis,0,input,13,21.22
+41,180968,Healthcare,trend analysis,0,input,14,20.94
+41,180968,Healthcare,trend analysis,0,input,15,18.81
+41,180968,Healthcare,trend analysis,0,input,16,15.56
+41,180968,Healthcare,trend analysis,0,input,17,14.69
+41,180968,Healthcare,trend analysis,0,input,18,13.28
+41,180968,Healthcare,trend analysis,0,input,19,12.75
+41,180968,Healthcare,trend analysis,0,input,20,14.19
+41,180968,Healthcare,trend analysis,0,input,21,14.56
+41,180968,Healthcare,trend analysis,0,input,22,16.94
+41,180968,Healthcare,trend analysis,0,input,23,18.28
+42,185505,Healthcare,trend_identification,0,input,0,19.66
+42,185505,Healthcare,trend_identification,0,input,1,17.38
+42,185505,Healthcare,trend_identification,0,input,2,13.59
+42,185505,Healthcare,trend_identification,0,input,3,9.78
+42,185505,Healthcare,trend_identification,0,input,4,6.91
+42,185505,Healthcare,trend_identification,0,input,5,5.94
+42,185505,Healthcare,trend_identification,0,input,6,5.47
+42,185505,Healthcare,trend_identification,0,input,7,5.84
+42,185505,Healthcare,trend_identification,0,input,8,6.97
+42,185505,Healthcare,trend_identification,0,input,9,9.09
+42,185505,Healthcare,trend_identification,0,input,10,11.34
+42,185505,Healthcare,trend_identification,0,input,11,12.16
+42,185505,Healthcare,trend_identification,0,input,12,12.38
+42,185505,Healthcare,trend_identification,0,input,13,13.09
+42,185505,Healthcare,trend_identification,0,input,14,14.16
+42,185505,Healthcare,trend_identification,0,input,15,14.47
+42,185505,Healthcare,trend_identification,0,input,16,14.44
+42,185505,Healthcare,trend_identification,0,input,17,15.09
+42,185505,Healthcare,trend_identification,0,input,18,15.91
+42,185505,Healthcare,trend_identification,0,input,19,16.34
+42,185505,Healthcare,trend_identification,0,input,20,16.0
+42,185505,Healthcare,trend_identification,0,input,21,15.44
+42,185505,Healthcare,trend_identification,0,input,22,15.5
+42,185505,Healthcare,trend_identification,0,input,23,14.97
+43,168375,Healthcare,trend_analysis,0,input,0,-4834.49
+43,168375,Healthcare,trend_analysis,0,input,1,-4831.56
+43,168375,Healthcare,trend_analysis,0,input,2,-4830.96
+43,168375,Healthcare,trend_analysis,0,input,3,-4825.8
+43,168375,Healthcare,trend_analysis,0,input,4,-4823.54
+43,168375,Healthcare,trend_analysis,0,input,5,-4819.9
+43,168375,Healthcare,trend_analysis,0,input,6,-4815.25
+43,168375,Healthcare,trend_analysis,0,input,7,-4815.33
+43,168375,Healthcare,trend_analysis,0,input,8,-4815.45
+43,168375,Healthcare,trend_analysis,0,input,9,-4808.36
+43,168375,Healthcare,trend_analysis,0,input,10,-4808.72
+43,168375,Healthcare,trend_analysis,0,input,11,-4812.76
+43,168375,Healthcare,trend_analysis,0,input,12,-4805.4
+43,168375,Healthcare,trend_analysis,0,input,13,-4806.25
+43,168375,Healthcare,trend_analysis,0,input,14,-4815.3
+43,168375,Healthcare,trend_analysis,0,input,15,-4815.73
+43,168375,Healthcare,trend_analysis,0,input,16,-4816.44
+43,168375,Healthcare,trend_analysis,0,input,17,-4816.78
+43,168375,Healthcare,trend_analysis,0,input,18,-4812.94
+43,168375,Healthcare,trend_analysis,0,input,19,-4810.37
+43,168375,Healthcare,trend_analysis,0,input,20,-4807.44
+43,168375,Healthcare,trend_analysis,0,input,21,-4808.59
+43,168375,Healthcare,trend_analysis,0,input,22,-4811.06
+43,168375,Healthcare,trend_analysis,0,input,23,-4817.12
+44,191089,Healthcare,pattern summarization,0,input,0,3664.79
+44,191089,Healthcare,pattern summarization,0,input,1,3672.76
+44,191089,Healthcare,pattern summarization,0,input,2,3667.7
+44,191089,Healthcare,pattern summarization,0,input,3,3664.79
+44,191089,Healthcare,pattern summarization,0,input,4,3666.39
+44,191089,Healthcare,pattern summarization,0,input,5,3667.98
+44,191089,Healthcare,pattern summarization,0,input,6,3670.67
+44,191089,Healthcare,pattern summarization,0,input,7,3670.81
+44,191089,Healthcare,pattern summarization,0,input,8,3673.38
+44,191089,Healthcare,pattern summarization,0,input,9,3672.99
+44,191089,Healthcare,pattern summarization,0,input,10,3676.06
+44,191089,Healthcare,pattern summarization,0,input,11,3683.17
+44,191089,Healthcare,pattern summarization,0,input,12,3679.71
+44,191089,Healthcare,pattern summarization,0,input,13,3673.36
+44,191089,Healthcare,pattern summarization,0,input,14,3669.67
+44,191089,Healthcare,pattern summarization,0,input,15,3671.2
+44,191089,Healthcare,pattern summarization,0,input,16,3672.25
+44,191089,Healthcare,pattern summarization,0,input,17,3665.12
+44,191089,Healthcare,pattern summarization,0,input,18,3668.63
+44,191089,Healthcare,pattern summarization,0,input,19,3672.66
+44,191089,Healthcare,pattern summarization,0,input,20,3665.83
+44,191089,Healthcare,pattern summarization,0,input,21,3666.32
+44,191089,Healthcare,pattern summarization,0,input,22,3665.72
+44,191089,Healthcare,pattern summarization,0,input,23,3664.86
+45,175136,Healthcare,statistical_property_analysis,0,input,0,0.3
+45,175136,Healthcare,statistical_property_analysis,0,input,1,0.27
+45,175136,Healthcare,statistical_property_analysis,0,input,2,0.26
+45,175136,Healthcare,statistical_property_analysis,0,input,3,0.25
+45,175136,Healthcare,statistical_property_analysis,0,input,4,0.24
+45,175136,Healthcare,statistical_property_analysis,0,input,5,0.24
+45,175136,Healthcare,statistical_property_analysis,0,input,6,0.24
+45,175136,Healthcare,statistical_property_analysis,0,input,7,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,8,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,9,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,10,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,11,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,12,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,13,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,14,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,15,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,16,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,17,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,18,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,19,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,20,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,21,0.23
+45,175136,Healthcare,statistical_property_analysis,0,input,22,0.22
+45,175136,Healthcare,statistical_property_analysis,0,input,23,0.22
+46,184138,Healthcare,central_tendency,0,input,0,-2893.78
+46,184138,Healthcare,central_tendency,0,input,1,-2897.69
+46,184138,Healthcare,central_tendency,0,input,2,-2895.36
+46,184138,Healthcare,central_tendency,0,input,3,-2890.19
+46,184138,Healthcare,central_tendency,0,input,4,-2889.77
+46,184138,Healthcare,central_tendency,0,input,5,-2898.53
+46,184138,Healthcare,central_tendency,0,input,6,-2905.8
+46,184138,Healthcare,central_tendency,0,input,7,-2902.7
+46,184138,Healthcare,central_tendency,0,input,8,-2889.96
+46,184138,Healthcare,central_tendency,0,input,9,-2883.31
+46,184138,Healthcare,central_tendency,0,input,10,-2891.36
+46,184138,Healthcare,central_tendency,0,input,11,-2896.85
+46,184138,Healthcare,central_tendency,0,input,12,-2899.59
+46,184138,Healthcare,central_tendency,0,input,13,-2890.97
+46,184138,Healthcare,central_tendency,0,input,14,-2886.65
+46,184138,Healthcare,central_tendency,0,input,15,-2889.19
+46,184138,Healthcare,central_tendency,0,input,16,-2890.4
+46,184138,Healthcare,central_tendency,0,input,17,-2897.38
+46,184138,Healthcare,central_tendency,0,input,18,-2889.05
+46,184138,Healthcare,central_tendency,0,input,19,-2886.35
+46,184138,Healthcare,central_tendency,0,input,20,-2888.45
+46,184138,Healthcare,central_tendency,0,input,21,-2890.68
+46,184138,Healthcare,central_tendency,0,input,22,-2898.07
+46,184138,Healthcare,central_tendency,0,input,23,-2889.09
+47,183752,Healthcare,data interpretation,0,input,0,20.88
+47,183752,Healthcare,data interpretation,0,input,1,21.06
+47,183752,Healthcare,data interpretation,0,input,2,22.22
+47,183752,Healthcare,data interpretation,0,input,3,21.78
+47,183752,Healthcare,data interpretation,0,input,4,19.56
+47,183752,Healthcare,data interpretation,0,input,5,17.5
+47,183752,Healthcare,data interpretation,0,input,6,17.41
+47,183752,Healthcare,data interpretation,0,input,7,17.47
+47,183752,Healthcare,data interpretation,0,input,8,15.34
+47,183752,Healthcare,data interpretation,0,input,9,13.62
+47,183752,Healthcare,data interpretation,0,input,10,14.0
+47,183752,Healthcare,data interpretation,0,input,11,23.0
+47,183752,Healthcare,data interpretation,0,input,12,23.5
+47,183752,Healthcare,data interpretation,0,input,13,24.81
+47,183752,Healthcare,data interpretation,0,input,14,26.66
+47,183752,Healthcare,data interpretation,0,input,15,27.12
+47,183752,Healthcare,data interpretation,0,input,16,25.47
+47,183752,Healthcare,data interpretation,0,input,17,23.0
+47,183752,Healthcare,data interpretation,0,input,18,21.25
+47,183752,Healthcare,data interpretation,0,input,19,18.69
+47,183752,Healthcare,data interpretation,0,input,20,15.47
+47,183752,Healthcare,data interpretation,0,input,21,12.72
+47,183752,Healthcare,data interpretation,0,input,22,12.19
+47,183752,Healthcare,data interpretation,0,input,23,12.44
+48,179470,Healthcare,trend_analysis,0,input,0,163.95
+48,179470,Healthcare,trend_analysis,0,input,1,162.79
+48,179470,Healthcare,trend_analysis,0,input,2,161.59
+48,179470,Healthcare,trend_analysis,0,input,3,162.25
+48,179470,Healthcare,trend_analysis,0,input,4,167.83
+48,179470,Healthcare,trend_analysis,0,input,5,167.05
+48,179470,Healthcare,trend_analysis,0,input,6,161.68
+48,179470,Healthcare,trend_analysis,0,input,7,162.18
+48,179470,Healthcare,trend_analysis,0,input,8,158.54
+48,179470,Healthcare,trend_analysis,0,input,9,152.88
+48,179470,Healthcare,trend_analysis,0,input,10,148.38
+48,179470,Healthcare,trend_analysis,0,input,11,144.42
+48,179470,Healthcare,trend_analysis,0,input,12,144.38
+48,179470,Healthcare,trend_analysis,0,input,13,140.44
+48,179470,Healthcare,trend_analysis,0,input,14,133.45
+48,179470,Healthcare,trend_analysis,0,input,15,133.8
+48,179470,Healthcare,trend_analysis,0,input,16,137.55
+48,179470,Healthcare,trend_analysis,0,input,17,138.49
+48,179470,Healthcare,trend_analysis,0,input,18,131.99
+48,179470,Healthcare,trend_analysis,0,input,19,130.53
+48,179470,Healthcare,trend_analysis,0,input,20,135.79
+48,179470,Healthcare,trend_analysis,0,input,21,134.69
+48,179470,Healthcare,trend_analysis,0,input,22,134.16
+48,179470,Healthcare,trend_analysis,0,input,23,133.51
+49,174649,Healthcare,summarization,0,input,0,0.44
+49,174649,Healthcare,summarization,0,input,1,0.48
+49,174649,Healthcare,summarization,0,input,2,0.52
+49,174649,Healthcare,summarization,0,input,3,0.56
+49,174649,Healthcare,summarization,0,input,4,0.6
+49,174649,Healthcare,summarization,0,input,5,0.64
+49,174649,Healthcare,summarization,0,input,6,0.67
+49,174649,Healthcare,summarization,0,input,7,0.69
+49,174649,Healthcare,summarization,0,input,8,0.71
+49,174649,Healthcare,summarization,0,input,9,0.73
+49,174649,Healthcare,summarization,0,input,10,0.74
+49,174649,Healthcare,summarization,0,input,11,0.74
+49,174649,Healthcare,summarization,0,input,12,0.74
+49,174649,Healthcare,summarization,0,input,13,0.74
+49,174649,Healthcare,summarization,0,input,14,0.74
+49,174649,Healthcare,summarization,0,input,15,0.73
+49,174649,Healthcare,summarization,0,input,16,0.73
+49,174649,Healthcare,summarization,0,input,17,0.72
+49,174649,Healthcare,summarization,0,input,18,0.71
+49,174649,Healthcare,summarization,0,input,19,0.7
+49,174649,Healthcare,summarization,0,input,20,0.68
+49,174649,Healthcare,summarization,0,input,21,0.67
+49,174649,Healthcare,summarization,0,input,22,0.65
+49,174649,Healthcare,summarization,0,input,23,0.63

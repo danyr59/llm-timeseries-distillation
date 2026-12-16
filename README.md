@@ -1,190 +1,240 @@
-# Arquitectura Maestro-Estudiante para la Generación de Series Temporales Sintéticas
+# Sistema de Destilación de Conocimiento en LLMs para Series Temporales Sintéticas
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg)](https://pytorch.org/)
 [![Transformers](https://img.shields.io/badge/HuggingFace-Transformers-orange.svg)](https://huggingface.co/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-GPU%20T4%20%2F%20P100-20BEFF.svg)](https://www.kaggle.com/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
-Este repositorio contiene la implementación oficial del proyecto de tesis:
-**«Generación de Series Temporales Sintéticas mediante Destilación Maestro-Estudiante con RAG y Validación Numérica»**.
+Repositorio del proyecto de grado:
+**«Sistema de Destilación de Conocimiento en Modelos de Lenguaje Grandes para la Producción de Datos Sintéticos para el Entrenamiento de Modelos de Predicción de Series Temporales»** (Ingeniería de Sistemas, Universidad de Los Andes).
 
-El sistema propone un marco neuro-simbólico multi-agente que desacopla la semántica morfológica de la escala física absoluta, permitiendo a Modelos de Lenguaje Pequeños (SLMs de 0.5B a 3B) generar series temporales largas, continuas y de alta fidelidad con **consumo estrictamente acotado en GPU de consumo ($\le 7.20$\,GB de VRAM)** y **cero violaciones de cotas físicas ($0.00\%$)**, superando las limitaciones de colapso de modo en GANs y la necesidad de supercómputo en LLMs multimodales gigantescos.
+La idea central del proyecto es sencilla: usar un modelo de lenguaje grande (**Maestro**, de 7B a 9B) apoyado en una base de datos de ejemplos reales (RAG) para entrenar rápidamente a un modelo pequeño (**Estudiante**, de 1B a 2B) con LoRA, de modo que pueda generar series temporales sintéticas largas, con valores físicamente válidos y útiles para entrenar modelos predictivos como una red LSTM. Todo corre en una sola GPU con un consumo máximo de **7,20 GB de VRAM**, **0 % de valores `NaN`** y **100 % de respeto a los límites físicos** definidos para cada dominio.
 
 ---
 
-## 🏛️ Arquitectura del Sistema
+## Cómo funciona el sistema
 
-El flujo de trabajo desacopla el razonamiento cognitivo de la proyección determinista mediante una orquestación secuencial con purga de tensores en memoria:
+Para evitar que el modelo pequeño invente escalas imposibles o sature la memoria de la tarjeta gráfica, el proceso se divide en cuatro etapas consecutivas (liberando la memoria de la GPU al pasar de una a otra):
 
-```
-[Entrada en Lenguaje Natural] (CLI o Query abierta)
+```text
+[Consulta del usuario en lenguaje natural]
               │
               ▼
     ┌──────────────────────────────────────────────┐
-    │  1. AGENTE MAESTRO (TeacherAgent + RAG TSQA) │
-    │  • Interpretación de dominio y escala física │
-    │  • Clasificación de perfil temporal (P1..P6) │
-    │  • Deducción de cotas analíticas [ymin, ymax]│
-    │  • Filtrado cognitivo de 50 semillas RAG     │
+    │  1. MÓDULO I — Interpretación y RAG          │
+    │  • El Maestro (7B–9B) lee la consulta y      │
+    │    genera un plan JSON con reglas y límites  │
+    │  • Busca 50 series originales parecidas en   │
+    │    ChromaDB (corpus TSQA)                    │
     └──────────────────────────────────────────────┘
-              │
-              ▼ (Descarga de tensores, gc.collect, empty_cache)
+              │  (Plan JSON + series temporales)
+              ▼  (Se libera la memoria del Maestro)
     ┌──────────────────────────────────────────────┐
-    │  2. AGENTE ESTUDIANTE (StudentAgent + QLoRA) │
-    │  • Destilación ligera supervisada (SFT)      │
-    │  • Inferencia morfológica normalizada en [0,1]│
-    │  • Estructuración en formato JSON estricto    │
+    │  2. MÓDULO II — Destilación ligera (LoRA)    │
+    │  • Entrena adaptadores ligeros para el       │
+    │    Estudiante (1B–2B) con los ejemplos del   │
+    │    Maestro (funciona intra e inter-familia)  │
     └──────────────────────────────────────────────┘
-              │
+              │  (Modelo Estudiante con LoRA)
               ▼
     ┌──────────────────────────────────────────────┐
-    │  3. DESACOPLAMIENTO ESCALAR DETERMINISTA     │
-    │  • Proyección analítica: y_t = ymin + y~_t·Δy│
-    │  • Extrapolación estocástica multiserie      │
-    │  • Generación continua de T=8.000 puntos     │
+    │  3. MÓDULO III — Generación sintética        │
+    │  • Separa forma y escala: el modelo genera   │
+    │    la silueta entre 0 y 1 y luego se escala  │
+    │    exactamente al rango [ymin, ymax]         │
+    │  • Genera el lote completo (20 × 400 puntos) │
     └──────────────────────────────────────────────┘
-              │
-              ▼ (Exportación: synthetic_series.csv)
+              │  (synthetic_series.csv)
+              ▼
     ┌──────────────────────────────────────────────┐
-    │  4. VALIDACIÓN NUMÉRICA Y DOWNSTREAM (M6-M8) │
-    │  • M6: Modelado dinámico causal con LSTM     │
-    │  • M7: Métricas predictivas (RMSE, MAE, R²)  │
-    │  • M8: Tasa de alucinación semántica H_rate  │
+    │  4. MÓDULO IV — Validación y control         │
+    │  • Entrena una LSTM y calcula R², RMSE,      │
+    │    MAE y MAPE                                │
+    │  • Revisa límites, anomalías y emite un      │
+    │    dictamen final (Módulo Juez)              │
     └──────────────────────────────────────────────┘
 ```
 
 ---
 
-## 📊 Comparación Cuantitativa con el Estado del Arte
+## Conjuntos de datos utilizados
 
-Resultados empíricos consolidados frente a los principales enfoques de la literatura científica:
+El proyecto usa dos conjuntos de datos abiertos con funciones distintas:
 
-| Enfoque / Trabajo | Hardware Mínimo | Datos Previos ($N_{\text{datos}}$) | Longitud Máx. ($T$) | Tasa de Inconsistencia | Retención Estructural | Desempeño Downstream |
-| :--- | :--- | :---: | :---: | :--- | :--- | :--- |
-| **TimeGAN** *(Yoon et al., 2019)* | GPU dedicada ($>12$\,GB) | $>10.000$ series reales | $T \le 100$ | Colapso modal estocástico | Generador directo continuo | $R^2 \approx 0.60 - 0.70$ (LSTM) |
-| **SDForger** *(IBM Research, 2025)* | NVIDIA V100 / A100 ($100$\,GB) | Cientos de series tabulares | $T \le 500$ | $3.87\%$ a $58.82\%$ NaNs | Filtro $L_2$ (norma $19.06$ vs $1.71$) | RMSE $0.48 - 0.62$ (TTM) |
-| **Montes Trujillo** *(UC3M, 2025)* | GPU local / Ollama ($\ge 16$\,GB) | $0$ (prompts estáticos) | $T \le 60$ | $>93\%$ falla estricta en 1B | Curación forzada en $>51\%$ puntos | No implementado |
-| **ChatTS** *(Tsinghua / ByteDance, 2025)* | Clúster $8\times$ NVIDIA A800 | $1.34 \times 10^5$ pares sintéticos | $T \le 1.024$ | Desalineación de parches locales | Proyección latente MLP (5 capas) | Precisión relativa $0.78$ |
-| **Nuestra Propuesta (Esta Tesis)** | **GPU Consumo ($\le 7.20$\,GB)** | **50 semillas RAG** *(abiertas)* | **$T = 8.000$** ($160.000$\,pts/lote) | **$0.00\%$ violaciones cota** | **$100\%$ JSON válido directo** | **MAE $\le 1.05$\,lpm**, **$R^2 > 0.982$** |
+1. **Datos para entrenar a los modelos Maestros (`TS_Dataset.jsonl`):**
+   - **Origen:** [`mikeam/time-series-reasoning`](https://huggingface.co/datasets/mikeam/time-series-reasoning) en Hugging Face (Merrill et al., 2024).
+   - **Contenido:** 8.787 ejemplos (~74,9 MB) con descripciones en lenguaje natural, características de cada serie, código generador y datos numéricos.
+   - **Uso:** ajuste supervisado (QLoRA en 4 bits) para que los modelos base de 7B a 9B (Qwen 2.5, LLaMA 3.1 y Gemma 2) entiendan mejor cómo trabajar con series temporales.
+   - **Copia lista en Kaggle:** [`danielrangelsanch/ts-dataset-jsonl`](https://www.kaggle.com/datasets/danielrangelsanch/ts-dataset-jsonl).
 
-*Nota: $\mathcal{H}_{\text{rate}} \le 0.26\%$ denota la tasa de alucinación semántica.*
+2. **Datos para la búsqueda de ejemplos reales en el RAG (`time_series_generation.jsonl`):**
+   - **Origen:** [`Time-MQA/TSQA`](https://huggingface.co/datasets/Time-MQA/TSQA) en Hugging Face.
+   - **Contenido:** cerca de 200.000 ejemplos y series reales (~309,8 MB) de distintos temas (salud, energía, finanzas, transporte, sensores, etc.).
+   - **Uso:** se indexa en ChromaDB (`rag/maestro`) para que el Maestro recupere las 50 series originales más parecidas a lo que pide el usuario.
+   - **Copia ya indexada en Kaggle:** [`danielrangelsanch/rag-maestro`](https://www.kaggle.com/datasets/danielrangelsanch/rag-maestro).
 
 ---
 
-## 📁 Estructura del Repositorio
+## Comparación resumida con trabajos previos
 
-```
-proyecto_tesis/
-├── pipeline/                 # Núcleo del framework neuro-simbólico
-│   ├── config/               # Configuraciones, perfiles P1-P6 y settings
-│   ├── teacher_agent/        # Agente Maestro (Razonamiento LoRA + RAG ChromaDB)
-│   ├── student_agent/        # Agente Estudiante (Inferencia ligera QLoRA 4-bit)
-│   ├── numeric_pipeline.py   # Desacoplamiento escalar y orquestación M6-M8
-│   ├── training/             # M6: Red recurrente LSTM para modelado predictivo
-│   ├── prediction/           # M7: Inferencia causal y métricas (RMSE, MAE, R²)
-│   ├── evaluation/           # M8: Detector de alucinaciones (H_rate) y Juez
-│   ├── utils/                # Carga de modelos, cuantización y logging
-│   └── main.py               # Punto de entrada ejecutable CLI
+Los datos de la siguiente tabla corresponden a lo reportado por cada trabajo en sus propias pruebas (Tabla 4.18 de la tesis):
+
+| Trabajo | Hardware reportado | Datos previos | Longitud ($T$) | Fallas estructurales / NaN | Desempeño reportado |
+| :--- | :--- | :---: | :---: | :--- | :--- |
+| **TimeGAN** (Yoon et al., 2019) | GPU dedicada (>12 GB) | >10.000 series reales | $T \le 100$ | Sin límite físico; puede repetir patrones | Error predictivo competitivo en sus propios datos (MAE en escala [0, 1]) |
+| **SDForger** (Rousseau et al., 2025) | NVIDIA V100 / A100 (clúster) | 30 instancias reales (2–5 mil pts) | $T$ de 250 a 1120 | 3,87 % a 58,82 % de `NaN` según dimensión | RMSE de 0,49 a 0,75 en pronóstico TTM |
+| **Montes Trujillo** (2026) | Local con Ollama (VRAM no reportada) | 0 reales (11 métodos + banco sintético) | $T \le 60$ | >93 % de falla estricta en modelos de 1B (>51 % curación) | Sin evaluación predictiva posterior |
+| **ChatTS** (Xie et al., 2025) | Clúster 8 × A800 | 134.320 pares sintéticos | $T$ de 64 a 1024 | Sin control de límites físicos ni `NaN` | Precisión relativa de 0,79 en atributos numéricos |
+| **Esta tesis** | **1 GPU (≤ 7,20 GB VRAM)** | **50 series originales del RAG** (TSQA) | **$T = 400$ (20 series = 8.000 pts)** | **0 % `NaN`, 0 % violaciones de límite, 100 % JSON válido** | **$W_1 = 0,164$; BERTScore 0,758; $R^2$ LSTM de 0,66 ($P_2, P_3$) y 0,983 ($P_5$)** |
+
+---
+
+## Estructura del repositorio
+
+```text
+llm-timeseries-distillation/
+├── pipeline/                 # Código principal del sistema
+│   ├── config/               # Configuración general y perfiles temporales P1–P6
+│   ├── teacher_agent/        # Agente Maestro (interpretación + consulta RAG)
+│   ├── student_agent/        # Agente Estudiante (ajuste LoRA y generación)
+│   ├── numeric_pipeline.py   # Escalado físico, extensión de series y validación
+│   ├── training/             # Entrenamiento de la red LSTM
+│   ├── prediction/           # Predicción y cálculo de R², MAPE, RMSE y MAE
+│   ├── evaluation/           # Detector de alucinaciones y Módulo Juez
+│   ├── utils/                # Carga de modelos en 4 bits, logs y utilidades
+│   └── main.py               # Entrada principal por línea de comandos
 │
-├── notebooks_kaggle/         # Cuadernos Jupyter para ejecución en Kaggle (GPU)
-│   ├── 00_crear_rag_kaggle.ipynb              # Construcción e indexación del RAG en Kaggle
+├── notebooks_kaggle/         # Cuadernos listos para correr en Kaggle con GPU
+│   ├── 00_crear_rag_kaggle.ipynb
 │   ├── 01_finetuning_maestro_qwen_kaggle.ipynb
 │   ├── 02_finetuning_maestro_llama_kaggle.ipynb
 │   ├── 03_finetuning_maestro_gemma_kaggle.ipynb
-│   ├── orquestador_experimentos_kaggle.ipynb  # Matriz completa de 54 experimentos
-│   └── README.md                              # Guía paso a paso de uso en Kaggle
-│
-├── scripts/                  # Scripts auxiliares y herramientas CLI
-│   ├── download_assets.py                     # Descarga automatizada de RAG y Adaptadores LoRA de Kaggle
-│   ├── finetune_maestro.py                    # Fine-tuning CLI supervisado (QLoRA 4-bit)
-│   ├── build_rag_from_jsonl.py                # Construcción del índice vectorial ChromaDB
-│   ├── extraer_rag.py                         # Inspección de semillas del corpus TSQA
-│   ├── setup_models.py                        # Descarga y verificación de checkpoints HF
+│   ├── orquestador_experimentos_kaggle.ipynb
 │   └── README.md
 │
-├── resultados/               # Banco integral de resultados y trazas forenses
-│   ├── E1/ ... E9/                            # 54 ejecuciones factoriales completas
-│   │   ├── P1_ESTABLE ... P6_MULTIVARIADO     # config_generacion.json, metricas, csv, plots
-│   ├── reproducibilidad/                      # Réplicas estocásticas inter-corrida (E1, E3, E5)
-│   ├── logit_kd/                              # Ablación Hinton Knowledge Distillation (E1)
-│   ├── resumen_general_todos_escenarios.csv   # Matriz factorial consolidada
-│   └── README.md                              # Guía exhaustiva de auditoría de resultados
+├── scripts/                  # Scripts de apoyo desde la terminal
+│   ├── download_assets.py    # Descarga el RAG y los adaptadores LoRA desde Kaggle
+│   ├── finetune_maestro.py   # Entrena un modelo Maestro con QLoRA en 4 bits
+│   ├── build_rag_from_jsonl.py # Construye la base ChromaDB desde el JSONL de TSQA
+│   ├── extraer_rag.py        # Permite probar consultas sobre la base RAG
+│   ├── setup_models.py       # Descarga y verifica los modelos base de Hugging Face
+│   └── README.md
 │
-├── rag/                      # Base de conocimiento vectorial RAG
-│   ├── README.md                              # Documentación del índice vectorial ChromaDB
-│   └── .gitkeep
+├── resultados/               # Resultados completos de las pruebas de la tesis
+│   ├── E1/ ... E9/           # Las 54 ejecuciones principales (9 escenarios × 6 perfiles)
+│   │   ├── P1_ESTABLE ... P6_MULTIVARIADO
+│   ├── reproducibilidad/     # 3 ejecuciones independientes de reproducibilidad (E1, E3, E5)
+│   ├── logit_kd/             # 3 ejecuciones de contraste por logits (E1: P2, P3, P4)
+│   ├── resumen_3grupos_todos_escenarios.csv
+│   ├── resumen_3grupos_por_perfil.csv
+│   ├── resumen_3grupos_por_escenario.csv
+│   ├── resumen_3grupos_auxiliares.csv
+│   ├── resumen_destilacion_kd.csv
+│   └── README.md
 │
-├── data/                     # Directorio de datos y salidas sintéticas
-│   ├── README.md
-│   └── .gitkeep
+├── figures_english/          # Figuras de la tesis en inglés (300 DPI, listas para artículo)
+│   ├── system_architecture.png
+│   ├── synthetic_series/     # Las 54 gráficas (E1–E9 × P1–P6) en inglés
+│   └── README.md
 │
-├── requirements.txt          # Dependencias de Python auditadas
+├── rag/                      # Carpeta donde se aloja la base vectorial ChromaDB
+├── models/                   # Carpeta donde se guardan pesos y adaptadores LoRA
+├── data/                     # Carpeta para datasets de entrada y series generadas
+├── requirements.txt          # Dependencias de Python
 ├── .env.example              # Plantilla de variables de entorno
-├── .gitignore                # Reglas de exclusión de Git
-└── README.md                 # Documentación principal del repositorio
+└── README.md
 ```
 
 ---
 
-## 🧠 Catálogo de Modelos Docentes y Recomendaciones de Selección
+## Modelos evaluados y adaptadores disponibles
 
-El marco neuro-simbólico fue validado rigurosamente sobre tres familias fundacionales de última generación. Para facilitar la experimentación sin costo de cómputo previo, se disponen de **adaptadores LoRA preentrenados y curados** alojados en repositorios públicos oficiales en Kaggle:
+El sistema se probó con tres familias de modelos abiertos, combinando los 3 Maestros con los 3 Estudiantes (9 escenarios en total). Para no tener que reentrenar los Maestros desde cero, sus adaptadores LoRA ya están publicados en Kaggle:
 
-| Familia Docente | Modelo Maestro Oficial | Parámetros | Ventana de Contexto | Adaptador Preentrenado en Kaggle | Estudiante Recomendado |
+| Familia | Modelo Maestro | Parámetros | Contexto | Adaptador en Kaggle | Modelo Estudiante |
 | :---: | :--- | :---: | :---: | :--- | :--- |
-| **Qwen 2.5** | `Qwen/Qwen2.5-7B-Instruct` | 7.61B | 128k tokens | [`danielrangelsanch/maestro-qwen-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-qwen-adapter) | `Qwen/Qwen2.5-1.5B-Instruct` |
-| **LLaMA 3.1** | `meta-llama/Llama-3.1-8B-Instruct` | 8.03B | 128k tokens | [`danielrangelsanch/maestro-llama-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-llama-adapter) | `meta-llama/Llama-3.2-1B-Instruct` |
-| **Gemma 2** | `google/gemma-2-9b-it` | 9.24B | 8k tokens (*SWA*) | [`danielrangelsanch/maestro-gemma-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-gemma-adapter) | `google/gemma-2-2b-it` |
+| **Qwen 2.5** | `Qwen/Qwen2.5-7B-Instruct` | 7,61B | 128k | [`danielrangelsanch/maestro-qwen-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-qwen-adapter) | `Qwen/Qwen2.5-1.5B-Instruct` |
+| **LLaMA 3.1 / 3.2** | `meta-llama/Llama-3.1-8B-Instruct` | 8,03B | 128k | [`danielrangelsanch/maestro-llama-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-llama-adapter) | `meta-llama/Llama-3.2-1B-Instruct` |
+| **Gemma 2** | `google/gemma-2-9b-it` | 9,24B | 8k | [`danielrangelsanch/maestro-gemma-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-gemma-adapter) | `google/gemma-2-2b-it` |
 
----
+### Qué hardware se necesita según el tamaño de modelo
 
-### ⚙️ Guía de Dimensionamiento y Presupuesto de Hardware (VRAM)
-
-Si decides utilizar modelos distintos a los predeterminados, selecciona los tamaños siguiendo esta matriz de compatibilidad según tu hardware disponible:
-
-| Hardware / VRAM | Modelo Docente Máximo | Modelo Estudiante Recomendado | Modo de Cuantización | Consumo VRAM Pico |
+| Equipo disponible | Maestro recomendado | Estudiante recomendado | Cuantización | Consumo aproximado |
 | :--- | :---: | :---: | :---: | :---: |
-| **GPU de Consumo (8 GB)** | $\le 7\text{B}$ / $8\text{B}$ parámetros | $\le 1.5\text{B}$ parámetros | 4-bit NF4 (BitsAndBytes) | $\approx 5.8 - 7.2\text{ GB}$ |
-| **GPU Media (12 - 16 GB)** | $\le 8\text{B}$ / $9\text{B}$ parámetros | $\le 3\text{B}$ parámetros | 4-bit NF4 o FP16 | $\approx 8.5 - 11.0\text{ GB}$ |
-| **GPU Alta / Servidor ($\ge 24\text{ GB}$)** | $\le 14\text{B}$ parámetros | $\le 7\text{B}$ parámetros | FP16 / BF16 nativo | $\approx 16.0 - 22.0\text{ GB}$ |
-| **Apple Silicon (MPS $\ge 16\text{ GB}$)** | $\le 7\text{B}$ / $8\text{B}$ parámetros | $\le 1.5\text{B}$ parámetros | FP32 / FP16 unificado | $\approx 10.0\text{ GB}$ RAM |
-| **Solo CPU ($\ge 32\text{ GB}$ RAM)** | $\le 7\text{B}$ parámetros | $\le 1.5\text{B}$ parámetros | FP32 (Inferencia lenta) | $\approx 18.0\text{ GB}$ RAM |
-
-> [!IMPORTANT]
-> **¿Por qué la cota recomendada es $\le 7\text{B}-8\text{B}$ para el Maestro y $\le 1.5\text{B}-3\text{B}$ para el Estudiante?**
-> 1. **Presupuesto térmico y memoria:** Permite la orquestación secuencial completa en una única GPU comercial de 8 GB (como NVIDIA RTX 3070/4060 o Kaggle T4) sin desbordamiento de memoria (*Out of Memory*).
-> 2. **Rendimiento morfológico:** Los modelos de 7B/8B Instruct poseen capacidad semántica óptima para interpretar dominios físicos y cotas analíticas sin necesidad de recurrir a modelos de 70B.
-> 3. **Velocidad de destilación:** El estudiante ligero (1B-1.5B) aprende los patrones temporales en menos de 3 minutos de inferencia QLoRA.
-
----
-
-### ⚠️ Advertencia Crítica: Modelos de Razonamiento (Chain-of-Thought)
+| **GPU de 8 GB VRAM** | 7B a 8B | 1B a 1,5B | 4-bit NF4 (BitsAndBytes) | 5,8 – 7,2 GB VRAM |
+| **GPU de 12 – 16 GB VRAM** | 7B a 9B | 1B a 3B | 4-bit NF4 o FP16 | 8,5 – 11,0 GB VRAM |
+| **GPU ≥ 24 GB VRAM** | hasta 14B | hasta 7B | FP16 / BF16 | 16,0 – 22,0 GB VRAM |
+| **Apple Silicon (≥ 16 GB RAM)** | 7B a 8B | 1B a 1,5B | FP16 / FP32 | ~10 GB RAM unificada |
+| **Solo CPU (≥ 32 GB RAM)** | 7B | 1B a 1,5B | FP32 (lento) | ~18 GB RAM |
 
 > [!WARNING]
-> **NO utilizar modelos de razonamiento como DeepSeek-R1, QwQ-32B o variantes similares con pensamiento implícito.**
-> 
-> **Razón técnica:** Estos modelos emiten cadenas no estructuradas de pensamiento reflexivo delimitadas por etiquetas `<think> ... </think>` antes de dar su respuesta final. En nuestra arquitectura:
-> - **Rompe la extracción JSON:** El parser sintáctico del Agente Maestro espera un objeto JSON directo con las cotas físicas $[y_{\min}, y_{\max}]$ y el perfil temporal. El preámbulo de pensamiento corrompe la deserialización (`json.loads`).
-> - **Agotamiento de contexto:** Los tokens de pensamiento consumen la ventana de contexto de generación, provocando truncamiento de la serie morfológica.
-> 
-> **Recomendación estricta:** Emplear únicamente modelos convencionales de alineación instructiva que finalicen en **`Instruct`** (Qwen, LLaMA, Mistral) o **`-it`** (Gemma).
+> **No usar modelos con cadenas de pensamiento implícitas** (como DeepSeek-R1 o QwQ), ya que insertan bloques `<think>...</think>` antes de la respuesta y rompen la lectura directa del JSON. Usa siempre modelos de tipo **`Instruct`** (Qwen, LLaMA, Mistral) o **`-it`** (Gemma).
 
 ---
 
-### 🎓 Cómo Hacer Fine-Tuning a un Nuevo Modelo Docente (Paso a Paso)
+## Instalación y uso local
 
-Si deseas utilizar un modelo docente que **no** pertenece a los 3 preevaluados (por ejemplo `mistralai/Mistral-7B-Instruct-v0.3`, `microsoft/Phi-3-mini-4k-instruct` o entrenar tu propia variante de Qwen/LLaMA):
+### 1. Requisitos previos
+- Python 3.10 o superior.
+- GPU NVIDIA con CUDA 11.8 o 12.1+ (recomendado, al menos 8 GB de VRAM), aunque también corre en Apple Silicon (MPS) o CPU.
 
-#### Opción A: Entrenamiento Local por CLI (`scripts/finetune_maestro.py`)
+### 2. Clonar el repositorio e instalar dependencias
+```bash
+git clone https://github.com/danyr59/llm-timeseries-distillation.git
+cd llm-timeseries-distillation
 
-El script implementa optimización supervisada eficiente mediante **QLoRA en 4 bits (NF4 con doble cuantización)**, requiriendo únicamente $\approx 6\text{ GB}$ de VRAM:
+python3 -m venv .venv
+source .venv/bin/activate  # En Windows: .venv\Scripts\activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### 3. Configurar las variables de entorno
+```bash
+cp .env.example .env
+```
+Abre `.env` y coloca tu token de Hugging Face (`HF_TOKEN`) para poder descargar los modelos base.
+
+### 4. Descargar la base RAG y los adaptadores LoRA
+El siguiente comando lee tu `.env` y descarga desde Kaggle la base vectorial (`rag/maestro`) y el adaptador del Maestro configurado:
+```bash
+# Descarga el RAG y el adaptador indicado en .env
+python scripts/download_assets.py
+
+# Opcional: descarga los 3 adaptadores oficiales a la vez
+python scripts/download_assets.py --all-adapters
+```
+
+Si prefieres construir la base RAG localmente desde el archivo JSONL de TSQA:
+```bash
+python scripts/build_rag_from_jsonl.py
+```
+
+### 5. Ejecutar la generación y la validación
+```bash
+# Ejemplo directo pasando una consulta (Perfil P1)
+python pipeline/main.py --query "Necesito generar lecturas de frecuencia cardíaca de un paciente en reposo monitoreado en una clínica, con bajo nivel de ruido y valores estables alrededor de 70 lpm."
+
+# Modo interactivo (el sistema te irá pidiendo los datos que falten)
+python pipeline/main.py
+```
+
+Una vez generadas las series en `data/synthetic/synthetic_series.csv`, puedes correr la validación predictiva y estadística con:
+```bash
+python pipeline/numeric_pipeline.py
+```
+
+---
+
+## Cómo entrenar un nuevo Maestro (opcional)
+
+Si quieres probar otro modelo base (por ejemplo Mistral o Phi), puedes ajustarlo en local con QLoRA en 4 bits (~6 GB de VRAM):
 
 ```bash
-# Ejemplo: Fine-tuning del modelo docente con el dataset TSQA
 python scripts/finetune_maestro.py \
     --model Qwen/Qwen2.5-7B-Instruct \
-    --dataset data/time_series_generation.jsonl \
+    --dataset data/TS_Dataset.jsonl \
     --epochs 3 \
     --batch_size 2 \
     --grad_accum 4 \
@@ -195,140 +245,41 @@ python scripts/finetune_maestro.py \
     --output_dir models/teacher_adapters/nuevo_maestro
 ```
 
-**Parámetros clave explicados:**
-- `--model`: Identificador del modelo en Hugging Face Hub (o ruta local a los pesos).
-- `--dataset`: Ruta al archivo `.jsonl` con los pares instrucción-serie de entrenamiento (por defecto busca en `data/`).
-- `--epochs`: Número de épocas de ajuste supervisado (recomendado: 3 a 5).
-- `--batch_size` y `--grad_accum`: Tamaño de lote por paso (2) y pasos de acumulación de gradiente (4), resultando en un *batch size* efectivo de $2 \times 4 = 8$.
-- `--lora_r` y `--lora_alpha`: Rango intrínseco de LoRA ($r=16$) y factor de escala ($\alpha=32$).
-- `--output_dir`: Directorio donde se guardarán los pesos del adaptador (`adapter_model.safetensors` y `adapter_config.json`).
-- `--push_to_hub` *(opcional)*: Sube automáticamente el adaptador entrenado a tu cuenta de Hugging Face Hub.
-
-#### Opción B: Entrenamiento en la Nube (Kaggle con GPU T4)
-
-Si deseas reentrenar los maestros en la nube o adaptar una nueva arquitectura, dispones de los cuadernos preparados en [`notebooks_kaggle/`](notebooks_kaggle/):
-- **`01_finetuning_maestro_qwen_kaggle.ipynb`**
-- **`02_finetuning_maestro_llama_kaggle.ipynb`**
-- **`03_finetuning_maestro_gemma_kaggle.ipynb`**
-
-> [!TIP]
-> **Duración y Costo Computacional (4 a 6 horas por Maestro):**
-> En Kaggle con acelerador NVIDIA Tesla T4/P100, el ciclo completo de fine-tuning QLoRA sobre el corpus TSQA toma **entre 4 y 6 horas por modelo docente**.
-> **Por esta razón, se recomienda fuertemente utilizar los adaptadores oficiales ya preentrenados y alojados en KaggleHub** (descargables en segundos mediante `python scripts/download_assets.py`), reservando el reentrenamiento únicamente para experimentaciones con nuevas arquitecturas docentes.
-
-#### Cómo Vincular el Nuevo Modelo al Pipeline en `.env`
-
-Una vez generado el adaptador, simplemente actualiza tu archivo `.env`:
-
+Luego apunta a ese adaptador en tu `.env`:
 ```env
-# Configuración del nuevo docente
 TEACHER_MODEL_ID=Qwen/Qwen2.5-7B-Instruct
-TEACHER_MODEL_PATH_ADAPTER=./models/teacher_adapters/nuevo_maestro
-
-# Configuración del estudiante discente
+TEACHER_MODEL_PATH_ADAPTERS=./models/teacher_adapters/nuevo_maestro
 STUDENT_MODEL_ID=Qwen/Qwen2.5-1.5B-Instruct
 ```
 
-El pipeline detectará automáticamente la ruta del adaptador y cargará los pesos durante la etapa del Agente Maestro sin requerir cambios en el código fuente.
+En Kaggle con GPU T4 o P100 el entrenamiento completo tarda entre 3 y 5 horas por Maestro, por lo que lo más práctico es descargar los adaptadores ya entrenados con `scripts/download_assets.py`. Los cuadernos de Kaggle están documentados en [`notebooks_kaggle/README.md`](notebooks_kaggle/README.md).
 
 ---
 
-## 🚀 Guía de Instalación y Ejecución Local
+## Perfiles temporales evaluados
 
-### 1. Requisitos de Hardware y Software
-- **Python:** 3.10 o superior.
-- **GPU:** NVIDIA (>= 8 GB VRAM recomendada) o Apple Silicon (MPS) o CPU.
-- **CUDA:** 11.8 o 12.1+ (si se usa GPU NVIDIA con cuantización BitsAndBytes).
+En [`pipeline/config/profiles.py`](pipeline/config/profiles.py) se definieron 6 perfiles distintos para poner a prueba el sistema en escenarios variados:
 
-### 2. Clonar el Repositorio y Crear el Entorno Virtual
-```bash
-git clone https://github.com/danyr59/tesis.git
-cd tesis
-
-python3 -m venv .venv
-source .venv/bin/activate  # En Windows: .venv\Scripts\activate
-pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### 3. Configuración de Variables de Entorno
-Copia la plantilla y configura tus credenciales:
-```bash
-cp .env.example .env
-```
-Edita `.env` e introduce tu token de Hugging Face (`HF_TOKEN`) para descargar los modelos base.
-
-### 4. Inicialización Automática de Assets (RAG y Adaptadores LoRA)
-El script `scripts/download_assets.py` lee directamente tu configuración en `.env` (variables `TEACHER_MODEL_ID` y `RAG_DB_PATH`) y descarga automáticamente sin necesidad de pasar argumentos:
-- Verifica si la base RAG ya existe en `rag/maestro`; si no existe, la descarga desde Kaggle (`danielrangelsanch/rag-maestro`).
-- Verifica si el adaptador LoRA del Maestro configurado en `.env` existe; si falta y pertenece al catálogo oficial, lo descarga e instala en su ruta.
-```bash
-# Inicialización automática guiada por .env (Recomendado)
-python scripts/download_assets.py
-
-# Opcional: Descargar los 3 adaptadores del catálogo al mismo tiempo
-python scripts/download_assets.py --all-adapters
-```
-
-### 5. Indexación del Corpus RAG (Opcional)
-Si prefieres construir la base vectorial localmente desde cero a partir del archivo JSONL de semillas abiertas de TSQA:
-```bash
-python scripts/build_rag_from_jsonl.py
-```
-
-### 6. Ejecutar el Pipeline de Generación
-Ejecución interactiva o mediante consulta declarativa:
-```bash
-# Modo directo con requerimiento clínico (Perfil P1)
-python pipeline/main.py --query "Necesito generar lecturas de frecuencia cardíaca de un paciente en reposo monitoreado en una clínica, con bajo nivel de ruido y valores estables alrededor de 70 lpm."
-
-# Modo interactivo (el Maestro solicitará los parámetros faltantes)
-python pipeline/main.py
-```
-
-### 7. Ejecutar la Validación Numérica (M6–M8)
-Una vez generadas las series (`data/synthetic/synthetic_series.csv`), ejecuta la validación downstream con LSTM:
-```bash
-python pipeline/numeric_pipeline.py
-```
+- **$P_1$ (`P1_ESTABLE`):** frecuencia cardíaca en reposo (alrededor de 70 lpm, estable y con poco ruido, rango 35–220 lpm).
+- **$P_2$ (`P2_ESTACIONAL`):** pasajeros diarios en transporte público (alrededor de 15.000 pasajeros con ciclo semanal de 7 días).
+- **$P_3$ (`P3_TEND_ESTAC`):** ventas diarias en tienda (tendencia creciente de 2.500 a 4.000 USD con ciclo semanal).
+- **$P_4$ (`P4_TEND_RUIDO`):** precio de una acción bursátil (tendencia decreciente desde 120 USD con alta volatilidad y ruido).
+- **$P_5$ (`P5_COMPLEJO`):** ancho de banda de tráfico en servidor (alrededor de 45 Gbps con cambios de régimen entre valles y picos).
+- **$P_6$ (`P6_MULTIVARIADO`):** presión arterial bivariada (presión sistólica y diastólica acopladas, alrededor de 120/80 mmHg, respetando siempre que la sistólica sea mayor que la diastólica).
 
 ---
 
-## ☁️ Experimentación en la Nube (Kaggle)
+## Licencia y cita
 
-Para reproducir los experimentos completos sin consumir recursos locales:
-
-1. Importa cualquiera de los cuadernos ubicados en [`notebooks_kaggle/`](notebooks_kaggle/):
-   - **`01_finetuning_maestro_qwen_kaggle.ipynb`**, **`02_..._llama_...`**, **`03_..._gemma_...`**: Para entrenar los adaptadores LoRA de los Maestros (Qwen-2.5-7B, LLaMA-3.1-8B o Gemma-2-9B).
-   - **`orquestador_experimentos_kaggle.ipynb`**: Para reproducir de forma autónoma la matriz completa de **54 ejecuciones experimentales** ($9 \text{ escenarios} \times 6 \text{ perfiles}$).
-2. Habilita el acelerador **GPU T4 x2** o **GPU P100** e **Internet On**.
-3. Añade tu `HF_TOKEN` en **Add-ons $\to$ Secrets**.
-4. Consulta las instrucciones detalladas en [`notebooks_kaggle/README.md`](notebooks_kaggle/README.md).
-
----
-
-## 📈 Perfiles Temporales Formales Evaluados
-
-El catálogo en [`pipeline/config/profiles.py`](pipeline/config/profiles.py) modela 6 perfiles con dinámicas físicas contrastantes:
-
-- **$P_1$ (Estable):** Régimen estacionario con ruido blanco gaussiano acotado (ej. pulso basal en reposo).
-- **$P_2$ (Estacional Puro):** Periodicidad armónica sinusoidal con estacionalidad fija (ej. afluencia de transporte público).
-- **$P_3$ (Tendencia + Estacionalidad):** Crecimiento secular monótono superpuesto con oscilaciones estacionales (ej. ventas retail).
-- **$P_4$ (Tendencia + Ruido Estocástico):** Deriva no estacionaria con variabilidad browniana y volatilidad local (ej. cotizaciones bursátiles).
-- **$P_5$ (Dinámica Compleja):** Multi-régimen con transiciones abruptas y ciclos no lineales (ej. tráfico de ancho de banda en servidores).
-- **$P_6$ (Multivariado Acoplado):** Series bivariadas con dependencia cruzada y escalado desacoplado por canal (ej. presión arterial sistólica y diastólica).
-
----
-
-## 📜 Licencia y Cita Académica
-
-Este proyecto está distribuido bajo la licencia MIT. Si utilizas este código o los resultados en tu investigación, por favor cita:
+Este código se distribuye bajo licencia MIT. Si utilizas este repositorio o sus resultados en algún trabajo, puedes citarlo así:
 
 ```bibtex
-@mastersthesis{rangel2026series,
-  author  = {Daniel Rangel Sánchez},
-  title   = {Generación de Series Temporales Sintéticas mediante Destilación Maestro-Estudiante con RAG y Validación Numérica},
-  school  = {Facultad de Ingeniería, Universidad de Los Andes / Universidad Internacional de Valencia},
+@thesis{rangel2026destilacion,
+  author  = {Daniel Alejandro Rangel S{\'a}nchez},
+  title   = {Sistema de Destilaci{\'o}n de Conocimiento en Modelos de Lenguaje Grandes para la Producci{\'o}n de Datos Sint{\'e}ticos para el Entrenamiento de Modelos de Predicci{\'o}n de Series Temporales},
+  type    = {Proyecto de Grado},
+  school  = {Facultad de Ingenier{\'i}a, Universidad de Los Andes},
+  address = {M{\'e}rida, Venezuela},
   year    = {2026}
 }
 ```

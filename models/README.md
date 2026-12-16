@@ -1,10 +1,10 @@
-# 🧠 Directorio de Modelos y Adaptadores LoRA
+# Modelos y Adaptadores (`models/`)
 
-Este directorio aloja los pesos de los modelos base y los adaptadores LoRA ligeros del Agente Maestro y el Agente Estudiante:
+En esta carpeta se guardan los pesos de los modelos base (si los descargas en local) y los adaptadores LoRA usados por el Maestro y el Estudiante:
 
-- `models/teacher_adapters/`: Adaptadores LoRA preentrenados del Maestro (`qwen`, `llama`, `gemma`), descargados automáticamente con `python scripts/download_assets.py`.
-- `models/student_lora/`: Adaptadores temporales generados dinámicamente por el Estudiante durante el ciclo de destilación supervisada.
-- `models/profesor/` y `models/student/`: Checkpoints base locales opcionales.
+- `models/teacher_adapters/`: adaptadores LoRA ya entrenados para los Maestros (`qwen`, `llama` y `gemma`). Se descargan automáticamente ejecutando `python scripts/download_assets.py`.
+- `models/student_lora/`: adaptadores temporales que se crean cuando el Estudiante aprende de los ejemplos del Maestro en cada corrida.
+- `models/profesor/` y `models/student/`: carpetas opcionales por si guardas copias locales de los modelos base.
 
 > [!NOTE]
-> Los archivos binarios de pesos (`.safetensors`, `.bin`, `.pt`) están excluidos del seguimiento de Git para mantener el repositorio ligero. Se gestionan y descargan al vuelo mediante los scripts oficiales.
+> Los archivos pesados de pesos (`.safetensors`, `.bin`, `.pt`) están ignorados en `.gitignore` para no sobrecargar el repositorio de GitHub. Se descargan cuando hacen falta usando los scripts del proyecto.

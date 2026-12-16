@@ -1,0 +1,11 @@
+Categoria_KD,Caso,Metrica,Valor_Referencia,Valor_Comparado,Indicador_KD
+Retención Inter-Familia vs. Intra-Familia (54 ejecuciones),Global E1-E9,Tasa de Retención R² LSTM (Inter/Intra),0.3831,0.4273,111.5%
+Retención Inter-Familia vs. Intra-Familia (54 ejecuciones),Global E1-E9,Tasa de Retención Confianza Juez (Inter/Intra),0.9188,0.9299,101.2%
+Retención Inter-Familia vs. Intra-Familia (54 ejecuciones),Global E1-E9,Tasa de Retención BERTScore F1 (Inter/Intra),0.7589,0.7576,99.8%
+Retención Inter-Familia vs. Intra-Familia (54 ejecuciones),Global E1-E9,"Ratio Wasserstein Z (Inter/Intra, ~1.0 ideal)",0.1543,0.1693,1.097x
+Brecha de Destilación LoRA por instrucciones vs. Logit-KD (E1),E1/P2_ESTACIONAL,Brecha R² (Δ = LoRA - Logit-KD) | VRAM (GB),0.6639,0.6636,ΔR²=+0.0003 | VRAM 6.30 vs 6.93 GB
+Brecha de Destilación LoRA por instrucciones vs. Logit-KD (E1),E1/P3_TEND_ESTAC,Brecha R² (Δ = LoRA - Logit-KD) | VRAM (GB),0.6596,0.6759,ΔR²=-0.0163 | VRAM 6.30 vs 6.93 GB
+Brecha de Destilación LoRA por instrucciones vs. Logit-KD (E1),E1/P4_TEND_RUIDO,Brecha R² (Δ = LoRA - Logit-KD) | VRAM (GB),0.0173,0.0174,ΔR²=-0.0001 | VRAM 6.30 vs 6.93 GB
+Estabilidad / Reproducibilidad de Destilación,E1/P2_ESTACIONAL,Variación |ΔR²| y |ΔW1| entre ejecuciones,0.6639,0.6564,|ΔR²|=0.0075 | |ΔW1|=0.0198
+Estabilidad / Reproducibilidad de Destilación,E3/P5_COMPLEJO,Variación |ΔR²| y |ΔW1| entre ejecuciones,0.9828,0.9827,|ΔR²|=0.0001 | |ΔW1|=0.0086
+Estabilidad / Reproducibilidad de Destilación,E5/P3_TEND_ESTAC,Variación |ΔR²| y |ΔW1| entre ejecuciones,0.6543,0.6542,|ΔR²|=0.0001 | |ΔW1|=0.0356

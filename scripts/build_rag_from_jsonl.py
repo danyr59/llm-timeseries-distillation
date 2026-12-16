@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """
 build_rag_from_jsonl.py: Construye la colección vectorial en ChromaDB a partir del
-dataset de semillas TSQA (time_series_generation.jsonl) para el Agente Maestro.
+dataset de semillas TSQA (data/time_series_generation.jsonl) para el Agente Maestro.
+Fuente original: Time-MQA/TSQA en Hugging Face (https://huggingface.co/datasets/Time-MQA/TSQA,
+Kong et al., ACL 2025).
 
 Soporta aceleración por hardware (CUDA, Apple Silicon MPS o CPU) y procesamiento
 por lotes dinámico para un indexado eficiente.

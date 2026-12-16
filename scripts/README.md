@@ -1,45 +1,45 @@
-# Scripts y Utilidades del Proyecto
+# Scripts de Apoyo (`scripts/`)
 
-Este directorio contiene herramientas de preparación de datos, indexación RAG, descarga de modelos y entrenamiento local CLI para los modelos docentes.
+En esta carpeta están los scripts de terminal para descargar los recursos del proyecto, construir la base RAG, verificar modelos y entrenar adaptadores LoRA de los modelos Maestros.
 
 ---
 
-## 🛠️ Herramientas de Datos y RAG
+## Scripts disponibles
 
-| Script | Descripción | Uso Típico |
+| Script | Qué hace | Ejemplo de uso |
 | :--- | :--- | :--- |
-| **`download_assets.py`** | **Inicialización de Assets desde Kaggle:** Lee `.env` para descargar automáticamente la base RAG ChromaDB y el adaptador LoRA del Maestro configurado (`qwen`, `llama`, `gemma`) desde los repositorios oficiales de Kaggle. | `python scripts/download_assets.py` |
-| **`build_rag_from_jsonl.py`** | **Indexador Oficial:** Construye la colección vectorial en ChromaDB a partir del corpus de semillas TSQA (`data/time_series_generation.jsonl`) con soporte para GPU/MPS y procesamiento por lotes dinámico. | `python scripts/build_rag_from_jsonl.py` |
-| **`extraer_rag.py`** | Script de prueba para consultar e inspeccionar interactivamente las semillas recuperadas por similitud semántica. | `python scripts/extraer_rag.py` |
-| **`setup_models.py`** | Descarga y valida los pesos de los modelos base requeridos desde Hugging Face. | `python scripts/setup_models.py` |
+| `download_assets.py` | Lee `.env` y descarga desde Kaggle la base RAG (`rag/maestro`) y el adaptador LoRA del Maestro configurado (`qwen`, `llama` o `gemma`). | `python scripts/download_assets.py` |
+| `build_rag_from_jsonl.py` | Crea la base vectorial ChromaDB a partir del archivo JSONL de TSQA (`data/time_series_generation.jsonl`). Funciona en GPU, Apple Silicon (MPS) o CPU. | `python scripts/build_rag_from_jsonl.py` |
+| `extraer_rag.py` | Permite hacer una consulta rápida a la base RAG para inspeccionar qué series originales recupera. | `python scripts/extraer_rag.py` |
+| `setup_models.py` | Descarga y comprueba que los modelos base de Hugging Face estén disponibles. | `python scripts/setup_models.py` |
+| `finetune_maestro.py` | Entrena el adaptador LoRA (4 bits) de un modelo Maestro desde la terminal. | Ver ejemplos abajo |
 
 ---
 
-## 🧠 Entrenamiento y Fine-Tuning CLI (`finetune_maestro.py`)
+## Cómo usar `finetune_maestro.py`
 
-Permite ejecutar el fine-tuning supervisado (SFT QLoRA 4-bit) de los Modelos Maestros (Qwen2.5-7B, LLaMA-3.1-8B, Gemma-2-9B o modelos personalizados) de manera directa desde la terminal sin depender de un entorno Jupyter interactivo:
+Permite ajustar los modelos Maestros (`Qwen2.5-7B`, `LLaMA-3.1-8B`, `Gemma-2-9B` u otro modelo de Hugging Face) con QLoRA en 4 bits directamente desde consola:
 
 ```bash
-# Fine-tuning estándar del maestro Qwen (1 época)
+# Entrenamiento estándar del Maestro Qwen (1 época)
 python scripts/finetune_maestro.py --model qwen --epochs 1 --batch_size 2
 
-# Fine-tuning de LLaMA con dataset específico y salida personalizada
-python scripts/finetune_maestro.py --model llama --dataset data/time_series_generation.jsonl --output_dir models/adapter_maestro_llama
+# Entrenamiento de LLaMA indicando archivo de datos y carpeta de salida
+python scripts/finetune_maestro.py --model llama --dataset data/TS_Dataset.jsonl --output_dir models/teacher_adapters/adapter_maestro_llama
 
-# Fine-tuning rápido de prueba (500 muestras) en CPU/MPS sin cuantización 4-bit
+# Prueba rápida con 500 muestras en Apple Silicon (MPS) o CPU sin 4 bits
 python scripts/finetune_maestro.py --model qwen --max_samples 500 --no_4bit
 ```
 
-### Argumentos CLI Disponibles:
-- `--model`: Preset (`qwen`, `llama`, `gemma`) o identificador completo de Hugging Face.
-- `--dataset`: Ruta al archivo `.jsonl` de entrenamiento.
-- `--output_dir`: Directorio de destino para los adaptadores LoRA (default: `models/adapter_maestro_{familia}`).
-- `--epochs`: Número de épocas de optimización (default: 1).
-- `--batch_size`: Tamaño del lote por dispositivo (default: 2).
-- `--grad_accum`: Pasos de acumulación de gradiente (default: 4).
-- `--lr`: Tasa de aprendizaje (default: `2e-4`).
-- `--max_seq_length`: Longitud máxima de secuencia en tokens (default: 768).
-- `--lora_r` / `--lora_alpha`: Rango y escalado LoRA (default: 16 y 32).
-- `--max_samples`: Limita el número de muestras (ideal para validación rápida).
-- `--no_4bit`: Desactiva cuantización 4-bit para entornos sin CUDA (Apple Silicon / CPU).
-- `--push_to_hub`: Repositorio de Hugging Face para publicar el adaptador automáticamente tras entrenar.
+### Parámetros principales
+- `--model`: nombre corto (`qwen`, `llama`, `gemma`) o identificador completo de Hugging Face.
+- `--dataset`: ruta al archivo `.jsonl` de entrenamiento (por ejemplo `data/TS_Dataset.jsonl`).
+- `--output_dir`: carpeta donde se guardará el adaptador entrenado.
+- `--epochs`: número de épocas (por defecto `1`).
+- `--batch_size` y `--grad_accum`: tamaño de lote por paso (por defecto `2`) y acumulación de gradiente (por defecto `4`).
+- `--lr`: tasa de aprendizaje (por defecto `2e-4`).
+- `--max_seq_length`: longitud máxima de secuencia en tokens (por defecto `768`).
+- `--lora_r` y `--lora_alpha`: rango y escala de LoRA (por defecto `16` y `32`).
+- `--max_samples`: limita la cantidad de ejemplos (útil para hacer pruebas rápidas).
+- `--no_4bit`: desactiva la cuantización en 4 bits si corres en Mac (MPS) o CPU.
+- `--push_to_hub`: sube automáticamente el adaptador entrenado a tu cuenta de Hugging Face.
