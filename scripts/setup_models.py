@@ -24,7 +24,6 @@ def setup_models():
         repo_id=teacher_id,
         local_dir=teacher_path,
         token=token,
-        local_dir_use_symlinks=False,
         ignore_patterns=["*.msgpack", "*.h5", "*.ot"] # Evitar archivos innecesarios
     )
 
@@ -34,7 +33,6 @@ def setup_models():
         repo_id=student_id,
         local_dir=student_path,
         token=token,
-        local_dir_use_symlinks=False,
         ignore_patterns=["*.msgpack", "*.h5", "*.ot"]
     )
 

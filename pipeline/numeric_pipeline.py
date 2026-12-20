@@ -3,7 +3,12 @@
 from __future__ import annotations
 
 from pathlib import Path
+import sys
 from typing import Any, Dict, List, Optional, Tuple
+
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(_REPO_ROOT) not in sys.path:
+  sys.path.insert(0, str(_REPO_ROOT))
 
 import numpy as np
 import pandas as pd
@@ -137,3 +142,27 @@ def _domain_constraints_for(domain: str) -> Dict[str, Any]:
       "presion_diastolica": {"min": 35, "max": 150},
     })
   return constraints
+
+
+if __name__ == "__main__":
+  import argparse
+  from dotenv import load_dotenv
+
+  load_dotenv(_REPO_ROOT / ".env")
+  parser = argparse.ArgumentParser(
+    description="Validación numérica y predictiva (LSTM, métricas, alucinaciones y Juez)."
+  )
+  parser.add_argument(
+    "--csv",
+    type=str,
+    default=None,
+    help="Ruta al CSV de series sintéticas (por defecto data/synthetic/synthetic_series.csv).",
+  )
+  parser.add_argument(
+    "--domain",
+    type=str,
+    default="general",
+    help="Dominio físico para reglas del Módulo Juez (ej. salud, clima, general).",
+  )
+  args = parser.parse_args()
+  run_numeric_pipeline(csv_path=args.csv, domain=args.domain)

@@ -106,11 +106,12 @@ llm-timeseries-distillation/
 │   └── main.py               # Entrada principal por línea de comandos
 │
 ├── notebooks_kaggle/         # Cuadernos listos para correr en Kaggle con GPU
+│   ├── demo_consulta_libre_kaggle.ipynb       # Recomendado: prueba libre editando PROMPT_USUARIO
+│   ├── orquestador_experimentos_kaggle.ipynb  # Matriz fija de los 54 experimentos de la tesis
 │   ├── 00_crear_rag_kaggle.ipynb
 │   ├── 01_finetuning_maestro_qwen_kaggle.ipynb
 │   ├── 02_finetuning_maestro_llama_kaggle.ipynb
 │   ├── 03_finetuning_maestro_gemma_kaggle.ipynb
-│   ├── orquestador_experimentos_kaggle.ipynb
 │   └── README.md
 │
 ├── scripts/                  # Scripts de apoyo desde la terminal
@@ -158,22 +159,40 @@ El sistema se probó con tres familias de modelos abiertos, combinando los 3 Mae
 | **LLaMA 3.1 / 3.2** | `meta-llama/Llama-3.1-8B-Instruct` | 8,03B | 128k | [`danielrangelsanch/maestro-llama-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-llama-adapter) | `meta-llama/Llama-3.2-1B-Instruct` |
 | **Gemma 2** | `google/gemma-2-9b-it` | 9,24B | 8k | [`danielrangelsanch/maestro-gemma-adapter`](https://www.kaggle.com/datasets/danielrangelsanch/maestro-gemma-adapter) | `google/gemma-2-2b-it` |
 
-### Qué hardware se necesita según el tamaño de modelo
+### Qué hardware puede correr el proyecto (y por qué conviene usar Kaggle)
 
-| Equipo disponible | Maestro recomendado | Estudiante recomendado | Cuantización | Consumo aproximado |
-| :--- | :---: | :---: | :---: | :---: |
-| **GPU de 8 GB VRAM** | 7B a 8B | 1B a 1,5B | 4-bit NF4 (BitsAndBytes) | 5,8 – 7,2 GB VRAM |
-| **GPU de 12 – 16 GB VRAM** | 7B a 9B | 1B a 3B | 4-bit NF4 o FP16 | 8,5 – 11,0 GB VRAM |
-| **GPU ≥ 24 GB VRAM** | hasta 14B | hasta 7B | FP16 / BF16 | 16,0 – 22,0 GB VRAM |
-| **Apple Silicon (≥ 16 GB RAM)** | 7B a 8B | 1B a 1,5B | FP16 / FP32 | ~10 GB RAM unificada |
-| **Solo CPU (≥ 32 GB RAM)** | 7B | 1B a 1,5B | FP32 (lento) | ~18 GB RAM |
+El proyecto usa cuantización en 4 bits mediante `bitsandbytes` (QLoRA) sobre **CUDA** (exclusivo de tarjetas gráficas NVIDIA). Por eso el comportamiento cambia bastante según el equipo:
+
+| Equipo disponible | Cómo corre | Resultado esperado |
+| :--- | :--- | :--- |
+| **Kaggle (GPU NVIDIA T4 / P100 gratis)** o **Colab T4** | CUDA + 4-bit | **Recomendado.** Corre completo por debajo de 7,20 GB de VRAM en ~15–20 min sin descargar modelos a tu PC. |
+| **Windows / Linux con GPU NVIDIA ≥ 8 GB VRAM** (ej. RTX 3060, 4060, 3070) | CUDA + 4-bit | **Muy bien.** Mismo rendimiento que en Kaggle (5,8 – 7,2 GB de VRAM). |
+| **Windows / Linux con GPU NVIDIA ≥ 24 GB VRAM** | CUDA (FP16 / BF16 o 4-bit) | **Excelente.** Permite incluso modelos más grandes sin cuantizar. |
+| **Mac Apple Silicon con ≥ 24–32 GB de RAM unificada** | MPS (`float16`, sin 4-bit) | **Funciona**, pero consume ~14–18 GB al cargar un Maestro de 7B–9B porque `bitsandbytes` 4-bit no tiene soporte para Apple MPS. |
+| **Mac Apple Silicon de 16 GB de RAM** | MPS (`float16`, sin 4-bit) | **Muy justo para Maestros de 7B–9B** (puede quedarse sin memoria o ir lento); corre bien si pruebas con modelos pequeños (1B–3B). |
+| **Laptops sin GPU NVIDIA** (gráfica integrada Intel/AMD/Snapdragon o NPU) **o PC en solo CPU** | Solo CPU (`float32`, sin CUDA) | **Muy lento o sin memoria suficiente** para Maestros de 7B–9B (requiere ≥ 32 GB de RAM y puede tardar horas). En estos equipos conviene usar Kaggle. |
 
 > [!WARNING]
 > **No usar modelos con cadenas de pensamiento implícitas** (como DeepSeek-R1 o QwQ), ya que insertan bloques `<think>...</think>` antes de la respuesta y rompen la lectura directa del JSON. Usa siempre modelos de tipo **`Instruct`** (Qwen, LLaMA, Mistral) o **`-it`** (Gemma).
 
 ---
 
+## Forma recomendada de probar el sistema (Kaggle con GPU)
+
+**La opción más práctica y confiable para probar el proyecto es correrlo en Kaggle** usando su acelerador gratuito (**NVIDIA Tesla T4 x2** o **P100 de 16 GB**), ya que soporta cuantización en 4 bits (`bitsandbytes`) y ejecuta todo el flujo por debajo de 7,20 GB de VRAM sin descargar modelos pesados a tu equipo.
+
+En [`notebooks_kaggle/`](notebooks_kaggle/) tienes dos cuadernos principales para ejecutar el sistema:
+- **[`demo_consulta_libre_kaggle.ipynb`](notebooks_kaggle/demo_consulta_libre_kaggle.ipynb) *(recomendado para probar)*:** sirve para ejecutar **cualquier consulta personalizada**. Solo modificas el texto en la variable `PROMPT_USUARIO` de la primera celda (y eliges el par Maestro/Estudiante: `qwen`, `llama` o `gemma`) y haces clic en **Run All**. El cuaderno descarga automáticamente la base RAG y el adaptador del Maestro, genera las series sintéticas, muestra las gráficas y guarda todo en un ZIP listo para descargar.
+- **[`orquestador_experimentos_kaggle.ipynb`](notebooks_kaggle/orquestador_experimentos_kaggle.ipynb):** está preparado únicamente para reproducir en lote los **54 experimentos fijos** de los 6 perfiles de la tesis ($E_1\text{–}E_9 \times P_1\text{–}P_6$).
+
+Consulta el paso a paso completo (activar GPU, Internet y `HF_TOKEN`) en [`notebooks_kaggle/README.md`](notebooks_kaggle/README.md).
+
+---
+
 ## Instalación y uso local
+
+> [!NOTE]
+> **Ten en cuenta tu hardware antes de correrlo en local:** en equipos con **GPU NVIDIA de al menos 8 GB de VRAM** (Windows o Linux) el sistema corre bien usando cuantización en 4 bits. En equipos **sin GPU NVIDIA** (solo CPU o **Mac con memoria compartida**, donde `bitsandbytes` en 4 bits no está disponible), cargar un Maestro de 7B a 9B en `float16` exige entre 14 y 18 GB de memoria y puede ir lento o quedarse justo de RAM; en esos casos es mucho más recomendable usar Kaggle.
 
 ### 1. Requisitos previos
 - Python 3.10 o superior.
