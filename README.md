@@ -177,26 +177,85 @@ El proyecto usa cuantización en 4 bits mediante `bitsandbytes` (QLoRA) sobre **
 
 ---
 
-## Forma recomendada de probar el sistema (Kaggle con GPU)
+## Guía paso a paso en Kaggle (opción recomendada)
 
-**La opción más práctica y confiable para probar el proyecto es correrlo en Kaggle** usando su acelerador gratuito (**NVIDIA Tesla T4 x2** o **P100 de 16 GB**), ya que soporta cuantización en 4 bits (`bitsandbytes`) y ejecuta todo el flujo por debajo de 7,20 GB de VRAM sin descargar modelos pesados a tu equipo.
+**Se recomienda ejecutar este proyecto en Kaggle** porque ofrece GPUs NVIDIA gratuitas (**Tesla T4 x2** o **P100 de 16 GB**) con soporte de cuantización en 4 bits (`bitsandbytes`), donde todo el sistema corre por debajo de 7,20 GB de VRAM sin descargar modelos pesados a tu computadora.
 
-En [`notebooks_kaggle/`](notebooks_kaggle/) tienes dos cuadernos principales para ejecutar el sistema:
-- **[`demo_consulta_libre_kaggle.ipynb`](notebooks_kaggle/demo_consulta_libre_kaggle.ipynb) *(recomendado para probar)*:** sirve para ejecutar **cualquier consulta personalizada**. Solo modificas el texto en la variable `PROMPT_USUARIO` de la primera celda (y eliges el par Maestro/Estudiante: `qwen`, `llama` o `gemma`) y haces clic en **Run All**. El cuaderno descarga automáticamente la base RAG y el adaptador del Maestro, genera las series sintéticas, muestra las gráficas y guarda todo en un ZIP listo para descargar.
-- **[`orquestador_experimentos_kaggle.ipynb`](notebooks_kaggle/orquestador_experimentos_kaggle.ipynb):** está preparado únicamente para reproducir en lote los **54 experimentos fijos** de los 6 perfiles de la tesis ($E_1\text{–}E_9 \times P_1\text{–}P_6$).
+> [!IMPORTANT]
+> **¿Por qué conviene Kaggle frente a local?**  
+> Si tu equipo **no tiene una GPU NVIDIA dedicada** (por ejemplo, una laptop con gráfica integrada Intel/AMD/Snapdragon o solo CPU), PyTorch **cae automáticamente a modo CPU**, donde la inferencia y el ajuste LoRA se vuelven muy lentos o se quedan sin RAM con modelos de 7B a 9B. En Mac Apple Silicon el código usa la gráfica de Apple (`mps`), pero sin cuantización 4-bit, por lo que un Maestro de 7B–9B consume 14–18 GB de RAM. En Kaggle evitas todo eso gratis.
 
-Consulta el paso a paso completo (activar GPU, Internet y `HF_TOKEN`) en [`notebooks_kaggle/README.md`](notebooks_kaggle/README.md).
+### ¿Qué camino elegir?
+- **Probar tu propia consulta sin instalar nada (recomendado):** usa [`demo_consulta_libre_kaggle.ipynb`](notebooks_kaggle/demo_consulta_libre_kaggle.ipynb) en Kaggle con cualquiera de los 3 Maestros ya entrenados.
+- **Reproducir los 54 experimentos fijos de la tesis ($E_1\text{–}E_9 \times P_1\text{–}P_6$):** usa [`orquestador_experimentos_kaggle.ipynb`](notebooks_kaggle/orquestador_experimentos_kaggle.ipynb) en Kaggle.
+- **Probar otro Maestro distinto a los 3 oficiales:** primero entrena su adaptador LoRA (sección *Cómo entrenar otro Maestro* abajo) y luego cárgalo en `CUSTOM_TEACHER_ADAPTER_PATH` (Kaggle) o `TEACHER_MODEL_PATH_ADAPTERS` (local).
+- **Correr todo en tu propia PC (solo si tienes GPU NVIDIA ≥ 8 GB):** ve directo a la sección *Instalación y uso local*.
+
+### Modelos ya entrenados y listos para usar
+No necesitas entrenar nada para empezar. Los **3 Maestros oficiales** ya tienen su adaptador LoRA entrenado y publicado en Kaggle (el cuaderno lo descarga solo según el nombre que elijas):
+- **Maestros disponibles (7B a 9B):**
+  - `Qwen/Qwen2.5-7B-Instruct` *(7,61 B — funciona incluso sin token de Hugging Face)*
+  - `meta-llama/Llama-3.1-8B-Instruct` *(8,03 B — requiere `HF_TOKEN`)*
+  - `google/gemma-2-9b-it` *(9,24 B — requiere `HF_TOKEN`)*
+- **Estudiantes disponibles (1B a 2B, combinables en cualquier par intra o inter-familia):**
+  - `Qwen/Qwen2.5-1.5B-Instruct` *(1,5 B)*
+  - `meta-llama/Llama-3.2-1B-Instruct` *(1 B — requiere `HF_TOKEN`)*
+  - `google/gemma-2-2b-it` *(2 B — requiere `HF_TOKEN`)*
+  - *(Nota: el Estudiante **no** necesita fine-tuning previo porque el sistema lo entrena con LoRA automáticamente en cada corrida; puedes probar también cualquier otro modelo `Instruct` o `-it` de 1B a 3B de Hugging Face.)*
+
+### Paso a paso para correr tu prueba en Kaggle
+1. Entra a [kaggle.com](https://www.kaggle.com/), ve a **Code** → **+ New Notebook**.
+2. En el menú superior haz clic en **File** → **Import Notebook** y sube [`notebooks_kaggle/demo_consulta_libre_kaggle.ipynb`](notebooks_kaggle/demo_consulta_libre_kaggle.ipynb).
+3. En el panel derecho (**Notebook options**):
+   - **Accelerator:** elige **`GPU T4 x2`** (o **`GPU P100`**).
+   - **Internet:** actívalo (**`On`**).
+4. En el menú superior **Add-ons → Secrets**, agrega y activa tu `HF_TOKEN` de Hugging Face (obligatorio si usas LLaMA o Gemma; opcional con Qwen).
+5. En la **Celda 1 (Celda de configuración)** están todas las variables editables juntas (no hace falta tocar el resto del cuaderno):
+   - `PROMPT_USUARIO`: escribe en lenguaje natural la serie que quieres generar (tema, variable, rango aproximado y comportamiento).
+   - `TEACHER_MODEL_ID` y `STUDENT_MODEL_ID`: elige el nombre completo del Maestro y del Estudiante.
+   - `RAG_TOP_K`, `NUM_SERIES`, `PUNTOS_POR_SERIE`, `USE_4BIT` y `LORA_*`: vienen con los valores oficiales de la tesis (`50` series del RAG, `20` series × `400` puntos = `8.000` observaciones), listos para usar o ajustar si deseas.
+6. Haz clic en **Run All** (tarda ~10 a 20 minutos). Al terminar, verás las series y gráficas en pantalla y podrás descargar `resultado_consulta_libre.zip` desde la pestaña **Output**.
 
 ---
 
-## Instalación y uso local
+### Cómo entrenar (hacer fine-tuning) a otro modelo Maestro y usarlo en Kaggle
+
+Si quieres usar un modelo Maestro distinto a los 3 oficiales (por ejemplo `mistralai/Mistral-7B-Instruct-v0.3` o cualquier otro modelo `Instruct` / `-it`), sigue estos pasos:
+
+1. **Entrena el adaptador LoRA del nuevo Maestro sobre `TS_Dataset.jsonl` (8.787 ejemplos):**
+   - **En Kaggle (recomendado, 3 a 5 horas en GPU T4/P100):** importa cualquiera de los cuadernos de entrenamiento (`01_finetuning_maestro_qwen_kaggle.ipynb`, `02_..._llama_...` o `03_..._gemma_...`), cambia la variable del modelo base por el ID de Hugging Face de tu nuevo modelo y ejecútalo. Al finalizar obtendrás una carpeta con `adapter_config.json` y `adapter_model.safetensors`.
+   - **En local (solo si tienes GPU NVIDIA ≥ 8 GB VRAM):**
+     ```bash
+     python scripts/finetune_maestro.py \
+         --model mistralai/Mistral-7B-Instruct-v0.3 \
+         --dataset data/TS_Dataset.jsonl \
+         --epochs 3 \
+         --batch_size 2 \
+         --grad_accum 4 \
+         --lr 2e-4 \
+         --max_seq_length 1024 \
+         --lora_r 16 \
+         --lora_alpha 32 \
+         --output_dir models/teacher_adapters/nuevo_maestro
+     ```
+2. **Sube el adaptador entrenado como dataset en Kaggle:**
+   - En Kaggle ve a **Datasets** → **+ New Dataset**, sube los archivos generados (`adapter_config.json`, `adapter_model.safetensors`, etc.) y guárdalo (puede ser privado o público).
+3. **Cárgalo donde vayas a correr el sistema:**
+   - **En Kaggle (`demo_consulta_libre_kaggle.ipynb`):** añade tu dataset en **+ Add Input**, coloca el ID de tu modelo en `TEACHER_MODEL_ID` y su ruta en `CUSTOM_TEACHER_ADAPTER_PATH` (ej. `"/kaggle/input/mi-adaptador-maestro"`), y ejecuta **Run All**.
+   - **En local (`.env`):** apunta `TEACHER_MODEL_ID` a tu modelo y `TEACHER_MODEL_PATH_ADAPTERS=./models/teacher_adapters/nuevo_maestro`, y corre `python pipeline/main.py`.
+
+Más detalles sobre todos los cuadernos en [`notebooks_kaggle/README.md`](notebooks_kaggle/README.md).
+
+---
+
+## Instalación y uso local (alternativa si tienes GPU NVIDIA)
 
 > [!NOTE]
-> **Ten en cuenta tu hardware antes de correrlo en local:** en equipos con **GPU NVIDIA de al menos 8 GB de VRAM** (Windows o Linux) el sistema corre bien usando cuantización en 4 bits. En equipos **sin GPU NVIDIA** (solo CPU o **Mac con memoria compartida**, donde `bitsandbytes` en 4 bits no está disponible), cargar un Maestro de 7B a 9B en `float16` exige entre 14 y 18 GB de memoria y puede ir lento o quedarse justo de RAM; en esos casos es mucho más recomendable usar Kaggle.
+> **Sobre correr en local:** funciona bien en PCs Windows o Linux con **GPU NVIDIA ≥ 8 GB VRAM** (CUDA + 4-bit). Si tu equipo **no tiene GPU NVIDIA**, el código cae automáticamente a **CPU** (inferencia muy lenta) o a **MPS** en Mac (sin 4-bit, exigiendo ≥ 24 GB de RAM para 7B–9B). En esos casos usa la guía de Kaggle de arriba.
 
 ### 1. Requisitos previos
 - Python 3.10 o superior.
-- GPU NVIDIA con CUDA 11.8 o 12.1+ (recomendado, al menos 8 GB de VRAM), aunque también corre en Apple Silicon (MPS) o CPU.
+- GPU NVIDIA con CUDA 11.8 o 12.1+ (al menos 8 GB de VRAM recomendados).
 
 ### 2. Clonar el repositorio e instalar dependencias
 ```bash
@@ -213,7 +272,7 @@ pip install -r requirements.txt
 ```bash
 cp .env.example .env
 ```
-Abre `.env` y coloca tu token de Hugging Face (`HF_TOKEN`) para poder descargar los modelos base.
+Abre `.env`, coloca tu `HF_TOKEN` y elige el Maestro y el Estudiante con sus nombres completos (`TEACHER_MODEL_ID`, `STUDENT_MODEL_ID` y, si entrenaste un adaptador propio, `TEACHER_MODEL_PATH_ADAPTERS`).
 
 ### 4. Descargar la base RAG y los adaptadores LoRA
 El siguiente comando lee tu `.env` y descarga desde Kaggle la base vectorial (`rag/maestro`) y el adaptador del Maestro configurado:
@@ -239,39 +298,10 @@ python pipeline/main.py --query "Necesito generar lecturas de frecuencia cardía
 python pipeline/main.py
 ```
 
-Una vez generadas las series en `data/synthetic/synthetic_series.csv`, puedes correr la validación predictiva y estadística con:
+`pipeline/main.py` ya corre automáticamente la validación al terminar. Si quieres volver a correr solo la validación predictiva y estadística sobre un CSV ya generado (`data/synthetic/synthetic_series.csv` por defecto):
 ```bash
 python pipeline/numeric_pipeline.py
 ```
-
----
-
-## Cómo entrenar un nuevo Maestro (opcional)
-
-Si quieres probar otro modelo base (por ejemplo Mistral o Phi), puedes ajustarlo en local con QLoRA en 4 bits (~6 GB de VRAM):
-
-```bash
-python scripts/finetune_maestro.py \
-    --model Qwen/Qwen2.5-7B-Instruct \
-    --dataset data/TS_Dataset.jsonl \
-    --epochs 3 \
-    --batch_size 2 \
-    --grad_accum 4 \
-    --lr 2e-4 \
-    --max_seq_length 1024 \
-    --lora_r 16 \
-    --lora_alpha 32 \
-    --output_dir models/teacher_adapters/nuevo_maestro
-```
-
-Luego apunta a ese adaptador en tu `.env`:
-```env
-TEACHER_MODEL_ID=Qwen/Qwen2.5-7B-Instruct
-TEACHER_MODEL_PATH_ADAPTERS=./models/teacher_adapters/nuevo_maestro
-STUDENT_MODEL_ID=Qwen/Qwen2.5-1.5B-Instruct
-```
-
-En Kaggle con GPU T4 o P100 el entrenamiento completo tarda entre 3 y 5 horas por Maestro, por lo que lo más práctico es descargar los adaptadores ya entrenados con `scripts/download_assets.py`. Los cuadernos de Kaggle están documentados en [`notebooks_kaggle/README.md`](notebooks_kaggle/README.md).
 
 ---
 

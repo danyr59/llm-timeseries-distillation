@@ -3,13 +3,13 @@
 Aquí están los cuadernos Jupyter preparados para correr en **Kaggle** usando sus GPUs gratuitas (**NVIDIA Tesla T4 x2** o **Tesla P100 de 16 GB**).
 
 > **¿Por qué conviene probar el sistema en Kaggle?**  
-> Porque Kaggle ofrece GPUs NVIDIA con soporte completo de cuantización en 4 bits (`bitsandbytes`), donde todo el sistema corre de forma estable usando menos de 7,20 GB de VRAM y sin descargar modelos pesados a tu computadora. En cambio, en local el resultado depende mucho del equipo: funciona bien en PCs con GPU NVIDIA de al menos 8 GB de VRAM, pero en equipos sin GPU NVIDIA (solo CPU o Mac con memoria compartida donde no existe cuantización 4-bit con `bitsandbytes`) puede quedar muy justo de memoria o ir lento con modelos de 7B a 9B.
+> Porque Kaggle ofrece GPUs NVIDIA con soporte completo de cuantización en 4 bits (`bitsandbytes`), donde todo el sistema corre de forma estable usando menos de 7,20 GB de VRAM y sin descargar modelos pesados a tu computadora. En local, si tu PC **no tiene GPU NVIDIA**, PyTorch cae automáticamente a **CPU** (donde la inferencia es muy lenta), y en Mac Apple Silicon corre sin cuantización 4-bit (exigiendo mucha RAM para 7B–9B).
 
 ---
 
 ## ¿Qué cuaderno usar?
 
-- **Si quieres probar el sistema con tu propia consulta (recomendado):** usa **`demo_consulta_libre_kaggle.ipynb`**. Solo tienes que cambiar el texto de la variable `PROMPT_USUARIO` en la primera celda (y elegir qué Maestro y Estudiante quieres probar: `qwen`, `llama` o `gemma`) y darle **Run All**.
+- **Si quieres probar el sistema con tu propia consulta (recomendado):** usa **`demo_consulta_libre_kaggle.ipynb`**. En la Celda 1 modificas la variable `PROMPT_USUARIO`, eliges los nombres completos de `TEACHER_MODEL_ID` y `STUDENT_MODEL_ID` (y, si entrenaste un Maestro aparte, su ruta en `CUSTOM_TEACHER_ADAPTER_PATH`) y haces clic en **Run All**.
 - **Si quieres reproducir en lote los 54 experimentos fijos de la tesis** (los 9 escenarios $E_1\text{–}E_9$ sobre los 6 perfiles $P_1\text{–}P_6$): usa **`orquestador_experimentos_kaggle.ipynb`**.
 
 ---
@@ -34,5 +34,5 @@ Aquí están los cuadernos Jupyter preparados para correr en **Kaggle** usando s
 3. **Añadir tus credenciales:** en el menú superior entra a **Add-ons** → **Secrets** y agrega:
    - `HF_TOKEN`: tu token de Hugging Face (necesario para modelos con permiso previo como LLaMA 3.1 y Gemma 2; Qwen funciona incluso sin token).
    - `GITHUB_TOKEN` *(opcional)*: solo si el repositorio fuera privado.
-4. **Editar tu consulta (en `demo_consulta_libre_kaggle.ipynb`):** cambia el texto dentro de la variable `PROMPT_USUARIO` en la Celda 1 y ejecuta el cuaderno completo (**Run All**).
+4. **Editar tu consulta y modelos (en `demo_consulta_libre_kaggle.ipynb`):** en la Celda 1 ajusta `PROMPT_USUARIO`, `TEACHER_MODEL_ID` (ej. `"Qwen/Qwen2.5-7B-Instruct"`, `"meta-llama/Llama-3.1-8B-Instruct"` o `"google/gemma-2-9b-it"`), `STUDENT_MODEL_ID` (ej. `"Qwen/Qwen2.5-1.5B-Instruct"`, `"meta-llama/Llama-3.2-1B-Instruct"` o `"google/gemma-2-2b-it"`), y si entrenaste otro Maestro aparte añade tu dataset en **+ Add Input** y pon su ruta en `CUSTOM_TEACHER_ADAPTER_PATH`. Luego haz clic en **Run All**.
 5. **Descargar resultados:** todos los archivos, gráficas y modelos generados quedan en `/kaggle/working/`, listos para descargar desde la interfaz de Kaggle.
